@@ -1,0 +1,160 @@
+[
+  {
+    "version": "1",
+    "revision": "ee769a2a13b887f91572eec349458bfb0fe79e7a",
+    "realShowTested": {
+      "he": true
+    },
+    "id": "he-ivrit-zipformer2",
+    "kind": "transducer",
+    "tier": "light",
+    "repo": "ivrit-ai/zipformer2-66m-streaming-he",
+    "pathPrefix": "sherpa-onnx/",
+    "config": {
+      "encoder": "encoder.int8.onnx",
+      "decoder": "decoder.int8.onnx",
+      "joiner": "joiner.int8.onnx",
+      "tokens": "tokens.txt",
+      "featureDim": 80,
+      "modelType": "zipformer2"
+    },
+    "languages": {
+      "he": null
+    },
+    "textCase": "as-is",
+    "punctuation": true,
+    "licence": {
+      "name": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "cc-by-4.0"
+    },
+    "source": {
+      "name": "ivrit.ai",
+      "url": "https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he"
+    }
+  },
+  {
+    "version": "1",
+    "revision": "3db9565d9633758d6b87b9a7b3dc09ebfb6b2c73",
+    "realShowTested": {
+      "fr": false
+    },
+    "id": "fr-zipformer-2023-04-14",
+    "kind": "transducer",
+    "tier": "light",
+    "repo": "shaojieli/sherpa-onnx-streaming-zipformer-fr-2023-04-14",
+    "pathPrefix": "",
+    "config": {
+      "encoder": "encoder-epoch-29-avg-9-with-averaged-model.int8.onnx",
+      "decoder": "decoder-epoch-29-avg-9-with-averaged-model.onnx",
+      "joiner": "joiner-epoch-29-avg-9-with-averaged-model.int8.onnx",
+      "tokens": "tokens.txt",
+      "featureDim": 80
+    },
+    "languages": {
+      "fr": null
+    },
+    "textCase": "sentence",
+    "punctuation": false,
+    "licence": {
+      "name": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "file": "apache-2.0"
+    },
+    "source": {
+      "name": "k2-fsa / icefall",
+      "url": "https://huggingface.co/shaojieli/sherpa-onnx-streaming-zipformer-fr-2023-04-14"
+    }
+  },
+  {
+    "version": "1",
+    "revision": "31fa603e4f31279c6e1f7600fed13dc4312663ab",
+    "realShowTested": {
+      "ru": false
+    },
+    "id": "ru-vosk-small-int8",
+    "kind": "transducer",
+    "tier": "light",
+    "repo": "csukuangfj/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16",
+    "pathPrefix": "",
+    "config": {
+      "encoder": "encoder.int8.onnx",
+      "decoder": "decoder.onnx",
+      "joiner": "joiner.int8.onnx",
+      "tokens": "tokens.txt",
+      "featureDim": 80
+    },
+    "languages": {
+      "ru": null
+    },
+    "textCase": "sentence",
+    "punctuation": false,
+    "licence": {
+      "name": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "file": "apache-2.0"
+    },
+    "source": {
+      "name": "Vosk (Alpha Cephei)",
+      "url": "https://huggingface.co/alphacep/vosk-model-small-streaming-ru"
+    }
+  },
+  {
+    "version": "1",
+    "revision": "ab43d895f5985b1bbab8b6eac8607fcdc05343f3",
+    "realShowTested": {
+      "en": false,
+      "es": false,
+      "fr": false,
+      "de": false,
+      "it": false,
+      "pt": false,
+      "nl": false,
+      "ru": false,
+      "ar": false,
+      "ko": false,
+      "vi": false,
+      "hi": false
+    },
+    "id": "nemotron35-560ms-int8",
+    "kind": "transducer-lang",
+    "tier": "accurate",
+    "repo": "csukuangfj2/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11",
+    "pathPrefix": "",
+    "config": {
+      "encoder": "encoder.int8.onnx",
+      "decoder": "decoder.int8.onnx",
+      "joiner": "joiner.int8.onnx",
+      "tokens": "tokens.txt",
+      "featureDim": 128,
+      "endpoint": {
+        "rule3": 30
+      }
+    },
+    "languages": {
+      "en": "en-US",
+      "es": "es-US",
+      "fr": "fr-FR",
+      "de": "de-DE",
+      "it": "it-IT",
+      "pt": "pt-BR",
+      "nl": "nl-NL",
+      "ru": "ru-RU",
+      "ar": "ar-AR",
+      "ko": "ko-KR",
+      "vi": "vi-VN",
+      "hi": "hi-IN"
+    },
+    "textCase": "as-is",
+    "punctuation": true,
+    "licence": {
+      "name": "OpenMDW-1.1",
+      "url": "https://openmdw.ai/license/1-1/",
+      "file": "openmdw-1.1"
+    },
+    "source": {
+      "name": "NVIDIA",
+      "url": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+    }
+  }
+]

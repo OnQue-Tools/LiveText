@@ -1,0 +1,622 @@
+{
+ "model": "nemotron35-560ms-int8",
+ "language": "pt",
+ "revision": "ab43d895f5985b1bbab8b6eac8607fcdc05343f3",
+ "metric": "WER",
+ "utterances": 60,
+ "score": 7.57,
+ "scoreAll": 11.14,
+ "emptyLines": 0,
+ "wrongScriptLines": 0,
+ "wrongScriptExamples": [],
+ "forcedBreaks": 1,
+ "forcedBreakLoss": 0,
+ "noiseWords": 0,
+ "rtf": 0.35,
+ "rssPeakMB": 891,
+ "threads": 2,
+ "levelling": true,
+ "limit": null,
+ "items": [
+  {
+   "file": "3120476782377592022.wav",
+   "ref": "o gabinete do governador afirmou que 19 dos feridos eram agentes policiais",
+   "hyp": "O gabinete do governador afirmou que dezenove dos feridos eram agentes policiais",
+   "errors": 1,
+   "refLen": 12,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2932522176903992902.wav",
+   "ref": "o gabinete do governador afirmou que 19 dos feridos eram agentes policiais",
+   "hyp": "O gabinete do governador afirmou que dezenove dos feridos eram agentes policiais",
+   "errors": 1,
+   "refLen": 12,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2350591635813132689.wav",
+   "ref": "o gabinete do governador afirmou que 19 dos feridos eram agentes policiais",
+   "hyp": "O gabinete do governador afirmou que a dezenove dos feridos eram agentes policiais",
+   "errors": 2,
+   "refLen": 12,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16465353713071621886.wav",
+   "ref": "logo após o início das hostilidades a grã-bretanha começou um bloqueio naval à alemanha",
+   "hyp": "Logo após o início das hostilidades a Grã Bretanha começou um bloqueio naval à Alemanha",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9507917054154897567.wav",
+   "ref": "logo após o início das hostilidades a grã-bretanha começou um bloqueio naval à alemanha",
+   "hyp": "Logo após o início das hostilidades a Grã Bretanha começou um bloqueio naval à Alemanha",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8821974356183732066.wav",
+   "ref": "logo após o início das hostilidades a grã-bretanha começou um bloqueio naval à alemanha",
+   "hyp": "Logo após o início das hostilidades, a Grã Bretanha começou um bloqueio naval à Alemanha",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14489787904327624501.wav",
+   "ref": "durante a noite foram feitas em torno de 150 a 200 cópias agora conhecidas como ataques dunlap",
+   "hyp": "Durante a noite foram feitas em torno de cento e cinquenta a duzentas cópias agora conhecidas como Ataques Don Lap",
+   "errors": 6,
+   "refLen": 17,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5037915141983285048.wav",
+   "ref": "durante a noite foram feitas em torno de 150 a 200 cópias agora conhecidas como ataques dunlap",
+   "hyp": "Durante a noite foram feitas em torno de cento e cinquenta a duzentas cópias, agora conhecidas como Ataques Dunlap",
+   "errors": 4,
+   "refLen": 17,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14766032859754327062.wav",
+   "ref": "durante a noite foram feitas em torno de 150 a 200 cópias agora conhecidas como ataques dunlap",
+   "hyp": "Durante a noite foram feitas em torno de cento e cinquenta a duzentas cópias, agora conhecidas como Ataques Dun La",
+   "errors": 6,
+   "refLen": 17,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11683751341396655038.wav",
+   "ref": "no entanto esses planos tornaram-se obsoletos quase da noite para o dia quando mais de 800 mil soldados do exército vermelho da união soviética criaram as frentes bielorrussa e ucraniana após invadir as regiões orientais da polônia em violação do tratado de paz de riga o pacto de não agressão soviética-polonesa e outros tratados internacionais bilaterais e multilaterais",
+   "hyp": "No entanto esses planos tornaram se obsoletos quase da noite para o dia quando mais de oitocentos mil soldados do Exército Vermelho da União Soviética criaram as frentes bielorrússa e ucraniana após invadir as regiões orientais da Polônia em violação do Tratado de Paz de Riga o Pacto de Não Agressão Soviética Polonesa e outros tratados internacionais bilaterais e multilaterais",
+   "errors": 2,
+   "refLen": 60,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12126840954183360354.wav",
+   "ref": "no entanto esses planos tornaram-se obsoletos quase da noite para o dia quando mais de 800 mil soldados do exército vermelho da união soviética criaram as frentes bielorrussa e ucraniana após invadir as regiões orientais da polônia em violação do tratado de paz de riga o pacto de não agressão soviética-polonesa e outros tratados internacionais bilaterais e multilaterais",
+   "hyp": "No entanto, esses planos tornaram se obsoletos quase da noite para o dia, quando mais de oitocentos mil soldados do Exército Vermelho da União Soviética criaram as frentes bielorussa e ucraniana após invadir as regiões orientais da Polônia em violação do Tratado de Paz de Riga o pacto de não agressão soviética polonesa e outros tratados internacionais bilaterais e multilaterais",
+   "errors": 2,
+   "refLen": 60,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4931226475989746884.wav",
+   "ref": "no entanto esses planos tornaram-se obsoletos quase da noite para o dia quando mais de 800 mil soldados do exército vermelho da união soviética criaram as frentes bielorrussa e ucraniana após invadir as regiões orientais da polônia em violação do tratado de paz de riga o pacto de não agressão soviética-polonesa e outros tratados internacionais bilaterais e multilaterais",
+   "hyp": "No entanto esses planos tornaram se obsoletos quase da noite para o dia Mais de oitocentos mil soldados do Exército Vermelho da União Soviética criaram as frentes Bielorrússia e Ucraniana após invadir as regiões orientais da Polônia do Tratado de Paz de Riga O Pacto de Não Agressão Soviética Polonesa e outros tratados internacionais bilaterais e multilaterais",
+   "errors": 5,
+   "refLen": 60,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10336892012774138351.wav",
+   "ref": "concordamos com a declaração do usoc de que os interesses de nossos atletas e clubes e seus esportes podem ser melhor servidos ao avançarmos com mudanças significativas dentro de nossa organização ao invés da descertificação",
+   "hyp": "Concordamos com a declaração do Uso de que os interesses de nossos atletas e clubes e seus esportes podem ser melhor servidos ao avançarmos com mudanças significativas dentro de nossa organização ao invés da descertificação",
+   "errors": 1,
+   "refLen": 35,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17857703682678104542.wav",
+   "ref": "os esportes populares incluem futebol basquete vôlei polo aquático esgrima rúgbi ciclismo hóquei no gelo hóquei em patins e corridas de f1",
+   "hyp": "Os esportes populares incluem futebol, basquete, vôlei, polo aquático, esgrima rugby ciclismo, hóquei no gelo empatins e corridas de Fórmula I",
+   "errors": 6,
+   "refLen": 22,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16206913263836063463.wav",
+   "ref": "os esportes populares incluem futebol basquete vôlei polo aquático esgrima rúgbi ciclismo hóquei no gelo hóquei em patins e corridas de f1",
+   "hyp": "Os esportes populares incluem futebol, basquete, vôlei, polo aquático, esgrima rugby, ciclismo, roque no gelo roque em patins e corrida de F um",
+   "errors": 6,
+   "refLen": 22,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13919746146739148478.wav",
+   "ref": "os esportes populares incluem futebol basquete vôlei polo aquático esgrima rúgbi ciclismo hóquei no gelo hóquei em patins e corridas de f1",
+   "hyp": "Os esportes populares incluem futebol, basquete, vôlei, polo aquático, esgrima rugby ciclismo, hóquei no gelo hockey em patins e corridas de Fórmula I",
+   "errors": 4,
+   "refLen": 22,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12232741499785750591.wav",
+   "ref": "o serviço é frequentemente usado para transporte incluindo embarcações de recreação bem como expedições que possuem necessidades remotas de dados e voz",
+   "hyp": "O serviço é frequentemente usado para transporte, incluindo embarcações de recriação Expedição que possui necessidades remotas de dados e voz",
+   "errors": 5,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8660620707600224009.wav",
+   "ref": "o serviço é frequentemente usado para transporte incluindo embarcações de recreação bem como expedições que possuem necessidades remotas de dados e voz",
+   "hyp": "O serviço é frequentemente usado para transporte, incluindo embarcações de recriação, bem como expedições que possuem necessidades remotas de dados e voz",
+   "errors": 1,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10559649525180085600.wav",
+   "ref": "era governado pelos franceses vichy eram franceses que fizeram as pazes com os alemães em 1940 e trabalharam com os invasores em vez de combatê-los",
+   "hyp": "Era governado pelos franceses Vick era franceses que fizeram as pazes com os alemães em mil novecentos e quarenta e trabalharam com os invasores em vez de combatê los",
+   "errors": 6,
+   "refLen": 26,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11471798728231481632.wav",
+   "ref": "a composição de tais cristais corresponde ao composto encontrado na urina de animais de estimação que foram atingidos quando essas duas composições são comparadas utilizando-se  infravermelho por transformada de fourier  ftir",
+   "hyp": "A composição de tais cristais corresponde ao composto encontrado na urina de animais de estimação que foram atingidos quando essas duas composições são comparadas utilizando se infravermelho por transformada de Fourier",
+   "errors": 1,
+   "refLen": 32,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15186844788247388357.wav",
+   "ref": "a composição de tais cristais corresponde ao composto encontrado na urina de animais de estimação que foram atingidos quando essas duas composições são comparadas utilizando-se  infravermelho por transformada de fourier  ftir",
+   "hyp": "A composição de tais cristais corresponde ao composto encontrado na urina de animais de estimação que foram atingidos quando essas duas composições são comparadas utilizando se infravermelho por transformada de Fourrier FTR",
+   "errors": 2,
+   "refLen": 32,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2336722721509297.wav",
+   "ref": "os blogues também podem ajudar na melhoria da escrita dos estudantes já que os alunos com frequência iniciam o seu contato com os blogues usando gramática e ortografia ruins então a presença dum público geralmente muda isso",
+   "hyp": "Os blogs também podem ajudar na melhoria da escrita dos estudantes já que os alunos com frequência iniciam seu contato com os blogs U ser do gramática e ortografia ruins então a presença de um público geralmente muda isso",
+   "errors": 8,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16539725826992043269.wav",
+   "ref": "os blogues também podem ajudar na melhoria da escrita dos estudantes já que os alunos com frequência iniciam o seu contato com os blogues usando gramática e ortografia ruins então a presença dum público geralmente muda isso",
+   "hyp": "Os blogs também podem ajudar na melhoria da escrita dos estudantes já que os alunos com frequência iniciam seu contato com os blogs usando gramática e ortografia ruins A presença de um público geralmente muda isso",
+   "errors": 6,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13124312480136300283.wav",
+   "ref": "perry disse que iria voltar ao texas para olhar os resultados da convenção partidária desta noite e determinar se há para mim um caminho a seguir nesta corrida porém mais tarde afirmou que permaneceria na corrida e participaria das preliminares do dia 21 de janeiro na carolina do sul",
+   "hyp": "Perry disse que iria voltar ao Texas para olhar os resultados da Convenção Partidária desta noite e determinar se há para mim um caminho a seguir nessa corrida porém mais tarde afirmou que permaneceria na corrida e participaria das preliminares do dia vinte e um de janeiro na Carolina do Sul.",
+   "errors": 4,
+   "refLen": 49,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5378883269879601681.wav",
+   "ref": "perry disse que iria voltar ao texas para olhar os resultados da convenção partidária desta noite e determinar se há para mim um caminho a seguir nesta corrida porém mais tarde afirmou que permaneceria na corrida e participaria das preliminares do dia 21 de janeiro na carolina do sul",
+   "hyp": "Perry disse que iria voltar ao Texas para olhar os resultados da Convenção Partidária desta noite e determinar se se há para mim um caminho a seguir nesta corrida porém mais tarde afirmou que permaneceria na corrida e participaria das preliminares do dia vinte e um de janeiro na Carolina do Sul.",
+   "errors": 4,
+   "refLen": 49,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "390003470157081112.wav",
+   "ref": "o uso apropriado de blogs pode tornar os alunos mais analíticos e críticos; interagindo com os conteúdos da internet de modo ativo os alunos podem se posicionar no contexto dos escritos de outros bem como definir suas próprias perspectivas sobre questões específicas oravec 2002",
+   "hyp": "Um uso apropriado de blogs pode tornar os alunos mais analíticos e críticos Interagindo com os conteúdos da internet de modo ativo os alunos podem se posicionar no contexto dos escritos de outros Bem como definir suas próprias perspectivas sobre o questões específicas dois mil e dois",
+   "errors": 6,
+   "refLen": 44,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16793362546560783580.wav",
+   "ref": "o uso apropriado de blogs pode tornar os alunos mais analíticos e críticos; interagindo com os conteúdos da internet de modo ativo os alunos podem se posicionar no contexto dos escritos de outros bem como definir suas próprias perspectivas sobre questões específicas oravec 2002",
+   "hyp": "De blogs pode tornar os alunos mais analíticos e críticos interagindo com os conteúdos da Internet de modo ativo os alunos podem se posicionar no contexto dos escritos de outros bem como definir suas próprias perspectivas sobre questões específicas ora vec dois mil e dois",
+   "errors": 9,
+   "refLen": 44,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "491890920960548094.wav",
+   "ref": "o uso apropriado de blogs pode tornar os alunos mais analíticos e críticos; interagindo com os conteúdos da internet de modo ativo os alunos podem se posicionar no contexto dos escritos de outros bem como definir suas próprias perspectivas sobre questões específicas oravec 2002",
+   "hyp": "Apropriado de blogs pode tornar os alunos mais analíticos e críticos Agindo com os conteúdos da internet de modo ativo os alunos podem se posicionar no contexto dos escritos de outros bem como definir suas próprias perspectivas sobre questões específicas dois mil e dois",
+   "errors": 7,
+   "refLen": 44,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1936908021614841599.wav",
+   "ref": "segundo ele a interseção das linhas que dividem a imagem em terços verticais e horizontais veja o exemplo é o lugar mais eficaz para o assunto principal",
+   "hyp": "Segundo ele, a interseção das linhas que dividem a imagem em terços verticais e horizontais, veja o exemplo é o lugar mais eficaz para o assunto principal",
+   "errors": 0,
+   "refLen": 27,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9638865710737652250.wav",
+   "ref": "segundo ele a interseção das linhas que dividem a imagem em terços verticais e horizontais veja o exemplo é o lugar mais eficaz para o assunto principal",
+   "hyp": "Ele as interseções das linhas que dividem a imagem em textos verticais e horizontais veja o exemplo é o lugar mais eficaz para o assunto principal",
+   "errors": 4,
+   "refLen": 27,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8069801476985611120.wav",
+   "ref": "segundo ele a interseção das linhas que dividem a imagem em terços verticais e horizontais veja o exemplo é o lugar mais eficaz para o assunto principal",
+   "hyp": "Segundo ele a interseção das linhas que dividem a imagem em terços verticais e horizontais veja o exemplo é o lugar mais eficaz para assunto principal",
+   "errors": 1,
+   "refLen": 27,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3957461466990127186.wav",
+   "ref": "várias tvs grandes foram instaladas em diversos lugares de roma para que o povo pudesse assistir à cerimônia",
+   "hyp": "Várias TVs grandes foram instaladas em diversos lugares de Roma para que o povo pudesse assistir à cerimônia",
+   "errors": 0,
+   "refLen": 18,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2057755476196604662.wav",
+   "ref": "várias tvs grandes foram instaladas em diversos lugares de roma para que o povo pudesse assistir à cerimônia",
+   "hyp": "Várias TVs grandes foram instaladas em diversos lugares de Roma para que o povo pudesse assistir",
+   "errors": 2,
+   "refLen": 18,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10682118876457325678.wav",
+   "ref": "como exemplo a forma de fotografia de imagem estática mais comum no planeta é a de 35 mm que era o tamanho de filme que mais tinha em circulação no fim da era do filme analógico",
+   "hyp": "Como exemplo, a forma de fotografia de imagem estática mais comum no planeta é a de trinta e cinco milímetros, que era o tamanho de filme que mais tinha em circulação no fim da era do filme analógico",
+   "errors": 4,
+   "refLen": 36,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9879928031549014185.wav",
+   "ref": "leões são os felinos mais sociais vivendo em grandes grupos chamados de alcateias",
+   "hyp": "Leões são os felines mais sociais vivendo em grandes grupos chamados de alcatéias",
+   "errors": 2,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17197494217338759372.wav",
+   "ref": "leões são os felinos mais sociais vivendo em grandes grupos chamados de alcateias",
+   "hyp": "Leões são os felinos mais sociais, vivendo em grandes grupos chamados de alcatéias",
+   "errors": 1,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14450911150152762989.wav",
+   "ref": "leões são os felinos mais sociais vivendo em grandes grupos chamados de alcateias",
+   "hyp": "Leões são os felinos mais sociais, vivendo em grandes grupos chamados de alcatéias",
+   "errors": 1,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12008382662525551240.wav",
+   "ref": "mas depois de não atingir o alvo do capitão a índia só conseguiu fazer 36 corridas e perdeu 7 alvos finalizando as entradas",
+   "hyp": "Mas depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos, finalizando as entradas",
+   "errors": 4,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9945235632441102261.wav",
+   "ref": "mas depois de não atingir o alvo do capitão a índia só conseguiu fazer 36 corridas e perdeu 7 alvos finalizando as entradas",
+   "hyp": "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos finalizando as entradas",
+   "errors": 4,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12174712883584301191.wav",
+   "ref": "mas depois de não atingir o alvo do capitão a índia só conseguiu fazer 36 corridas e perdeu 7 alvos finalizando as entradas",
+   "hyp": "Mas, depois de não atingir o alvo do capitão, a Índia só conseguiu fazer trinta e seis corridas e perdeu sete alvos, finalizando as entradas",
+   "errors": 4,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15853103659805187314.wav",
+   "ref": "além do evento de quarta-feira carpanedo competiu em duas corridas individuais nos campeonatos",
+   "hyp": "Além do evento de quarta feira, Carpanedo competiu em duas corridas individuais nos campeonatos",
+   "errors": 0,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9674547583082784650.wav",
+   "ref": "além do evento de quarta-feira carpanedo competiu em duas corridas individuais nos campeonatos",
+   "hyp": "Além do evento de quarta feira, Carpanedo competiu em duas corridas individuais nos campeonatos",
+   "errors": 0,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1265054059510035430.wav",
+   "ref": "além do evento de quarta-feira carpanedo competiu em duas corridas individuais nos campeonatos",
+   "hyp": "Além do evento de quarta feira, Carpanedo competiu em duas corridas individuais nos campeonatos",
+   "errors": 0,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5749381395454330053.wav",
+   "ref": "o aerosmith cancelou os shows restantes da sua turnê",
+   "hyp": "Aron Smith cancelou os shows restantes da sua turnê",
+   "errors": 2,
+   "refLen": 9,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8910037202813256054.wav",
+   "ref": "o aerosmith cancelou os shows restantes da sua turnê",
+   "hyp": "Walesmit cancelou os shows restantes da sua turnê",
+   "errors": 2,
+   "refLen": 9,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11844780464821256539.wav",
+   "ref": "o aerosmith cancelou os shows restantes da sua turnê",
+   "hyp": "O Arrol Smith cancelou os shows restantes da sua turnê",
+   "errors": 2,
+   "refLen": 9,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14223060720248375710.wav",
+   "ref": "o sultão marroquino reconstruiu a cidade como daru l-badya que recebeu o nome de casablanca pelos comerciantes espanhóis que estabeleceram bases comerciais lá",
+   "hyp": "O sultão marroquino reconstruiu a cidade como duro Ibádia que recebeu o nome de Casablanca pelos comerciantes espanhóis que estabeleceram bases comerciais lá",
+   "errors": 3,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10847420428612055450.wav",
+   "ref": "o sultão marroquino reconstruiu a cidade como daru l-badya que recebeu o nome de casablanca pelos comerciantes espanhóis que estabeleceram bases comerciais lá",
+   "hyp": "O sultão marroquino reconstruiu a cidade como Daru Ibadia que recebeu o nome de Casa Blanca pelos comerciantes espanhóis que estabeleceram bases comerciais lá",
+   "errors": 4,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6145986351404589809.wav",
+   "ref": "só podemos imaginar o que o teclado irá se tornar quando algo mais novo surgir",
+   "hyp": "Só podemos imaginar o que o teclado irá se tornar quando algo mais novo surgir",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5414235651217273257.wav",
+   "ref": "só podemos imaginar o que o teclado irá se tornar quando algo mais novo surgir",
+   "hyp": "Só podemos imaginar o que o teclado irá se tornar quando algo mais novo surgir",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2876626939101155491.wav",
+   "ref": "só podemos imaginar o que o teclado irá se tornar quando algo mais novo surgir",
+   "hyp": "Só podemos imaginar que o teclado irá se tornar quando algo mais novo surgir",
+   "errors": 1,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5498720018138537102.wav",
+   "ref": "o partido que se encontra no poder  organização do povo do sudoeste africano opsa também obteve maioria nas eleições parlamentares",
+   "hyp": "O partido que se encontra no poder, organização do povo do Sudoeste Africano Opsa também obteve a maioria nas eleições parlamentares",
+   "errors": 1,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2928832650671847862.wav",
+   "ref": "o partido que se encontra no poder  organização do povo do sudoeste africano opsa também obteve maioria nas eleições parlamentares",
+   "hyp": "O partido que se encontra no poder do povo do sudoeste africano Também obteve a maioria nas eleições parlamentares",
+   "errors": 3,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3772949621557013710.wav",
+   "ref": "o partido que se encontra no poder  organização do povo do sudoeste africano opsa também obteve maioria nas eleições parlamentares",
+   "hyp": "O partido que se encontra no poder, a organização do povo do sudoeste africano Opsa também obteve maioria nas eleições parlamentares",
+   "errors": 1,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5051998071671731802.wav",
+   "ref": "por outro lado as condições de gelo e neve são normais em muitos países e o tráfego permanece quase que sem interrupção durante todo o ano",
+   "hyp": "Por outro lado, as condições de gelo e neve são normais em muitos países e o tráfego permanece quase que sem interrupção durante todo o ano",
+   "errors": 0,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6858410676812060236.wav",
+   "ref": "por outro lado as condições de gelo e neve são normais em muitos países e o tráfego permanece quase que sem interrupção durante todo o ano",
+   "hyp": "Por outro lado, as condições de gelo e neve são normais e muitos países e o tráfego permanece quase que sem interrupção durante todo o ano",
+   "errors": 1,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1676569252648877064.wav",
+   "ref": "por outro lado as condições de gelo e neve são normais em muitos países e o tráfego permanece quase que sem interrupção durante todo o ano",
+   "hyp": "Por outro lado, as condições de gelo e neve são normais em muitos países e o tráfego permanece quase sem interrupção durante o ano todo",
+   "errors": 3,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17648505361293086287.wav",
+   "ref": "o uso de navios para transportar mercadorias é de longe o meio mais eficiente para movimentar pessoas e bens em larga escala pelos oceanos",
+   "hyp": "O uso de navios para transportar mercadorias é de longe o meio mais eficiente para movimentar pessoas e bens em larga escala pelos oceanos",
+   "errors": 0,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18375343004622602887.wav",
+   "ref": "o uso de navios para transportar mercadorias é de longe o meio mais eficiente para movimentar pessoas e bens em larga escala pelos oceanos",
+   "hyp": "O uso de navios para transportar mercadorias é de longe o meio mais eficiente para movimentar pessoas e bens em larga escala pelos oceanos",
+   "errors": 0,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9972601464943978466.wav",
+   "ref": "sua fama de epicentro do luxo começou por volta de 400 d.c. e durou até cerca de 1100 d.c",
+   "hyp": "Sua fama de epicentro do luxo começou por volta de quatrocentos depois de Cristo e durou até cerca de mil e cem depois de Cristo",
+   "errors": 10,
+   "refLen": 21,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  }
+ ]
+}

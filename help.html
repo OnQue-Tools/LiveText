@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'">
+  <title>LiveText — User Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <h1><span class="badge">L</span>LiveText — User Guide / מדריך שימוש</h1>
+  <p class="subtitle">Live translation overlay tool for broadcast &nbsp;·&nbsp; כלי כתוביות חי לשידור</p>
+
+  <h2>Overview / סקירה</h2>
+  <p>
+    LiveText gives you two windows: the <strong>Control Panel</strong> (this window) where you type
+    and configure the look, and the <strong>Output Overlay</strong> — a fully transparent, frameless
+    window you position over your broadcast canvas or capture software.
+  </p>
+  <p>
+    כל מה שתקליד בחלון הבקרה יופיע על גבי השידור בחלון השקוף.
+    ניתן למקם את חלון הפלט על מסך שני או ישירות על גבי תכנת ה-Capture.
+  </p>
+
+  <h2>Keyboard Shortcuts / קיצורי מקלדת</h2>
+  <table>
+    <thead><tr><th>Key</th><th>Action / פעולה</th></tr></thead>
+    <tbody>
+      <tr><td>Ctrl + Enter</td><td>Push current text to output immediately / שלח לפלט מיידית</td></tr>
+      <tr><td>Escape</td><td>Hide the output display without erasing text / הסתר תצוגה מבלי למחוק</td></tr>
+      <tr><td>Ctrl + B</td><td>Bold / מודגש</td></tr>
+      <tr><td>Ctrl + I</td><td>Italic / נטוי</td></tr>
+      <tr><td>Ctrl + U</td><td>Underline / קו תחתון</td></tr>
+      <tr><td>Ctrl + Z / Y</td><td>Undo / Redo</td></tr>
+      <tr><td>Ctrl + A / C / V / X</td><td>Select all / Copy / Paste / Cut</td></tr>
+      <tr><td>F1</td><td>Open this User Guide / פתח מדריך</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Toolbar Buttons / כפתורי סרגל</h2>
+  <table>
+    <thead><tr><th>Button</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td>B / I / U</td><td>Bold, Italic, Underline formatting for selected or future text</td></tr>
+      <tr><td>RTL / LTR</td><td>Toggle text direction in both editor and output</td></tr>
+      <tr><td>נקה / Clear</td><td>Wipe the editor completely</td></tr>
+      <tr><td>נקה תצוגה / Hide</td><td>Blank the overlay instantly — editor text is preserved</td></tr>
+      <tr><td>שלח / Push ↵</td><td>Send current editor content to output (same as Ctrl+Enter)</td></tr>
+      <tr><td>שידור חי / Live toggle</td><td>When ON, every keystroke updates the output in real time</td></tr>
+      <tr><td>EN / עב</td><td>Switch the control panel UI language between English and Hebrew</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Settings Panel / פאנל הגדרות</h2>
+  <table>
+    <thead><tr><th>Setting</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>Font / פונט</td><td>5 Hebrew-optimised broadcast fonts: Frank Ruhl Libre, Noto Serif Hebrew, Heebo, Rubik, David Libre</td></tr>
+      <tr><td>Size / גודל</td><td>Font size 12–120px, controlled by number input or slider</td></tr>
+      <tr><td>Color / צבע</td><td>Text colour — use the colour picker</td></tr>
+      <tr><td>Stroke / מתאר</td><td>Text outline: set colour and width (0–10px). Paint-order ensures the fill sits on top of the stroke for crisp edges</td></tr>
+      <tr><td>Background / רקע</td><td>Background colour and opacity (0 = fully transparent). Padding controls the space around the text box</td></tr>
+      <tr><td>Position / מיקום</td><td>Set the overlay window's X, Y, Width, Height in pixels, then press Apply. Use the Display selector to auto-fill the origin of a connected monitor</td></tr>
+      <tr><td>Max Lines / שורות</td><td>Maximum number of lines shown in the overlay. When the editor fills up, the topmost line rolls off silently — like a teleprompter</td></tr>
+      <tr><td>Presets / קבועות</td><td>Save and restore all settings by name. Three built-in presets: Lower Third, Full Subtitle, Minimal Transparent</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Export Session / ייצוא תמלול</h2>
+  <p>
+    Every time text is pushed to the output, a timestamped entry is appended to the Session Log.
+    <strong>Export Word</strong> at the top of the Session Log saves the whole log as a Word file at any time.
+    The Presets tab exports it as <strong>TXT</strong> or <strong>DOCX</strong>. In the Word file Hebrew lines
+    start from the right and English lines from the left (Frank Ruhl Libre font). After AI captions,
+    <strong>Export Word &amp; Quit</strong> writes the full log too; otherwise it writes the text in the editor.
+  </p>
+  <p>
+    Each entry is also saved straight away to a text file in <strong>Documents\LiveText\Journal</strong>,
+    one file per session, named by date and time. It is kept after Quit, Save Project &amp; Quit or a crash.
+  </p>
+  <p>
+    בכל פעם שטקסט נשלח לפלט, נוצרת רשומה עם חותמת זמן ביומן. <strong>ייצא ל-Word</strong> בראש היומן שומר את כל
+    היומן כקובץ Word בכל רגע. בלשונית קבועות ניתן לייצא גם כ-TXT או DOCX. בקובץ Word שורות בעברית מתחילות מימין.
+    אחרי כתוביות AI, גם <strong>ייצא ל-Word ויציאה</strong> שומר את כל היומן; אחרת נשמר הטקסט שבעורך.
+  </p>
+  <p>
+    כל רשומה נשמרת מיד גם לקובץ טקסט בתיקייה <strong>Documents\LiveText\Journal</strong>, קובץ לכל הפעלה,
+    לפי תאריך ושעה. הקובץ נשאר גם אחרי יציאה, שמירת פרויקט ויציאה או קריסה.
+  </p>
+
+  <h2>AI Captions / כתוביות AI</h2>
+  <p>
+    Open the <strong>AI</strong> tab, choose the caption <strong>Language</strong> and press Start to caption live speech automatically. Two engines:
+    <strong>Offline</strong> runs on this computer, is free and needs no internet;
+    <strong>Soniox (online)</strong> needs your own API key and costs about $0.12 per hour of audio.
+    Offline languages are downloaded once with <strong>Manage offline languages&hellip;</strong>. Each shows how well it runs on this computer.
+    Choosing a right-to-left language such as Hebrew or Arabic flips the output direction.
+  </p>
+  <p>
+    Venues often have poor internet: download languages before you travel.
+  </p>
+  <p>
+    בלשונית AI בחרו <strong>שפה</strong> ולחצו Start כדי לקבל כתוביות אוטומטיות מדיבור חי. שני מנועים:
+    <strong>לא מקוון</strong> &mdash; רץ על המחשב, חינם וללא אינטרנט;
+    <strong>Soniox (מקוון)</strong> &mdash; דורש מפתח API משלך ועולה כ-0.12$ לשעה.
+    שפות לא מקוונות יורדות פעם אחת דרך <strong>ניהול שפות לא מקוונות&hellip;</strong>. לכל אחת מוצג עד כמה היא מתאימה למחשב זה.
+    בחירה בשפה הנכתבת מימין לשמאל, כמו עברית או ערבית, הופכת את כיוון הפלט.
+  </p>
+  <p>
+    במקומות רבים האינטרנט חלש: הורידו שפות לפני היציאה לאירוע.
+  </p>
+  <table>
+    <thead><tr><th>Control / בקרה</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td>Corrections / תיקונים</td><td>"heard → shown" pairs, one per line (e.g. a misheard name and how it should appear). Write them in rehearsal, when the model mishears names / זוגות "נשמע ← יוצג", שורה לכל זוג, לתיקון שמות שהמודל שומע לא נכון</td></tr>
+      <tr><td>Hide / הסתר</td><td>The screen stays blank until you press Hide again. The AI keeps listening and logging; hidden lines are marked "(hidden)" in the log / המסך נשאר ריק עד לחיצה נוספת. ה-AI ממשיך להאזין ולרשום, ביומן מסומן "(hidden)"</td></tr>
+      <tr><td>Clear / נקה</td><td>Wipes the screen; captions continue from the next phrase / מנקה את המסך, הכתוביות ממשיכות מהמשפט הבא</td></tr>
+    </tbody>
+  </table>
+  <div class="tip">💡 Test on a rehearsal feed first, before going on air. / בדוק קודם על שידור חזרה לפני שעולים לאוויר.</div>
+
+  <h2>Workflow Tips / טיפים</h2>
+  <div class="tip">💡 Position the overlay window on a secondary display or on top of your capture software (OBS, vMix, Wirecast) by using the Position panel and the Display selector.</div>
+  <div class="tip">💡 Use <strong>Escape</strong> to blank the screen between segments without losing your typed text — then press <strong>Ctrl+Enter</strong> when ready to show again.</div>
+  <div class="tip">💡 Load the <em>Minimal Transparent</em> preset for a stroke-only look with no background — ideal for lower thirds over live video.</div>
+  <div class="tip">💡 The Session Log scrolls at the bottom of the editor. Press Export Word on it for a full transcript; it is also saved as you go in Documents\LiveText\Journal.</div>
+
+</body>
+</html>

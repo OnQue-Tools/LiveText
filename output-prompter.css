@@ -1,0 +1,76 @@
+/* ─── Reset ──────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #111111;
+  font-family: 'Frank Ruhl Libre', serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ─── Scrolling text container ───────────────────────── */
+#prompter-box {
+  position: absolute;
+  left: 0;
+  right: 0;
+  /* Start below the bottom edge; JS sets top = _virtualVH or 100vh */
+  top: 100vh;
+  padding: 48px 80px;
+
+  /* Base defaults — payload styles override these */
+  font-size: 48px;
+  line-height: 1.5;
+  color: #ffffff;
+  direction: rtl;
+  text-align: right;
+  word-break: break-word;
+  white-space: pre-wrap;
+  paint-order: stroke fill;
+  will-change: transform;
+}
+
+/* Neutralise default margins / sizes from imported / pasted content. */
+#prompter-box p, #prompter-box div, #prompter-box h1, #prompter-box h2,
+#prompter-box h3, #prompter-box h4, #prompter-box h5, #prompter-box h6 {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+}
+#prompter-box span { font-size: inherit; line-height: inherit; font-family: inherit; }
+
+/* ─── HUD overlay (paused state) ─────────────────────── */
+#prompter-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+#prompter-overlay.visible { opacity: 1; }
+
+#prompter-status {
+  background: rgba(0,0,0,0.7);
+  color: #00e5a0;
+  font-family: 'Heebo', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 6px 18px;
+  border-radius: 20px;
+  letter-spacing: 0.08em;
+  border: 1px solid #00e5a0;
+}

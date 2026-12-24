@@ -1,0 +1,622 @@
+{
+ "model": "nemotron35-560ms-int8",
+ "language": "en",
+ "revision": "ab43d895f5985b1bbab8b6eac8607fcdc05343f3",
+ "metric": "WER",
+ "utterances": 60,
+ "score": 9.68,
+ "scoreAll": 12.94,
+ "emptyLines": 0,
+ "wrongScriptLines": 0,
+ "wrongScriptExamples": [],
+ "forcedBreaks": 0,
+ "forcedBreakLoss": 0,
+ "noiseWords": 0,
+ "rtf": 0.276,
+ "rssPeakMB": 1582,
+ "threads": 2,
+ "levelling": true,
+ "limit": null,
+ "items": [
+  {
+   "file": "12741024238657315067.wav",
+   "ref": "unfortunately studying traffic flow is difficult because driver behavior cannot be predicted with one-hundred percent certainty",
+   "hyp": "Unfortunately, stinging traffic flow is difficult because driver behavior cannot be predicted with one hundred percent certainty",
+   "errors": 1,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9055240296608129734.wav",
+   "ref": "unfortunately studying traffic flow is difficult because driver behavior cannot be predicted with one-hundred percent certainty",
+   "hyp": "Unfortunately, studying traffic flow is difficult because driver behavior cannot be predicted with one hundred percent certainty",
+   "errors": 0,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "621925716775998155.wav",
+   "ref": "twentieth century research has shown that there are two pools of genetic variation hidden and expressed",
+   "hyp": "Winter century research has shown that there are two pools of genetic variation hidden and expressed",
+   "errors": 1,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10335587906469246566.wav",
+   "ref": "twentieth century research has shown that there are two pools of genetic variation hidden and expressed",
+   "hyp": "Twentieth century research has shown that there are two pools of genetic variation hidden in expressed",
+   "errors": 1,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2589557553267364799.wav",
+   "ref": "remember that even though music on the main stages may have finished there may be sections of the festival that will keep playing music until late into the night",
+   "hyp": "Remember that even though music on the main stages may have finished, there may be sections of the festival that will keep playing music until late into the night",
+   "errors": 0,
+   "refLen": 29,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17824557748066874904.wav",
+   "ref": "remember that even though music on the main stages may have finished there may be sections of the festival that will keep playing music until late into the night",
+   "hyp": "Remember that even though music on the main stages may have finished, there may be sections of the festival that will keep playing music until late into the night",
+   "errors": 0,
+   "refLen": 29,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8173060820032255320.wav",
+   "ref": "police superintendent chandra shekhar solanki said the accused appeared in court with covered faces",
+   "hyp": "Police Superintendent Shanra Shankar Solansky said he accused appeared in court with covered faces",
+   "errors": 4,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15618717836108767541.wav",
+   "ref": "police superintendent chandra shekhar solanki said the accused appeared in court with covered faces",
+   "hyp": "Police superintendent Chandra Shikar Solanki said the accused appeared in court with covered faces",
+   "errors": 1,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2652155470394119415.wav",
+   "ref": "the term bug is used by entomologists in a formal sense for this group of insects",
+   "hyp": "The term bug is used by entomologists in a formal sense for this group of insects",
+   "errors": 0,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14585898865749103727.wav",
+   "ref": "the term bug is used by entomologists in a formal sense for this group of insects",
+   "hyp": "The term bug is used by entomologists in a formal sense for this group of insects",
+   "errors": 0,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18066939864018796519.wav",
+   "ref": "popular sports include football basketball volleyball water-polo fencing rugby cycling ice hockey roller hockey and f1 motor racing",
+   "hyp": "Popular sports include football, basketball, volleyball, water polo, fencing, rugby, cycling, ice hockey, roller hockey, and F one motor racing",
+   "errors": 2,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15648812079343683412.wav",
+   "ref": "popular sports include football basketball volleyball water-polo fencing rugby cycling ice hockey roller hockey and f1 motor racing",
+   "hyp": "Popular sports include football, basketball, volleyball, water bolo, fencing, rugby, cycling, ice hockey, roller hockey, and F one motor racing",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16847628585853049714.wav",
+   "ref": "you can use boda-boda motorcycle taxi to get around goma. the normal local price is ~500 congolese francs for the short ride",
+   "hyp": "You can use bota bota more cycle taxi to get around Goma, the normal local price is five hundred Congolese francs for the short ride",
+   "errors": 6,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8756381645087147947.wav",
+   "ref": "you can use boda-boda motorcycle taxi to get around goma. the normal local price is ~500 congolese francs for the short ride",
+   "hyp": "You can use boda boda motorcycle taxi to get around Goma, the normal local price is five hundred condoles francs for the short ride",
+   "errors": 3,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1596269393232229615.wav",
+   "ref": "bishkek was described as sinking into a state of anarchy by one observer as gangs of people roamed the streets and plundered stores of consumer goods",
+   "hyp": "Piskac was described as sinking into a state of anarchy by one observer as gangs of people roam the streets and plundered stores of consumer goods",
+   "errors": 2,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16355757648693617724.wav",
+   "ref": "bishkek was described as sinking into a state of anarchy by one observer as gangs of people roamed the streets and plundered stores of consumer goods",
+   "hyp": "Beachke was described as sinking into a state of anarchy by one observer as gangs of people roam the street and plenture stores of consumer goods",
+   "errors": 4,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2637301866626572038.wav",
+   "ref": "during the revolutionary war the thirteen states first formed a weak central government-with the congress being its only component-under the articles of confederation",
+   "hyp": "During the revolutionary war, the thirteen states first formed a weak central government with the Congress being its only component under the Articles of Confederation",
+   "errors": 0,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2939761992885557861.wav",
+   "ref": "during the revolutionary war the thirteen states first formed a weak central government-with the congress being its only component-under the articles of confederation",
+   "hyp": "During the revolutionary war at the thirteen states first formed a weak central government with the Congress being its only component under the Articles of Confederation",
+   "errors": 1,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1722118868151836971.wav",
+   "ref": "current senator and argentine first lady cristina fernandez de kirchner announced her presidential candidacy yesterday evening in la plata a city 50 kilometers 31 miles away from buenos aires",
+   "hyp": "Current Senator and Argentine First Lady Christina Fernandez Day Kirchner announced her presidential candidacy yesterday evening in La Plata, a city fifty kilometers thirty one miles away from Buenos Aires",
+   "errors": 5,
+   "refLen": 29,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18080893208509673354.wav",
+   "ref": "current senator and argentine first lady cristina fernandez de kirchner announced her presidential candidacy yesterday evening in la plata a city 50 kilometers 31 miles away from buenos aires",
+   "hyp": "Senator and Argentine first Lady Christina Fernandez a Kirchner announced her presidential candidacy yesterday evening in La Plata estatia fifty km thirty one miles away from Buenos Aires",
+   "errors": 8,
+   "refLen": 29,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13230261475791184258.wav",
+   "ref": "the governor's office said nineteen of the injured were police officers",
+   "hyp": "The Governor's office in nineteen of the injured work police officers",
+   "errors": 2,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12164368102080603077.wav",
+   "ref": "the governor's office said nineteen of the injured were police officers",
+   "hyp": "The Governor's office said nineteen of the injured were police officers",
+   "errors": 0,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5106380017322065030.wav",
+   "ref": "however that is not true although there is something written on the back of the document it is not a treasure map",
+   "hyp": "However that is not true, although there is something written on the back of the document, it is not a treasure map",
+   "errors": 0,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1618638950277648344.wav",
+   "ref": "however that is not true although there is something written on the back of the document it is not a treasure map",
+   "hyp": "However, that is not true, although there is something written on the back of the document, it is not a treasure map",
+   "errors": 0,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10492135991603561867.wav",
+   "ref": "in some areas boiling water for a minute is enough in others several minutes are needed",
+   "hyp": "In some areas, boiling water for a minute is enough, and others several minutes are needed",
+   "errors": 1,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2254021119996292300.wav",
+   "ref": "in some areas boiling water for a minute is enough in others several minutes are needed",
+   "hyp": "In some areas, boiling water for a minute is enough, and other several minutes are needed",
+   "errors": 2,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6817878979697223927.wav",
+   "ref": "all nouns alongside the word sie for you always begin with a capital letter even in the middle of a sentence",
+   "hyp": "All nouns alongside the word see for you always speaking with the capital letter even in the middle of a sentence",
+   "errors": 3,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10052240106321793346.wav",
+   "ref": "all nouns alongside the word sie for you always begin with a capital letter even in the middle of a sentence",
+   "hyp": "All nouns alongside the world safe for you always begin with a capital letter even in the middle of a sentence",
+   "errors": 2,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10197164397713068203.wav",
+   "ref": "the cabbage juice changes color depending on how acidic or basic alkaline the chemical is",
+   "hyp": "The cabbage juice changes color depending on how aesthetic, basic alkaline the chemical is",
+   "errors": 2,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13006273800980159403.wav",
+   "ref": "the cabbage juice changes color depending on how acidic or basic alkaline the chemical is",
+   "hyp": "The cabbage juice changes colors depending on how acidic or basic akyline the chemical is",
+   "errors": 2,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1218355507714944126.wav",
+   "ref": "in its early days the show was featured solely at the long-running internet radio site toginet radio a site focused on talk radio",
+   "hyp": "In its early days, the show was featured solely at the long running Internet radio site Toky Net Radio, a site focused on talk radio",
+   "errors": 2,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5606750157981126233.wav",
+   "ref": "in its early days the show was featured solely at the long-running internet radio site toginet radio a site focused on talk radio",
+   "hyp": "In its early days, the show was featured solely at the long running Internet radio site ToggiNet Radio, a site focused on Talk Radio",
+   "errors": 1,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "283614893570272908.wav",
+   "ref": "four skiers in the women's sitting group failed to finish their runs and 45 of the 117 total skiers in the giant slalom failed to rank in the race",
+   "hyp": "Four skiers in the women's sitting group failed to finish their runs, and forty five of the one seventeen total skiers in the Giant Sylvan failed to rank in the race",
+   "errors": 5,
+   "refLen": 30,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4498797456222901763.wav",
+   "ref": "four skiers in the women's sitting group failed to finish their runs and 45 of the 117 total skiers in the giant slalom failed to rank in the race",
+   "hyp": "Four skiers in the woman's sitting group failed to finish the runs, and forty five of the one hundred and seventeen total skiers and the giant Failed to rank in the race",
+   "errors": 10,
+   "refLen": 30,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4496786334735634498.wav",
+   "ref": "apia is the capital of samoa the town is on the island of upolu and has a population of just under 40,000",
+   "hyp": "Apia is the capital of Samoa. The town is on the island of Upolu and has a population of just under forty thousand",
+   "errors": 2,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9431561488681290113.wav",
+   "ref": "apia is the capital of samoa the town is on the island of upolu and has a population of just under 40,000",
+   "hyp": "API is the capital of Samoa. The town is on the island of Apulu and has a population of just under four forty thousand",
+   "errors": 5,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5505398583576174352.wav",
+   "ref": "perry stated that he would return to texas to assess the results of tonight's caucus determine whether there is a path forward for myself in this race but later said that he would remain in the race and compete in the january 21 south carolina primary",
+   "hyp": "Parry stated that he would return to Texas to assess the results of tonight's caucus, determine whether is a path forward for myself in this race, but later said that he would remain in the race and compete in the January twenty one South Carolina primary",
+   "errors": 4,
+   "refLen": 47,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2467414061703477879.wav",
+   "ref": "perry stated that he would return to texas to assess the results of tonight's caucus determine whether there is a path forward for myself in this race but later said that he would remain in the race and compete in the january 21 south carolina primary",
+   "hyp": "Harry stated that he would return to Texas to assess the results of tonight's caucus, determine whether there is a path forward for myself in this race, but letter set that he would remain in the race and compete on the January twenty one South Carolina primary",
+   "errors": 6,
+   "refLen": 47,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6917907748364342404.wav",
+   "ref": "he did not set a figure for the cuts saying they will be made based on china's economic output",
+   "hyp": "He did not set a figure for the cut, saying they will be made based on China's economic output",
+   "errors": 1,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8546403500877190903.wav",
+   "ref": "he did not set a figure for the cuts saying they will be made based on china's economic output",
+   "hyp": "He did not set a figure for the cuts saying they will be made based on China's economic output",
+   "errors": 0,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16851035292487940942.wav",
+   "ref": "after the dam was built in 1963 the seasonal floods that would spread sediment throughout the river were halted",
+   "hyp": "After the dam was built in nineteen sixty three, the seasonal foods that would spread sediment throughout the river were halted",
+   "errors": 4,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1633905380187706594.wav",
+   "ref": "after the dam was built in 1963 the seasonal floods that would spread sediment throughout the river were halted",
+   "hyp": "After the dam was built in nineteen sixty three, the seasonal floods that would spread sediment throughout the river were halted",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6852813781354643345.wav",
+   "ref": "its long jaws were studded with more than 70 razor-sharp teeth along with an extra set in the roof of its mouth meaning that there was no escape for anything that crossed its path",
+   "hyp": "Its long jaws were studded with more than seventy razor sharp teeth along with an extra set in the roof of its mouth, meaning that it was no escape for anything that crossed its path",
+   "errors": 2,
+   "refLen": 35,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3585583328394597156.wav",
+   "ref": "its long jaws were studded with more than 70 razor-sharp teeth along with an extra set in the roof of its mouth meaning that there was no escape for anything that crossed its path",
+   "hyp": "Is long jaws were studded with more than seventy Dar teeve, along with an extra set in the roof of its mouth, meaning that there was no escape for anything that crossed its path",
+   "errors": 5,
+   "refLen": 35,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11536232800365538941.wav",
+   "ref": "the sundarbans are the largest littoral mangrove belt in the world stretching 80 km 50 mi into the bangladeshi and indian hinterland from the coast",
+   "hyp": "The Sundarbans are the largest littoral mangrove belt in the world stretching eighty kilometers into the Bangladeshi and Indian hinterland from the coast",
+   "errors": 4,
+   "refLen": 25,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11593450817032542587.wav",
+   "ref": "the sundarbans are the largest littoral mangrove belt in the world stretching 80 km 50 mi into the bangladeshi and indian hinterland from the coast",
+   "hyp": "The Sundarbans are the largest littoral mangrove bell in the world stretching eighty kilometers fifty miles into the Bangladeshi and Indian hinterland from the coast",
+   "errors": 5,
+   "refLen": 25,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3927163358777802368.wav",
+   "ref": "researchers from princeton university in the united states and uppsala university in sweden reported the new species evolved in just two generations though this process had been believed to take much longer due to breeding between an endemic darwin finch geospiza fortes and the immigrant cactus finch geospiza conirostris",
+   "hyp": "Researchers from Princeton University and the United States and Usala University in Sweden reported the new species evolved in just two generations S ability to take much longer due to the breeding between an endemic Darwin Finch Jose Fortes and the immigrant cactus finch Joe Piza",
+   "errors": 12,
+   "refLen": 49,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16824485789160047135.wav",
+   "ref": "australia's mitchell gourley finished eleventh in the men's standing super-g czech competitor oldrich jelinek finished sixteenth in the men's sitting super-g",
+   "hyp": "Australia's Mitchell Gorley finished eleventh in the men's standing SuperG Czech competitor Ulrich Delenick finished sixteenth in the men sitting Super G",
+   "errors": 6,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14993919225529607964.wav",
+   "ref": "australia's mitchell gourley finished eleventh in the men's standing super-g czech competitor oldrich jelinek finished sixteenth in the men's sitting super-g",
+   "hyp": "Australia's Mitchell Gowry finished the eleventh in the men's standing Super Ghet's competitor Ulrick Jucklyn finished sixteenth in the men's sitting SuperG",
+   "errors": 8,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11705046490861852963.wav",
+   "ref": "first most riders wear riding boots with a heel and a smooth quite narrow sole",
+   "hyp": "First most riders wearing riding boots with a heel and a smooth, quite narrow sole",
+   "errors": 1,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "559615000143317446.wav",
+   "ref": "first most riders wear riding boots with a heel and a smooth quite narrow sole",
+   "hyp": "First most writers were writing boots with the heel on a smooth, quite narrow sole",
+   "errors": 5,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18320871674783850842.wav",
+   "ref": "hong kong island gives the territory of hong kong its name and is the place that many tourists regard as the main focus",
+   "hyp": "Hong Kong Island gives the territory of Hong Kong its name and is a place that many tourists regard as the main focus",
+   "errors": 1,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5907599423488165658.wav",
+   "ref": "hong kong island gives the territory of hong kong its name and is the place that many tourists regard as the main focus",
+   "hyp": "Hong Kong Island gives the territory of Hong Kong its name and is a place that many tourists regard as the main focus",
+   "errors": 1,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3502277023574363012.wav",
+   "ref": "prides are made up of one to three related adult males along with as many as thirty females and cubs",
+   "hyp": "I is made up of one of two three related adult meals along with as many as thirty females and cubs",
+   "errors": 5,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15592925372393530543.wav",
+   "ref": "prides are made up of one to three related adult males along with as many as thirty females and cubs",
+   "hyp": "Prides are made up of one related adult males along with as many as thirty females and cubs",
+   "errors": 2,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17087438879836851456.wav",
+   "ref": "layton had asked for changes to the conservatives' environmental bill during the meeting with the pm asking for a thorough and complete rewriting of the conservative party's environmental bill",
+   "hyp": "Laton had asked for changes to the Conservatives Environmental Bill during the meeting with the PM, asking for a thorough and complete rewriting of the Conservatives Party environmental bill",
+   "errors": 3,
+   "refLen": 30,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6507390080013738113.wav",
+   "ref": "layton had asked for changes to the conservatives' environmental bill during the meeting with the pm asking for a thorough and complete rewriting of the conservative party's environmental bill",
+   "hyp": "Leighton had asked for changes to the Conservative Environmental Bill during the meeting with the PM, asking for a thorough and complete rewriting of the Conservative parties environmental bill",
+   "errors": 4,
+   "refLen": 30,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1605300975319497622.wav",
+   "ref": "vatican city's population is around 800 it is the smallest independent country in the world and the country with the lowest population",
+   "hyp": "Vatican City population is around eight hundred. It is the smallest independent country in the world, and a country with the lowest population",
+   "errors": 4,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11265842188315045636.wav",
+   "ref": "vatican city's population is around 800 it is the smallest independent country in the world and the country with the lowest population",
+   "hyp": "Ingstea population is around eight hundred Most independent country in the world and the population",
+   "errors": 12,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7587276269543309929.wav",
+   "ref": "in the warm climate of the middle east the house was not so important",
+   "hyp": "In the warm climate of the Middle East, the house was not so important",
+   "errors": 0,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  }
+ ]
+}

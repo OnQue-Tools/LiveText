@@ -1,0 +1,81 @@
+/* ─── Reset ──────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Window shell — fully transparent ──────────────── */
+html {
+  background: transparent;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+body {
+  background: transparent;
+  overflow: hidden;
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ─── Text box — anchored to bottom, scrolls upward ─── */
+#text-box {
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  /* Scrollable container */
+  max-height: 100vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+
+  /* No interaction chrome */
+  pointer-events: none;
+  cursor: default;
+  -webkit-user-select: none;
+
+  /* Defaults (overridden by payload) */
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 48px;
+  line-height: 1.45;
+  color: #ffffff;
+  direction: rtl;
+  text-align: right;
+  word-break: break-word;
+  white-space: pre-wrap;
+
+  /* Text stroke: paint-order ensures fill sits on top of stroke */
+  paint-order: stroke fill;
+
+  /* Background is transparent until payload sets it */
+  background: transparent;
+}
+
+#text-box::-webkit-scrollbar {
+  display: none;  /* Chrome/Electron */
+}
+
+/* Preserve inline formatting from contenteditable HTML */
+#text-box b, #text-box strong { font-weight: bold; }
+#text-box i, #text-box em     { font-style: italic; }
+#text-box u                   { text-decoration: underline; }
+
+/* Neutralise default margins / sizes from imported / pasted content
+   so the operator's font-size + line-height settings are authoritative. */
+#text-box p, #text-box div, #text-box h1, #text-box h2, #text-box h3,
+#text-box h4, #text-box h5, #text-box h6 {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+}
+#text-box span { font-size: inherit; line-height: inherit; font-family: inherit; }

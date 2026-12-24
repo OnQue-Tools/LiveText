@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'">
+  <title>LiveText — Edit View</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Noto+Serif+Hebrew:wght@300;400;700&family=Heebo:wght@300;400;500;700&family=Rubik:wght@300;400;500;700&family=David+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="edit.css">
+</head>
+<body class="lang-he">
+
+  <div id="edit-toolbar">
+    <button id="edit-btn-bold"      class="fmt-btn" title="Bold (Ctrl+B)"><b>B</b></button>
+    <button id="edit-btn-italic"    class="fmt-btn" title="Italic (Ctrl+I)"><i>I</i></button>
+    <button id="edit-btn-underline" class="fmt-btn" title="Underline (Ctrl+U)"><u>U</u></button>
+    <div class="toolbar-sep"></div>
+    <button id="edit-btn-rtl" class="dir-btn active">RTL</button>
+    <button id="edit-btn-ltr" class="dir-btn">LTR</button>
+    <div class="toolbar-sep"></div>
+    <div class="toolbar-spacer"></div>
+    <button id="edit-btn-find" class="fmt-btn" title="Find in text (Ctrl+F)">🔍</button>
+    <div class="edit-markers-nav" id="edit-markers-nav"></div>
+  </div>
+
+  <!-- Find bar (Ctrl+F) -->
+  <div id="edit-find-bar" style="display:none">
+    <input id="edit-find-input" type="text" placeholder="חפש… / Find…" autocomplete="off" spellcheck="false">
+    <span id="edit-find-count"></span>
+    <button id="edit-find-prev" title="Previous match (Shift+Enter)">◀</button>
+    <button id="edit-find-next" title="Next match (Enter)">▶</button>
+    <button id="edit-find-close" title="Close (Escape)">✕</button>
+  </div>
+
+  <div style="position:relative;flex:1;min-height:0">
+    <div id="edit-editor"
+         contenteditable="true"
+         dir="rtl"
+         spellcheck="false"
+         data-placeholder="הקלד כאן… / Type here…"></div>
+    <div id="edit-live-bar"></div>
+  </div>
+
+  <script src="edit.js"></script>
+</body>
+</html>

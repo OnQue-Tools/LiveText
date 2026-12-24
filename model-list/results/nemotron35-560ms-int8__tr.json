@@ -1,0 +1,622 @@
+{
+ "model": "nemotron35-560ms-int8",
+ "language": "tr",
+ "revision": "ab43d895f5985b1bbab8b6eac8607fcdc05343f3",
+ "metric": "WER",
+ "utterances": 60,
+ "score": 19.97,
+ "scoreAll": 22.75,
+ "emptyLines": 0,
+ "wrongScriptLines": 0,
+ "wrongScriptExamples": [],
+ "forcedBreaks": 0,
+ "forcedBreakLoss": 0,
+ "noiseWords": 0,
+ "rtf": 0.302,
+ "rssPeakMB": 887,
+ "threads": 2,
+ "levelling": true,
+ "limit": null,
+ "items": [
+  {
+   "file": "9621274263356267537.wav",
+   "ref": "usoc'nin lisans iptali yerine kurumumuzda mantıklı değişiklikler yapmaya devam ederek atletlerimizin kulüplerimizin ve yaptıkları sporların çıkarlarına daha iyi hizmet edilebileceği yönündeki beyanına katılıyoruz",
+   "hyp": "Musiyinin lisans iptali yerine kurumuzda mantıklı değişikler yapmaya devam ederek atletlerimizin kulüplerimizin ve yaptıkları sporlarını çıkarlarına daha iyi hizmet edebileceği yönündeki beyağınına katılıyoruz.",
+   "errors": 7,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "882408034882735025.wav",
+   "ref": "beyin patolojisi ve davranış arasındaki bağıntı bilim insanlarını araştırmalarında destekliyor",
+   "hyp": "Beyin patolojisi ve davranış arasındaki bağtı bilim insanlarını araştırmalarında destekliyor.",
+   "errors": 1,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9572130608734252963.wav",
+   "ref": "beyin patolojisi ve davranış arasındaki bağıntı bilim insanlarını araştırmalarında destekliyor",
+   "hyp": "Beyin patolojisi ve davranış arasındaki bağıntı bilim insanlarını araştırmalarında destekliyor.",
+   "errors": 0,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2426737807862249488.wav",
+   "ref": "beyin patolojisi ve davranış arasındaki bağıntı bilim insanlarını araştırmalarında destekliyor",
+   "hyp": "davranış arasındaki bağıntı bilim insanlarını araştırmalarında destekliyor.",
+   "errors": 3,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10921957992542400504.wav",
+   "ref": "bir gözlemci sokaklarında çetelerinin dolaşarak mağazaları yağmalamasıyla bişkek'in bir anarşi durumuna saplandığını söyledi",
+   "hyp": "Bir gözlemci sokaklarında çetelerinin dolaşarak mağazaları yağmalamasıyla bişkekin bir anarşi durumuna saplandığını söyledi.",
+   "errors": 2,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10535511649972840884.wav",
+   "ref": "bir gözlemci sokaklarında çetelerinin dolaşarak mağazaları yağmalamasıyla bişkek'in bir anarşi durumuna saplandığını söyledi",
+   "hyp": "Gözlemce sokaklarında çetelerinin dolaşarak mağazaları yağmalamasıyla bişkekin bir anarşi durumuna saplandığını söyledi.",
+   "errors": 4,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11860238956573012850.wav",
+   "ref": "yapılan iş genelde teorikti fakat program sagittarius galaksisine yönelik gözlemleri taklit etmek için yazılmıştı",
+   "hyp": "Yapılan iş genelde teorikti fakat program Sagitarius galaksine yönelik gözlemleri taklit etmek için yazılmıştı",
+   "errors": 2,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7690949785499510363.wav",
+   "ref": "çoğu modern araştırma teleskobu uygun atmosfer koşullarına sahip ücra bölgelerdeki devasa tesislerdir",
+   "hyp": "Modern araştırma teleskobu uygun atmosfer koşullarına sahip ücra bölgelerdeki devasa tesislerdir.",
+   "errors": 1,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17556572530750651275.wav",
+   "ref": "çoğu modern araştırma teleskobu uygun atmosfer koşullarına sahip ücra bölgelerdeki devasa tesislerdir",
+   "hyp": "Çoğu modern araştırma teleskobu uygun atmosfer koşullarına sahip ücra bölgelerdeki devasal tesislerdir.",
+   "errors": 1,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "583107190790397193.wav",
+   "ref": "paraguay asunción'un 1537'de kurulmasından bu yana yerli kimliğini ve karakterini büyük ölçüde korumayı başardı",
+   "hyp": "Raguay Asinsiyonun bin beş yüz otuz yedi de kurulmasından bu yana yerli kindiğini ve karakterini büyük ölçüde korumayı başardı.",
+   "errors": 8,
+   "refLen": 16,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8936785665979403418.wav",
+   "ref": "paraguay asunción'un 1537'de kurulmasından bu yana yerli kimliğini ve karakterini büyük ölçüde korumayı başardı",
+   "hyp": "Paraguay asnsiyonun bin beş yüz otuz yiddi kurulmasından bu yana yerli kimliğini ve karakterini büyük ölçüde korumayı başardı.",
+   "errors": 6,
+   "refLen": 16,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8845659249103320766.wav",
+   "ref": "erkekler ayakta super-g.'yi avustralyalı mitchell gourley on birinci sırada bitirdi çek yarışmacı oldrich jelinek erkekler oturarak super-g.'de on altıncı bitirdi",
+   "hyp": "Erkekler ayakta süper jeyi Avustralya ve Michelle Golley on birinci sırada bitirdi çek yarışmacı Odrich Jelinek erkekler oturarak süpercide on altıncı bitirdi.",
+   "errors": 10,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7737199873163370997.wav",
+   "ref": "erkekler ayakta super-g.'yi avustralyalı mitchell gourley on birinci sırada bitirdi çek yarışmacı oldrich jelinek erkekler oturarak super-g.'de on altıncı bitirdi",
+   "hyp": "Ergikler ayakta Süper Jaustralyalı Miçel Gorley on birinci sırada bitirdi Çek yarışmacı Celinek erkekler oturarak süpercide on altıncı bitirildi",
+   "errors": 13,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9196789649795616594.wav",
+   "ref": "köprünün brezilya gümrük kontrol noktalarının tamamlanmasının beklendiği eylül 2017'de tamamen faaliyete geçmesi planlanıyor",
+   "hyp": "Köprünün Brezilya gümrük kontrol noktalarının tamamlanmasının beklendiği evlilik mino yedi de tamamen faaliyete geçmesi planlanıyor.",
+   "errors": 3,
+   "refLen": 14,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14141877109820823519.wav",
+   "ref": "köprünün brezilya gümrük kontrol noktalarının tamamlanmasının beklendiği eylül 2017'de tamamen faaliyete geçmesi planlanıyor",
+   "hyp": "Brezilya gümrük kontrol noktalarının tamamlanmasının beklendiği eylül içimini on yedi de tamamen faaliyete geçmesi planlanıyor.",
+   "errors": 4,
+   "refLen": 14,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5811747965380684495.wav",
+   "ref": "köprünün brezilya gümrük kontrol noktalarının tamamlanmasının beklendiği eylül 2017'de tamamen faaliyete geçmesi planlanıyor",
+   "hyp": "Köprünün Brezilya Gümrük kontrol noktalarının tamamlanmasının beklendiği Eylül ekibini on yedi de tamamen faaliyete geçmesi planlanıyor.",
+   "errors": 3,
+   "refLen": 14,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17827111547010752255.wav",
+   "ref": "abd mühendisler birliği 6 inçlik yağışın daha önce zarar gören setleri aşabileceğine ihtimal vermiştir",
+   "hyp": "Abede mühendislerbirliği altı inçlik yağışın daha önce zarar gören setleri aşabileceğine itimal vermiştir.",
+   "errors": 5,
+   "refLen": 14,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "801467900041918814.wav",
+   "ref": "abd mühendisler birliği 6 inçlik yağışın daha önce zarar gören setleri aşabileceğine ihtimal vermiştir",
+   "hyp": "Mühendislerbirliği altı gençlik yağışın daha önce zarar gören setleri aşabileceğini ihtimal vermiştir",
+   "errors": 6,
+   "refLen": 14,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6619657831934129947.wav",
+   "ref": "nemli kıyafetleri ütülemek kurumalarına yardımcı olabilir çoğu otelde odada bulunmasa bile ödünç alınabilecek bir ütü ve ütü masası vardır",
+   "hyp": "kıyafetleri ütülemek kurumalarına yardımcı olabilir çoğu otelde odada bulunmasa bile ödün çalınabilecek bir ütü ve ütü asası vardır.",
+   "errors": 4,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5705697416300019596.wav",
+   "ref": "nemli kıyafetleri ütülemek kurumalarına yardımcı olabilir çoğu otelde odada bulunmasa bile ödünç alınabilecek bir ütü ve ütü masası vardır",
+   "hyp": "Nemli kıyafetleri ütülemek kurumalarına yardımcı olabilir çoğu otelde odada bulunmasa bile ödün çalınabilecek bir ütü ve ütü masası vardır.",
+   "errors": 2,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17267666989294650034.wav",
+   "ref": "kongre 2005 mali yılında müstehcenlik inisiyatifine fon sağlamaya başladı ve fbi'ın 10 yetkilisini yetişkin pornografisi alanına ayırması gerektiğini ifade etti",
+   "hyp": "Kongre ikibin beş mali yılında Müstehenlik İnsiyatifine fon sağlamaya başladı ve FBIn on yetkilisini yetişkin pornografisi alanına ayırması gerektiğini ifade etti.",
+   "errors": 7,
+   "refLen": 21,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2320238371343895975.wav",
+   "ref": "kongre 2005 mali yılında müstehcenlik inisiyatifine fon sağlamaya başladı ve fbi'ın 10 yetkilisini yetişkin pornografisi alanına ayırması gerektiğini ifade etti",
+   "hyp": "Kongre ikin beş mali yılında Müstehenlik insiyatifine fon sağlamaya başladı ve FBIn on yetkilisini yetişkin pornografisi alanına ayırması gerektiğini ifade etti.",
+   "errors": 7,
+   "refLen": 21,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13200922870284139850.wav",
+   "ref": "i̇lk olarak great yarmouth'daki james paget hastanesi'ne kaldırıldı",
+   "hyp": "İk olarak Gret yar mohtaki James Peggot hastanesine kaldırıldı.",
+   "errors": 7,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1719200419560229444.wav",
+   "ref": "i̇lk olarak great yarmouth'daki james paget hastanesi'ne kaldırıldı",
+   "hyp": "Kolarak Great Yar moddaki James Pegget hastanesine kaldırıldı.",
+   "errors": 7,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2931405565339789471.wav",
+   "ref": "bu formatın görüntü oranının en basit tam sayı oranın bulunması için on ikiye bölünür dolayısıyla 3:2 olduğu söylenir",
+   "hyp": "Bu formatın görüntü oranının en basit tam sayı oranının bulunması için on ikiye bölünür. Dolayısıyla üç bölü iki olduğu söylenir.",
+   "errors": 4,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14761815553530083160.wav",
+   "ref": "bu formatın görüntü oranının en basit tam sayı oranın bulunması için on ikiye bölünür dolayısıyla 3:2 olduğu söylenir",
+   "hyp": "Formatın görüntü oranının parantez içinde en basit tam sayı oranın bulunması için on ikiye bölünür dolayısıyla üç bölü iki olduğu söylenir.",
+   "errors": 6,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1386923258902346082.wav",
+   "ref": "kuzeydeki geniş alanlar oldukça az nüfusa sahiptir ve bazıları neredeyse ıssız bir vahşi doğadan oluşmaktadır",
+   "hyp": "Kuzeydeki geniş alanlar oldukça az nüfusa sahiptir ve bazıları neredeyse ıssız bir vahşi doğadan oluşmaktadır.",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16829119282550174836.wav",
+   "ref": "kuzeydeki geniş alanlar oldukça az nüfusa sahiptir ve bazıları neredeyse ıssız bir vahşi doğadan oluşmaktadır",
+   "hyp": "Kuzeydeki geniş alanlar oldukça az nüfusa sahiptir ve bazıları neredeyse ıssız bir vahşi doğadan oluşmaktadır.",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5699802372321017406.wav",
+   "ref": "kuzeydeki geniş alanlar oldukça az nüfusa sahiptir ve bazıları neredeyse ıssız bir vahşi doğadan oluşmaktadır",
+   "hyp": "Kuzeydeki geniş alanlar oldukça az nüfusa sahiptir ve bazıları neredeyse ıssız bir vahşi doğadan oluşmaktadır.",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12308336075461359139.wav",
+   "ref": "aslan sürüleri davranış olarak şaşırtıcı bir şekilde aslanlara fakat diğer büyük kedilere değil benzeyen hayvanlar olan kurt veya köpek sürülerine çok benzer hareket eder ve ayrıca avlarına karşı çok ölümcüldürler",
+   "hyp": "Aslsam sürüleri davranış olarak şaşırtıcı bir şekilde aslanlara fakat diğer büyük kedilere değil benzeyen hayvanlar olan kurt veya köpek sürülerine çok benzer hareket eder ve ayrıca avlarına karşı çok ölümcürdürler.",
+   "errors": 2,
+   "refLen": 30,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16005534840137323244.wav",
+   "ref": "disiplinli savunmaları top hakimiyeti becerileri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçilecek takımın bu olduğu açıkça görülüyordu",
+   "hyp": "Disiplinli savunmaları top hakimiyeti beceleri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçirecek takımın bu olduğu açıkça görülüyordu.",
+   "errors": 2,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1909129089215941638.wav",
+   "ref": "disiplinli savunmaları top hakimiyeti becerileri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçilecek takımın bu olduğu açıkça görülüyordu",
+   "hyp": "Disiplinlini savunmaları top hakimiyeti beceleri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçilecek takımın bu olduğu açıkça görülüyordu.",
+   "errors": 2,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7547590674828186834.wav",
+   "ref": "disiplinli savunmaları top hakimiyeti becerileri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçilecek takımın bu olduğu açıkça görülüyordu",
+   "hyp": "Disiplinli savunmaları top hakimiyeti becerileri ve mükemmel takım çalışmaları onları öne çıkardı ve zor geçilecek takımın bu olduğu açıkça görülüyordu.",
+   "errors": 0,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10660750621675264830.wav",
+   "ref": "tibet meditasyonunun merkezi tanrı yogası'dır çeşitli tanrıların görselleştirilmesiyle enerji kanalları temizlenir çakralar aktif hale getirilir ve aydınlanma bilinci oluşturulur",
+   "hyp": "Meditasyonun merkezi Tanrı Yogasıdır. Çeşitli tanrıların görselleştirilmesiyle enerji kanalları temizlenir, çakralar aktif hale getirilir ve aydınlanma bilinci oluşturulur.",
+   "errors": 4,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9735709957358674696.wav",
+   "ref": "huhne istifa etti ve kabinede yerine milletvekili ed davey getirilecek davey'in boşalttığı ekonomi bakanı koltuğunu milletvekili norman lamb'in alması bekleniyor",
+   "hyp": "Huhne istifa ette ve kabinede yerine milletvekili et Davey getirilecek Daveyin boşaltığı ekonomi bakanı koltuğunu milletvekil Norman Lambın alması bekleniyor.",
+   "errors": 8,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15571324764093859940.wav",
+   "ref": "huhne istifa etti ve kabinede yerine milletvekili ed davey getirilecek davey'in boşalttığı ekonomi bakanı koltuğunu milletvekili norman lamb'in alması bekleniyor",
+   "hyp": "Köyün istifa etti ve kabinede yerine milletvekili Ed Davy getirilecek Davyn boşalttığı ekonomi bakanı koltuğunu milletvekili Norman Lambin alması bekleniyor.",
+   "errors": 6,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14967515431720922082.wav",
+   "ref": "huhne istifa etti ve kabinede yerine milletvekili ed davey getirilecek davey'in boşalttığı ekonomi bakanı koltuğunu milletvekili norman lamb'in alması bekleniyor",
+   "hyp": "İstifa etti ve kabinede yerine milletvekili Et Davy getirilecek Davyin boşantığı ekonomi bakanı koltuğunu milletvekili Norman lamin alması bekleniyor.",
+   "errors": 9,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10993118482905394005.wav",
+   "ref": "aerosmith turnesindeki geriye kalan konserleri iptal etti",
+   "hyp": "Aerosmit turnesindeki geriye kalan konserleri iptal etti",
+   "errors": 1,
+   "refLen": 7,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9972939361756033115.wav",
+   "ref": "aerosmith turnesindeki geriye kalan konserleri iptal etti",
+   "hyp": "Aerosimit turnesindeki geriye kalan konserleri iptal etti",
+   "errors": 1,
+   "refLen": 7,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17044186420928906861.wav",
+   "ref": "aerosmith turnesindeki geriye kalan konserleri iptal etti",
+   "hyp": "Turnesindeki geriye kalan konserleri iptal etti",
+   "errors": 1,
+   "refLen": 7,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "179792729740868981.wav",
+   "ref": "geçen hafta meti apple'ın kendilerine 34 yeni aşırı ısınma olayı hakkında bilgi verdiğini ve şirketin bu olayları ciddi değil sınıfında gördüğünü duyurdu",
+   "hyp": "Geç of Meti Apple in kendine otuz dört yeni aşırı ısınma olayı hakkında bilgi verdiğini ve şirkedin bu olayları ciddi dil sınıfında gördüyordu.",
+   "errors": 10,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16057184476933454379.wav",
+   "ref": "geçen hafta meti apple'ın kendilerine 34 yeni aşırı ısınma olayı hakkında bilgi verdiğini ve şirketin bu olayları ciddi değil sınıfında gördüğünü duyurdu",
+   "hyp": "ETI Apple n kendilerini otuz dört yeni aşırı ısınma olaya hakkında bilgi verdiğini ve şirketin bu olayları ciddi değil sınıfında gördüğünü duyurdu.",
+   "errors": 8,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14943629735705320704.wav",
+   "ref": "geçen hafta meti apple'ın kendilerine 34 yeni aşırı ısınma olayı hakkında bilgi verdiğini ve şirketin bu olayları ciddi değil sınıfında gördüğünü duyurdu",
+   "hyp": "Geçen hafta METI Apple'ın kendilerine otuz dört yeni aşırı ısınma olayı hakkında bilgi verdiğini ve şirketin bu olayları ciddi değil sınıfında gördüğünü duyurdu.",
+   "errors": 2,
+   "refLen": 23,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6699413580375536800.wav",
+   "ref": "her şeyden önce binicilerin büyük kısmı topuklu ve pürüzsüz gayet dar tabanlı binici çizmesi giyer",
+   "hyp": "Her şeyden önce benicilerin büyük kısmı topuklu ve pürüsöz gayetler tavanlı benici çizmesi giyer.",
+   "errors": 6,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7591396812895737823.wav",
+   "ref": "her şeyden önce binicilerin büyük kısmı topuklu ve pürüzsüz gayet dar tabanlı binici çizmesi giyer",
+   "hyp": "Aşedin önce binicilerin büyük bir kısmı topuklu ve pürüsüz gayet dar tabanlı binici çizmesi giyer.",
+   "errors": 4,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1668010856411104606.wav",
+   "ref": "her şeyden önce binicilerin büyük kısmı topuklu ve pürüzsüz gayet dar tabanlı binici çizmesi giyer",
+   "hyp": "Her şeyden önce binicilerin büyük kısmı topuklu ve pürüzsüz gayet dar tabanlı binici çizmesi giyer.",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16562536727814525805.wav",
+   "ref": "ağır vergilendirmeye tabi ülkelere seyahat eden yolcular özellikle alkollü içeceklerden ve tütün mamullerinden bazen önemli ölçüde tasarruf edebilir",
+   "hyp": "Ağır vergilendirmeye tabi ülkelere seyahat eden yolcular özellikle alkollü içeceklerden ve tütün mamilerinden benzer önemli ölçüde tasarruf edebilir.",
+   "errors": 2,
+   "refLen": 18,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11704766969832438740.wav",
+   "ref": "ağır vergilendirmeye tabi ülkelere seyahat eden yolcular özellikle alkollü içeceklerden ve tütün mamullerinden bazen önemli ölçüde tasarruf edebilir",
+   "hyp": "Udı vergilendirmeye tabi ülkelere seyahat eden yolcular özellikle alkolle içeceklerden ve tütün mamüllerinden bazen önemli ölçüde tasarruf edebilir.",
+   "errors": 3,
+   "refLen": 18,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13869861730353276392.wav",
+   "ref": "deneysel aşılardan birinin ebola'nın öldürücülüğünü azalttığı görülse de şu ana dek hiçbir ilacın var olan enfeksiyonu tedavi etmeye uygun olduğu açıkça kanıtlanamamıştır",
+   "hyp": "Deneysel aşılardan birinin Ebolanın öldürücülüğünü azalttığı görülse de şu anadek hiçbir ilacın var olan enfeksiyonunu tedavi etmeye uygun olduğu açıkça kanıtlanamamıştır.",
+   "errors": 5,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "514355874495739030.wav",
+   "ref": "deneysel aşılardan birinin ebola'nın öldürücülüğünü azalttığı görülse de şu ana dek hiçbir ilacın var olan enfeksiyonu tedavi etmeye uygun olduğu açıkça kanıtlanamamıştır",
+   "hyp": "Deneysel aşılardan birinin Ebolanın öldürücülüğünü azalttığı görülse de şu anadek hiçbir ilacın var olan enfeksiyonunu tedavi etmeye uygun olduğu açıkça kanıtlanamamıştır.",
+   "errors": 5,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1660630475620611027.wav",
+   "ref": "deneysel aşılardan birinin ebola'nın öldürücülüğünü azalttığı görülse de şu ana dek hiçbir ilacın var olan enfeksiyonu tedavi etmeye uygun olduğu açıkça kanıtlanamamıştır",
+   "hyp": "Deneysel aşılardan birinin Ebolanın öldürücülüğünü azalttığı görülse de şu ana dek hiçbir ilacın var olan enfeksiyonu tedavi etmeye uygun oldu açıkça kanıtlanamamıştır.",
+   "errors": 3,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16482852810657954602.wav",
+   "ref": "bölge kuzeyde sahel ile güneyde ve batıda ise atlantik okyanusu ile sınırlanmıştır",
+   "hyp": "Bölge kuzeyde Sahel ile güneyde ve batide ise Atlantik Okyanusu ile sınırlanmıştır.",
+   "errors": 1,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15235923237460163866.wav",
+   "ref": "mesela dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan 35 mm'dir",
+   "hyp": "Mesela dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan otsubeş milimetridir.",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8156349437742498295.wav",
+   "ref": "mesela dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan 35 mm'dir",
+   "hyp": "Dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan otuz beş milimetredir.",
+   "errors": 4,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10463484270271750239.wav",
+   "ref": "mesela dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan 35 mm'dir",
+   "hyp": "Dünyadaki en yaygın hareketsiz görüntü fotoğrafçılığı biçimi analog film çağının bitiminde baskın film boyutu olan otuzbeş milimetridir.",
+   "errors": 4,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3660022680912465197.wav",
+   "ref": "finlandiya muhteşem bir tekne gezintisi merkezidir bin göller ülkesinin binlerce adası da vardır bunlar daha çok göllerde ve kıyı takımadaları olarak görülürler",
+   "hyp": "Finlandiya muhteşem bir tekne gezintisi merkezidir Bingöller ülkesinin binlerce adası da vardır bunlar daha çok göllerde ve kıyı takımadaları olarak görülürler.",
+   "errors": 2,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2862975291982255927.wav",
+   "ref": "finlandiya muhteşem bir tekne gezintisi merkezidir bin göller ülkesinin binlerce adası da vardır bunlar daha çok göllerde ve kıyı takımadaları olarak görülürler",
+   "hyp": "Diya muhteşem bir tekne gezintisi merkezidir Bingöller ülkesinin binlerce adası da vardır, bunlar daha çok göllerde ve kıyı takımadaları olarak görülürler.",
+   "errors": 3,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13965833581888568777.wav",
+   "ref": "finlandiya muhteşem bir tekne gezintisi merkezidir bin göller ülkesinin binlerce adası da vardır bunlar daha çok göllerde ve kıyı takımadaları olarak görülürler",
+   "hyp": "Muteşem bir tekne gezintesi merkezidir. Bingöller ülkesinin binlerce adası da vardır bunlar daha çok göllerde ve kıyı takımadaları olarak görülürler.",
+   "errors": 5,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15905786751923318940.wav",
+   "ref": "bu çiftler bebekleri için bir evlat edinme planı yapmayı seçebilirler",
+   "hyp": "Bu çiftler bebekleri için bir evlet edinme plani yapma siçebilirler.",
+   "errors": 4,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7541394901021615118.wav",
+   "ref": "bu çiftler bebekleri için bir evlat edinme planı yapmayı seçebilirler",
+   "hyp": "Bu çiftler bebekleri için bir evlat edinme planı yapmayı seçebilirler.",
+   "errors": 0,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  }
+ ]
+}

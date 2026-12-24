@@ -1,0 +1,131 @@
+/* ─── Reset ──────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Window shell — fully transparent ──────────────── */
+html {
+  background: transparent;
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+}
+
+body {
+  background: transparent;
+  overflow: hidden;
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ─── Text box — anchored to bottom, scrolls upward ─── */
+#text-box {
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  /* Bounded by the window — never grows beyond it.
+     Use overflow:auto + JS-driven scrollTop=scrollHeight to keep the
+     newest line pinned to the bottom. justify-content:flex-end has a
+     well-known overflow bug (overflow direction inverts) so we avoid it. */
+  max-height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  /* Smooth fade on content updates */
+  transition: opacity 80ms ease;
+
+  /* No interaction chrome */
+  pointer-events: none;
+  cursor: default;
+  -webkit-user-select: none;
+
+  /* Defaults (overridden by payload) */
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 48px;
+  line-height: 1.45;
+  color: #ffffff;
+  direction: rtl;
+  text-align: right;
+  word-break: break-word;
+  white-space: normal;
+
+  /* Text stroke: paint-order ensures fill sits on top of stroke */
+  paint-order: stroke fill;
+
+  /* Background is transparent until payload sets it */
+  background: transparent;
+
+  /* Hide scrollbar in Firefox */
+  scrollbar-width: none;
+}
+
+#text-box::-webkit-scrollbar {
+  display: none;
+}
+
+/* Preserve inline formatting from contenteditable HTML */
+#text-box b, #text-box strong { font-weight: bold; }
+#text-box i, #text-box em     { font-style: italic; }
+#text-box u                   { text-decoration: underline; }
+
+/* Neutralise default margins / sizes from imported / pasted content
+   so the operator's font-size + line-height settings are authoritative. */
+#text-box p, #text-box div, #text-box h1, #text-box h2, #text-box h3,
+#text-box h4, #text-box h5, #text-box h6,
+#prompter-text p, #prompter-text div, #prompter-text h1, #prompter-text h2,
+#prompter-text h3, #prompter-text h4, #prompter-text h5, #prompter-text h6 {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+}
+#text-box span, #prompter-text span {
+  font-size: inherit; line-height: inherit; font-family: inherit;
+}
+
+/* ── Prompter mode — proportional mirror of editor ── */
+#prompter-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+  overflow: hidden;
+  color: #fff;
+}
+
+#prompter-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: 'Frank Ruhl Libre', serif;
+  color: #fff;
+  white-space: normal;
+  word-break: break-word;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  box-sizing: border-box;
+}
+
+#prompter-text .livetext-marker {
+  display: inline-block;
+  background: #00e5a0;
+  color: #000;
+  font-size: 0.55em;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin: 0 4px;
+  vertical-align: middle;
+}

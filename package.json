@@ -1,0 +1,72 @@
+{
+  "name": "livetext",
+  "version": "1.1.4",
+  "license": "MIT",
+  "description": "Live translation overlay tool for broadcast use",
+  "homepage": "https://onque.io",
+  "author": {
+    "name": "Onque",
+    "email": "emmanuel@onque.io"
+  },
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "npm test && npm run eval && electron-builder --win --dir --publish never",
+    "dist:win": "npm test && npm run eval && electron-builder --win --publish never",
+    "dist:linux": "npm test && npm run eval && electron-builder --linux --publish never",
+    "test": "node --test \"test/**/*.test.js\"",
+    "fetch-model": "node scripts/fetch-model.js",
+    "eval": "node scripts/fetch-model.js && node scripts/eval-recording.js test-assets/show-16k.wav test-assets/show-reference.txt"
+  },
+  "dependencies": {
+    "docx": "^8.5.0",
+    "mammoth": "^1.12.0",
+    "sherpa-onnx-node": "2.0.1",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "electron": "30.5.1",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "io.onque.livetext",
+    "productName": "LiveText",
+    "asar": true,
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "files": [
+      "*.html",
+      "*.js",
+      "*.css",
+      "ai/**/*",
+      "livetext-icon.svg"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico",
+      "artifactName": "livetext-setup-win.exe"
+    },
+    "nsis": {
+      "oneClick": false
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "build/icon.png",
+      "artifactName": "livetext-linux.appimage"
+    },
+    "asarUnpack": [
+      "node_modules/sherpa-onnx-*/**"
+    ],
+    "extraResources": [
+      {
+        "from": "licenses",
+        "to": "licenses"
+      }
+    ]
+  },
+  "allowScripts": {
+    "electron@30.5.1": true
+  }
+}

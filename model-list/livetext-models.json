@@ -1,0 +1,839 @@
+{
+  "schema": 1,
+  "languages": [
+    {
+      "code": "af",
+      "name": "Afrikaans",
+      "english": "Afrikaans",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "sq",
+      "name": "shqip",
+      "english": "Albanian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ar",
+      "name": "العربية",
+      "english": "Arabic",
+      "dir": "rtl",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "az",
+      "name": "azərbaycan",
+      "english": "Azerbaijani",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "eu",
+      "name": "euskara",
+      "english": "Basque",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "be",
+      "name": "беларуская",
+      "english": "Belarusian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা",
+      "english": "Bengali",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "bs",
+      "name": "bosanski",
+      "english": "Bosnian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "bg",
+      "name": "български",
+      "english": "Bulgarian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ca",
+      "name": "català",
+      "english": "Catalan",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "zh",
+      "name": "中文",
+      "english": "Chinese",
+      "dir": "ltr",
+      "charWrap": true,
+      "soniox": true
+    },
+    {
+      "code": "hr",
+      "name": "hrvatski",
+      "english": "Croatian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "cs",
+      "name": "čeština",
+      "english": "Czech",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "da",
+      "name": "dansk",
+      "english": "Danish",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "english": "Dutch",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "english": "English",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "et",
+      "name": "eesti",
+      "english": "Estonian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "fi",
+      "name": "suomi",
+      "english": "Finnish",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "fr",
+      "name": "français",
+      "english": "French",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "gl",
+      "name": "galego",
+      "english": "Galician",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "english": "German",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "el",
+      "name": "Ελληνικά",
+      "english": "Greek",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "gu",
+      "name": "ગુજરાતી",
+      "english": "Gujarati",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "he",
+      "name": "עברית",
+      "english": "Hebrew",
+      "dir": "rtl",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "english": "Hindi",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "hu",
+      "name": "magyar",
+      "english": "Hungarian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "id",
+      "name": "Indonesia",
+      "english": "Indonesian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "it",
+      "name": "italiano",
+      "english": "Italian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "english": "Japanese",
+      "dir": "ltr",
+      "charWrap": true,
+      "soniox": true
+    },
+    {
+      "code": "kn",
+      "name": "ಕನ್ನಡ",
+      "english": "Kannada",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "kk",
+      "name": "қазақ тілі",
+      "english": "Kazakh",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "english": "Korean",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "lv",
+      "name": "latviešu",
+      "english": "Latvian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "lt",
+      "name": "lietuvių",
+      "english": "Lithuanian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "mk",
+      "name": "македонски",
+      "english": "Macedonian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu",
+      "english": "Malay",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ml",
+      "name": "മലയാളം",
+      "english": "Malayalam",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "mr",
+      "name": "मराठी",
+      "english": "Marathi",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "no",
+      "name": "norsk",
+      "english": "Norwegian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "fa",
+      "name": "فارسی",
+      "english": "Persian",
+      "dir": "rtl",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "pl",
+      "name": "polski",
+      "english": "Polish",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "pt",
+      "name": "português",
+      "english": "Portuguese",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "pa",
+      "name": "ਪੰਜਾਬੀ",
+      "english": "Punjabi",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ro",
+      "name": "română",
+      "english": "Romanian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ru",
+      "name": "русский",
+      "english": "Russian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "sr",
+      "name": "српски",
+      "english": "Serbian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "sk",
+      "name": "slovenčina",
+      "english": "Slovak",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "sl",
+      "name": "slovenščina",
+      "english": "Slovenian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "es",
+      "name": "español",
+      "english": "Spanish",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "sw",
+      "name": "Kiswahili",
+      "english": "Swahili",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "sv",
+      "name": "svenska",
+      "english": "Swedish",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "tl",
+      "name": "Tagalog",
+      "english": "Tagalog",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ta",
+      "name": "தமிழ்",
+      "english": "Tamil",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "te",
+      "name": "తెలుగు",
+      "english": "Telugu",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "th",
+      "name": "ไทย",
+      "english": "Thai",
+      "dir": "ltr",
+      "charWrap": true,
+      "soniox": true
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "english": "Turkish",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "uk",
+      "name": "українська",
+      "english": "Ukrainian",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "ur",
+      "name": "اردو",
+      "english": "Urdu",
+      "dir": "rtl",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "vi",
+      "name": "Tiếng Việt",
+      "english": "Vietnamese",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    },
+    {
+      "code": "cy",
+      "name": "Cymraeg",
+      "english": "Welsh",
+      "dir": "ltr",
+      "charWrap": false,
+      "soniox": true
+    }
+  ],
+  "models": [
+    {
+      "id": "he-ivrit-zipformer2",
+      "version": "1",
+      "kind": "transducer",
+      "tier": "light",
+      "languages": {
+        "he": null
+      },
+      "files": [
+        {
+          "name": "encoder.int8.onnx",
+          "url": "https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he/resolve/ee769a2a13b887f91572eec349458bfb0fe79e7a/sherpa-onnx/encoder.int8.onnx",
+          "size": 70478964,
+          "sha256": "6c6febcb74a09435315a1d872a6539f6e7fc2c333533f14c74edc0e85c49ffcd"
+        },
+        {
+          "name": "decoder.int8.onnx",
+          "url": "https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he/resolve/ee769a2a13b887f91572eec349458bfb0fe79e7a/sherpa-onnx/decoder.int8.onnx",
+          "size": 1049105,
+          "sha256": "feb03e7c8aa761593a9284a6fa1e91259be3702de75f630062256c1a59c5a906"
+        },
+        {
+          "name": "joiner.int8.onnx",
+          "url": "https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he/resolve/ee769a2a13b887f91572eec349458bfb0fe79e7a/sherpa-onnx/joiner.int8.onnx",
+          "size": 771805,
+          "sha256": "1d2c6d8e6dabc5eb52de52e95718e9bdfbffbfe7ead3808fb5ffd74e83bd9cae"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he/resolve/ee769a2a13b887f91572eec349458bfb0fe79e7a/sherpa-onnx/tokens.txt",
+          "size": 17086,
+          "sha256": "e4ebb5e72a6aeef47437a55fa2308ebbedb7c51c557de7a89bf965c23ea9af4a"
+        },
+        {
+          "name": "LICENCE.txt",
+          "url": "https://onque.io/downloads/livetext-licence-cc-by-4.0.txt",
+          "size": 18657,
+          "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+        }
+      ],
+      "config": {
+        "encoder": "encoder.int8.onnx",
+        "decoder": "decoder.int8.onnx",
+        "joiner": "joiner.int8.onnx",
+        "tokens": "tokens.txt",
+        "featureDim": 80,
+        "modelType": "zipformer2"
+      },
+      "textCase": "as-is",
+      "punctuation": true,
+      "source": {
+        "name": "ivrit.ai",
+        "url": "https://huggingface.co/ivrit-ai/zipformer2-66m-streaming-he"
+      },
+      "licence": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "file": "LICENCE.txt"
+      },
+      "downloadMB": 72,
+      "memoryMB": 450,
+      "score": {
+        "he": {
+          "test": "FLEURS read speech",
+          "value": 17
+        }
+      },
+      "realShowTested": {
+        "he": true
+      }
+    },
+    {
+      "id": "fr-zipformer-2023-04-14",
+      "version": "1",
+      "kind": "transducer",
+      "tier": "light",
+      "languages": {
+        "fr": null
+      },
+      "files": [
+        {
+          "name": "encoder-epoch-29-avg-9-with-averaged-model.int8.onnx",
+          "url": "https://huggingface.co/shaojieli/sherpa-onnx-streaming-zipformer-fr-2023-04-14/resolve/3db9565d9633758d6b87b9a7b3dc09ebfb6b2c73/encoder-epoch-29-avg-9-with-averaged-model.int8.onnx",
+          "size": 126655903,
+          "sha256": "47a94a7fdc8dff63d708be4ea0535747640224467f91e238311f1ddbdd09327e"
+        },
+        {
+          "name": "decoder-epoch-29-avg-9-with-averaged-model.onnx",
+          "url": "https://huggingface.co/shaojieli/sherpa-onnx-streaming-zipformer-fr-2023-04-14/resolve/3db9565d9633758d6b87b9a7b3dc09ebfb6b2c73/decoder-epoch-29-avg-9-with-averaged-model.onnx",
+          "size": 2092272,
+          "sha256": "3ef2840b684440e26382af87b2174d25732a9f113f1965cd8abba7ffc5d033fb"
+        },
+        {
+          "name": "joiner-epoch-29-avg-9-with-averaged-model.int8.onnx",
+          "url": "https://huggingface.co/shaojieli/sherpa-onnx-streaming-zipformer-fr-2023-04-14/resolve/3db9565d9633758d6b87b9a7b3dc09ebfb6b2c73/joiner-epoch-29-avg-9-with-averaged-model.int8.onnx",
+          "size": 259572,
+          "sha256": "fc2f3bb851a15a532c6f2422d53eecd1ca949f12b0897e07a852021c30481711"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://huggingface.co/shaojieli/sherpa-onnx-streaming-zipformer-fr-2023-04-14/resolve/3db9565d9633758d6b87b9a7b3dc09ebfb6b2c73/tokens.txt",
+          "size": 4819,
+          "sha256": "37fb3f2a7bcb85e5fff3f1f66be04e6fbb05077a22f56d177fe85704e945fb31"
+        },
+        {
+          "name": "LICENCE.txt",
+          "url": "https://onque.io/downloads/livetext-licence-apache-2.0.txt",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "config": {
+        "encoder": "encoder-epoch-29-avg-9-with-averaged-model.int8.onnx",
+        "decoder": "decoder-epoch-29-avg-9-with-averaged-model.onnx",
+        "joiner": "joiner-epoch-29-avg-9-with-averaged-model.int8.onnx",
+        "tokens": "tokens.txt",
+        "featureDim": 80
+      },
+      "textCase": "sentence",
+      "punctuation": false,
+      "source": {
+        "name": "k2-fsa / icefall",
+        "url": "https://huggingface.co/shaojieli/sherpa-onnx-streaming-zipformer-fr-2023-04-14"
+      },
+      "licence": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "file": "LICENCE.txt"
+      },
+      "downloadMB": 129,
+      "memoryMB": 350,
+      "score": {
+        "fr": {
+          "test": "FLEURS read speech",
+          "value": 12
+        }
+      },
+      "realShowTested": {
+        "fr": false
+      }
+    },
+    {
+      "id": "ru-vosk-small-int8",
+      "version": "1",
+      "kind": "transducer",
+      "tier": "light",
+      "languages": {
+        "ru": null
+      },
+      "files": [
+        {
+          "name": "encoder.int8.onnx",
+          "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16/resolve/31fa603e4f31279c6e1f7600fed13dc4312663ab/encoder.int8.onnx",
+          "size": 26214060,
+          "sha256": "e0db705e94ec35d803b1df4f40cda23d064e1142977c80ab288430b109777a9d"
+        },
+        {
+          "name": "decoder.onnx",
+          "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16/resolve/31fa603e4f31279c6e1f7600fed13dc4312663ab/decoder.onnx",
+          "size": 2093080,
+          "sha256": "89b3088a9e20e1ef7f2e85ce1a3478afe6a9c4ac57369cabcc4beb8e95328ea0"
+        },
+        {
+          "name": "joiner.int8.onnx",
+          "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16/resolve/31fa603e4f31279c6e1f7600fed13dc4312663ab/joiner.int8.onnx",
+          "size": 259417,
+          "sha256": "b55784b071ab7512eab4c7c44e4f5478284ef33c83562cc6a249b972515a31e5"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16/resolve/31fa603e4f31279c6e1f7600fed13dc4312663ab/tokens.txt",
+          "size": 6388,
+          "sha256": "93bbbc0bae6b78c0bbb743d4aa9fded3bb5ff3aac5f0200e3a769a5a05e0fdf6"
+        },
+        {
+          "name": "LICENCE.txt",
+          "url": "https://onque.io/downloads/livetext-licence-apache-2.0.txt",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "config": {
+        "encoder": "encoder.int8.onnx",
+        "decoder": "decoder.onnx",
+        "joiner": "joiner.int8.onnx",
+        "tokens": "tokens.txt",
+        "featureDim": 80
+      },
+      "textCase": "sentence",
+      "punctuation": false,
+      "source": {
+        "name": "Vosk (Alpha Cephei)",
+        "url": "https://huggingface.co/alphacep/vosk-model-small-streaming-ru"
+      },
+      "licence": {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "file": "LICENCE.txt"
+      },
+      "downloadMB": 29,
+      "memoryMB": 250,
+      "score": {
+        "ru": {
+          "test": "FLEURS read speech",
+          "value": 9
+        }
+      },
+      "realShowTested": {
+        "ru": false
+      }
+    },
+    {
+      "id": "nemotron35-560ms-int8",
+      "version": "1",
+      "kind": "transducer-lang",
+      "tier": "accurate",
+      "languages": {
+        "en": "en-US",
+        "es": "es-US",
+        "fr": "fr-FR",
+        "de": "de-DE",
+        "it": "it-IT",
+        "pt": "pt-BR",
+        "nl": "nl-NL",
+        "ru": "ru-RU",
+        "ar": "ar-AR",
+        "ko": "ko-KR",
+        "vi": "vi-VN",
+        "hi": "hi-IN"
+      },
+      "files": [
+        {
+          "name": "encoder.int8.onnx",
+          "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11/resolve/ab43d895f5985b1bbab8b6eac8607fcdc05343f3/encoder.int8.onnx",
+          "size": 657601403,
+          "sha256": "012e9321373af99021415e0b0eb3ec827b4be3153be6f30d9b448fe65e896e68"
+        },
+        {
+          "name": "decoder.int8.onnx",
+          "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11/resolve/ab43d895f5985b1bbab8b6eac8607fcdc05343f3/decoder.int8.onnx",
+          "size": 14978075,
+          "sha256": "19f9c98fc6d0a2c33a65a43b36fdb2e914c26c0aa9764be3aebc502a1e982fb0"
+        },
+        {
+          "name": "joiner.int8.onnx",
+          "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11/resolve/ab43d895f5985b1bbab8b6eac8607fcdc05343f3/joiner.int8.onnx",
+          "size": 9504438,
+          "sha256": "4101c7c679a0bc30483794b27a059e34e79232aa2068d78d51231a22c8b0d7ce"
+        },
+        {
+          "name": "tokens.txt",
+          "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-nemotron-3.5-asr-streaming-0.6b-560ms-int8-2026-06-11/resolve/ab43d895f5985b1bbab8b6eac8607fcdc05343f3/tokens.txt",
+          "size": 131440,
+          "sha256": "729cc103155bafa785f9cd45746cd41cabe97eab7182fc04d594129587958f8a"
+        },
+        {
+          "name": "LICENCE.txt",
+          "url": "https://onque.io/downloads/livetext-licence-openmdw-1.1.txt",
+          "size": 2716,
+          "sha256": "082a6310b41ee4260a4080e8b1aa43bc63ca982847347aaf27fa35ba5dae2813"
+        }
+      ],
+      "config": {
+        "encoder": "encoder.int8.onnx",
+        "decoder": "decoder.int8.onnx",
+        "joiner": "joiner.int8.onnx",
+        "tokens": "tokens.txt",
+        "featureDim": 128,
+        "endpoint": {
+          "rule1": 2.4,
+          "rule2": 1,
+          "rule3": 30
+        }
+      },
+      "textCase": "as-is",
+      "punctuation": true,
+      "source": {
+        "name": "NVIDIA",
+        "url": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+      },
+      "licence": {
+        "name": "OpenMDW-1.1",
+        "url": "https://openmdw.ai/license/1-1/",
+        "file": "LICENCE.txt"
+      },
+      "downloadMB": 682,
+      "memoryMB": 1600,
+      "score": {
+        "en": {
+          "test": "FLEURS read speech",
+          "value": 10
+        },
+        "es": {
+          "test": "FLEURS read speech",
+          "value": 4
+        },
+        "fr": {
+          "test": "FLEURS read speech",
+          "value": 11
+        },
+        "de": {
+          "test": "FLEURS read speech",
+          "value": 12
+        },
+        "it": {
+          "test": "FLEURS read speech",
+          "value": 8
+        },
+        "pt": {
+          "test": "FLEURS read speech",
+          "value": 8
+        },
+        "nl": {
+          "test": "FLEURS read speech",
+          "value": 12
+        },
+        "ru": {
+          "test": "FLEURS read speech",
+          "value": 11
+        },
+        "ar": {
+          "test": "FLEURS read speech",
+          "value": 11
+        },
+        "ko": {
+          "test": "FLEURS read speech",
+          "value": 8
+        },
+        "vi": {
+          "test": "FLEURS read speech",
+          "value": 11
+        },
+        "hi": {
+          "test": "FLEURS read speech",
+          "value": 10
+        }
+      },
+      "realShowTested": {
+        "en": false,
+        "es": false,
+        "fr": false,
+        "de": false,
+        "it": false,
+        "pt": false,
+        "nl": false,
+        "ru": false,
+        "ar": false,
+        "ko": false,
+        "vi": false,
+        "hi": false
+      }
+    }
+  ]
+}

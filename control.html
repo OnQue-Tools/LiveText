@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; img-src 'self' data:; connect-src 'none'">
+  <title>LiveText — Control</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Noto+Serif+Hebrew:wght@300;400;700&family=Heebo:wght@300;400;500;700&family=Rubik:wght@300;400;500;700&family=David+Libre:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="control.css">
+</head>
+<body class="lang-he">
+  <div id="app">
+
+    <!-- Virtual document — invisible source of truth for prompter content -->
+    <div id="virtual-doc"
+         style="position:absolute; left:-99999px; top:-99999px;
+                width:800px; font-family:'Frank Ruhl Libre', serif;
+                font-size:48px; line-height:1.6; direction:rtl;
+                visibility:hidden; pointer-events:none;"
+         dir="rtl"
+         aria-hidden="true"></div>
+
+    <!-- ══════════════ LEFT: EDITOR PANEL ══════════════ -->
+    <div id="editor-panel">
+
+      <!-- Toolbar -->
+      <div id="toolbar">
+        <button id="btn-bold"      class="fmt-btn" title="Bold (Ctrl+B)"><b>B</b></button>
+        <button id="btn-italic"    class="fmt-btn" title="Italic (Ctrl+I)"><i>I</i></button>
+        <button id="btn-underline" class="fmt-btn" title="Underline (Ctrl+U)"><u>U</u></button>
+        <div class="toolbar-sep"></div>
+        <button id="btn-rtl" class="dir-btn active" title="Right-to-Left">RTL</button>
+        <button id="btn-ltr" class="dir-btn"        title="Left-to-Right">LTR</button>
+        <div class="toolbar-sep"></div>
+        <button id="btn-clear"         class="action-btn" title="Clear editor content">נקה / Clear</button>
+        <button id="btn-clear-display" class="action-btn" title="Hide output display without deleting text (Escape)">נקה תצוגה / Hide</button>
+        <button id="btn-push"          class="action-btn push-btn" title="Push to output (Ctrl+Enter)">שלח / Push ↵</button>
+        <span id="ai-onair" class="ai-onair" hidden><span class="lang-he" dir="rtl">AI בשידור</span><span class="lang-en">AI ON AIR</span></span>
+        <div class="toolbar-sep"></div>
+        <!-- Page navigation (livetext mode) -->
+        <div id="live-nav-group" title="Browse pre-written text">
+          <button id="btn-nav-prev" class="action-btn nav-btn" title="Previous page (Ctrl+↑)">◀</button>
+          <button id="btn-nav-live" class="nav-live-btn" title="Go Live (Home)">● <span class="lang-he">חי</span><span class="lang-en">LIVE</span></button>
+          <button id="btn-nav-next" class="action-btn nav-btn" title="Next page (Ctrl+↓)">▶</button>
+        </div>
+        <div class="toolbar-sep"></div>
+        <button id="btn-add-marker" class="action-btn marker-btn" title="Add marker at cursor position (Ctrl+M)">⚑ <span class="lang-he">סמן</span><span class="lang-en">Mark</span></button>
+        <button id="btn-open-edit" class="action-btn" title="Open detached edit window (Ctrl+Shift+E)">✎ <span class="lang-he">עריכה</span><span class="lang-en">Edit Win</span></button>
+        <button id="btn-reposition" class="action-btn" title="Reposition output window">⊹ <span class="lang-he">מיקום</span><span class="lang-en">Reposition</span></button>
+        <div class="toolbar-sep"></div>
+        <!-- Text colour palette -->
+        <div class="color-palette-wrap" title="Text colour (Ctrl+Shift+C)">
+          <button class="palette-toggle" id="btn-palette-fg" title="Text colour">
+            <span class="palette-icon" id="palette-fg-preview">A</span>
+          </button>
+          <div class="color-palette" id="palette-fg">
+            <span class="palette-label"><span class="lang-he">צבע טקסט</span><span class="lang-en">Text colour</span></span>
+            <div class="palette-swatches">
+              <button class="swatch" data-color="#ffffff" style="background:#ffffff" title="White"></button>
+              <button class="swatch" data-color="#ffff00" style="background:#ffff00" title="Yellow"></button>
+              <button class="swatch" data-color="#00e5a0" style="background:#00e5a0" title="Accent"></button>
+              <button class="swatch" data-color="#ff4757" style="background:#ff4757" title="Red"></button>
+              <button class="swatch" data-color="#ffa502" style="background:#ffa502" title="Orange"></button>
+              <button class="swatch" data-color="#70a1ff" style="background:#70a1ff" title="Blue"></button>
+              <button class="swatch" data-color="#eccc68" style="background:#eccc68" title="Gold"></button>
+              <button class="swatch" data-color="#000000" style="background:#000000;border-color:#555" title="Black"></button>
+            </div>
+            <div class="palette-custom-row">
+              <label><span class="lang-he">בחר</span><span class="lang-en">Custom</span></label>
+              <input type="color" id="fg-custom-color" value="#ffffff">
+              <button id="btn-fg-custom" class="action-btn"><span class="lang-he">החל</span><span class="lang-en">Apply</span></button>
+            </div>
+            <button class="palette-clear-btn" id="btn-fg-clear"><span class="lang-he">נקה צבע</span><span class="lang-en">Clear colour</span></button>
+          </div>
+        </div>
+        <!-- Highlight palette -->
+        <div class="color-palette-wrap" title="Highlight (Ctrl+Shift+H)">
+          <button class="palette-toggle" id="btn-palette-hl" title="Highlight">
+            <span class="palette-icon hl-icon" id="palette-hl-preview">▮</span>
+          </button>
+          <div class="color-palette" id="palette-hl">
+            <span class="palette-label"><span class="lang-he">סימון לוליית</span><span class="lang-en">Highlight</span></span>
+            <div class="palette-swatches">
+              <button class="swatch" data-color="#ffff00" style="background:#ffff00" title="Yellow"></button>
+              <button class="swatch" data-color="#00e5a0" style="background:#00e5a0" title="Green"></button>
+              <button class="swatch" data-color="#ff4757" style="background:#ff4757" title="Red"></button>
+              <button class="swatch" data-color="#ffa502" style="background:#ffa502" title="Orange"></button>
+              <button class="swatch" data-color="#70a1ff" style="background:#70a1ff" title="Blue"></button>
+              <button class="swatch" data-color="#ff6b81" style="background:#ff6b81" title="Pink"></button>
+              <button class="swatch" data-color="#eccc68" style="background:#eccc68" title="Gold"></button>
+              <button class="swatch" data-color="transparent" style="background:transparent;border-color:#555" title="None">✕</button>
+            </div>
+            <div class="palette-custom-row">
+              <label><span class="lang-he">בחר</span><span class="lang-en">Custom</span></label>
+              <input type="color" id="hl-custom-color" value="#ffff00">
+              <button id="btn-hl-custom" class="action-btn"><span class="lang-he">החל</span><span class="lang-en">Apply</span></button>
+            </div>
+            <button class="palette-clear-btn" id="btn-hl-clear"><span class="lang-he">הסר סימון</span><span class="lang-en">Remove highlight</span></button>
+          </div>
+        </div>
+        <div class="toolbar-sep"></div>
+        <button id="btn-find" class="action-btn" title="Find in text (Ctrl+F)">🔍 <span class="lang-he">חפש</span><span class="lang-en">Find</span></button>
+        <div class="toolbar-sep"></div>
+        <select id="lang-select" class="lang-select" title="Switch language">
+          <option value="he">עברית</option>
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="it">Italiano</option>
+          <option value="nl">Nederlands</option>
+          <option value="pt">Português</option>
+        </select>
+      </div>
+
+      <!-- Find bar (Ctrl+F) -->
+      <div id="find-bar" style="display:none">
+        <input id="find-input" type="text" placeholder="חפש… / Find…" autocomplete="off" spellcheck="false">
+        <span id="find-count"></span>
+        <button id="find-prev" title="Previous match (Shift+Enter)">◀</button>
+        <button id="find-next" title="Next match (Enter)">▶</button>
+        <button id="find-close" title="Close (Escape)">✕</button>
+      </div>
+
+      <!-- Main editing area -->
+      <div id="editor-wrap">
+        <div id="editor"
+             contenteditable="true"
+             dir="rtl"
+             spellcheck="false"
+             data-placeholder="הקלד כאן… / Type here…"></div>
+        <div id="preview-view-controls" style="display:none">
+          <button id="preview-zoom-out" type="button" title="Zoom out / הקטן">−</button>
+          <span id="preview-zoom-readout">100%</span>
+          <button id="preview-zoom-in" type="button" title="Zoom in / הגדל">+</button>
+          <button id="preview-view-reset" type="button" title="Reset view / איפוס תצוגה">⛶</button>
+        </div>
+      </div>
+
+      <!-- Inline edit area — only visible in prompter mode (2/3 of editor panel) -->
+      <div id="prompter-inline-editor"
+           contenteditable="true"
+           dir="rtl"
+           spellcheck="false"
+           data-placeholder="הקלד כאן… / Type here…"></div>
+
+      <!-- Viewport indicator — lives inside editor-panel so it is clipped -->
+      <div id="viewport-indicator"></div>
+
+      <!-- Custom right-click context menu (Move output here) -->
+      <div id="lt-context-menu" class="lt-context-menu" style="display:none">
+        <button type="button" data-action="move-output">
+          ▶ <span class="lang-he">הזז פלט לכאן</span><span class="lang-en">Move output here</span>
+        </button>
+        <button type="button" data-action="set-marker">
+          ⚑ <span class="lang-he">הוסף סמן</span><span class="lang-en">Set marker</span>
+        </button>
+        <div class="lt-context-sep"></div>
+        <button type="button" data-action="cut" data-needs-selection="1">
+          ✂ <span class="lang-he">גזור</span><span class="lang-en">Cut</span>
+        </button>
+        <button type="button" data-action="copy" data-needs-selection="1">
+          ⧉ <span class="lang-he">העתק</span><span class="lang-en">Copy</span>
+        </button>
+        <button type="button" data-action="paste">
+          ✎ <span class="lang-he">הדבק</span><span class="lang-en">Paste</span>
+        </button>
+        <button type="button" data-action="highlight" data-needs-selection="1">
+          ▮ <span class="lang-he">הדגש</span><span class="lang-en">Highlight</span>
+        </button>
+      </div>
+
+
+
+      <!-- Session log -->
+      <div id="session-log-panel">
+        <div id="session-log-header">
+          <span>יומן / Session Log</span>
+          <span id="log-file-warn" class="log-file-warn" hidden>
+            ⚠ <span class="lang-he">היומן לא נשמר לקובץ</span><span class="lang-en">Not saved to file</span>
+          </span>
+          <span class="log-header-end">
+            <span id="log-count">0 רשומות / entries</span>
+            <button id="btn-log-export" type="button" class="action-btn log-export-btn" title="Save the whole Session Log as a Word file / שמירת כל היומן כקובץ Word">
+              📄 <span class="lang-he">ייצא ל-Word</span><span class="lang-en">Export Word</span>
+            </button>
+          </span>
+        </div>
+        <div id="session-log"></div>
+      </div>
+
+    </div><!-- /editor-panel -->
+
+    <!-- ══════════════ RIGHT: SETTINGS PANEL (tabbed) ══════════════ -->
+    <div id="settings-panel">
+
+      <!-- Always-visible mode + prompter controls -->
+      <div id="mode-bar">
+        <div class="output-mode-btns">
+          <button class="output-mode-btn active" data-mode="livetext">
+            <span class="mode-icon">✍</span>
+            <span class="mode-name"><span class="lang-he">טקסט חי</span><span class="lang-en">Live Text</span></span>
+          </button>
+          <button class="output-mode-btn" data-mode="prompter">
+            <span class="mode-icon">📜</span>
+            <span class="mode-name"><span class="lang-he">טלפרומפטר</span><span class="lang-en">Prompter</span></span>
+          </button>
+        </div>
+        <div id="prompter-screen-section" style="display:none">
+          <div class="mode-bar-row">
+            <select id="prompter-display-select">
+              <option value=""><span class="lang-he">ברירת מחדל</span><span class="lang-en">Default</span></option>
+            </select>
+            <button id="btn-open-prompter" class="action-btn" style="background:var(--accent);color:#000;font-weight:700;border-color:var(--accent);white-space:nowrap">
+              &#9654; <span class="lang-he">פתח</span><span class="lang-en">Open</span>
+            </button>
+            <button id="btn-close-prompter" class="action-btn danger-btn" style="white-space:nowrap">
+              &#x238B; <span class="lang-he">סגור</span><span class="lang-en">Close</span>
+            </button>
+            <button id="btn-open-prompter-preview" class="action-btn" title="Open a movable preview window that mirrors the prompter output" style="white-space:nowrap">
+              &#9633; <span class="lang-he">תצוגה מקדימה</span><span class="lang-en">Preview</span>
+            </button>
+          </div>
+        </div>
+        <div id="prompter-zoom-section" style="display:none">
+          <div class="mode-bar-row">
+            <label style="font-size:11px;white-space:nowrap">Zoom</label>
+            <input type="range" id="prompter-zoom" min="1.0" max="5.0" step="0.1" value="2.0" style="flex:1">
+            <span id="prompter-zoom-val" style="font-size:13px;font-weight:700;color:var(--accent);white-space:nowrap">2.0×</span>
+            <button id="btn-prompter-sync-editor" class="action-btn prompter-sync-btn" title="Toggle whether the editor scrolls with the output">
+              🔒 <span class="lang-he">סנכרון</span><span class="lang-en">Sync</span>
+            </button>
+          </div>
+        </div>
+      </div><!-- /mode-bar -->
+
+      <!-- Tab bar -->
+      <div id="tab-bar">
+        <button class="tab-btn active" data-tab="markers" title="Jump Markers">⚑</button>
+        <button class="tab-btn" data-tab="text">
+          <span class="lang-he">טקסט</span><span class="lang-en">Text</span>
+        </button>
+        <button class="tab-btn" data-tab="nikud" title="ניקוד / Nikud">
+          <span class="lang-he">ניקוד</span><span class="lang-en">Nikud</span>
+        </button>
+        <button class="tab-btn" data-tab="presets">
+          <span class="lang-he">קבועות</span><span class="lang-en">Presets</span>
+        </button>
+        <button class="tab-btn" data-tab="keys" title="Key Bindings">
+          <span class="lang-he">מקשים</span><span class="lang-en">Keys</span>
+        </button>
+        <button class="tab-btn" data-tab="midi" title="MIDI Control">MIDI</button>
+        <button class="tab-btn" data-tab="ai" title="AI captions">
+          <span class="lang-he" dir="rtl">תמלול AI</span><span class="lang-en">AI</span>
+        </button>
+      </div><!-- /tab-bar -->
+
+      <!-- Pitch control — always visible below tabs, only functional in Prompter mode -->
+      <div id="pitch-bar">
+        <div id="pitch-bar-header" class="open">
+          <span id="pitch-bar-title"><span class="lang-he">מהירות / Pitch</span><span class="lang-en">Pitch</span></span>
+          <span id="pitch-bar-toggle-icon">▼</span>
+        </div>
+        <div class="pitch-bar-inner" id="pitch-bar-inner">
+          <div class="pitch-labels">
+            <span class="pitch-label">↑ <span class="lang-he">למעלה</span><span class="lang-en">Up</span></span>
+            <span class="pitch-label pitch-stop-label">■ <span class="lang-he">עצור</span><span class="lang-en">Stop</span></span>
+            <span class="pitch-label">↓ <span class="lang-he">למטה</span><span class="lang-en">Down</span></span>
+          </div>
+          <div class="pitch-track">
+            <div class="pitch-center-mark"></div>
+            <input type="range" id="scroll-pitch" min="-10" max="10" step="0.25" value="0">
+          </div>
+          <div class="pitch-readout">
+            <span id="scroll-speed-val">■ Stop</span>
+            <button id="btn-scroll-stop" class="action-btn">
+              <span class="lang-he">עצור</span><span class="lang-en">Stop</span>
+            </button>
+          </div>
+          <!-- Voice follow: shown only while AI listens in prompter mode (ai/voice-follow.js) -->
+          <div id="follow-bar" class="follow-bar" hidden>
+            <button id="btn-follow" class="action-btn follow-btn active" type="button" aria-pressed="true">
+              <span class="lang-he">מעקב קולי</span><span class="lang-en">Voice follow</span>
+            </button>
+            <span id="follow-status" class="follow-status"></span>
+          </div>
+        </div>
+      </div><!-- /pitch-bar -->
+
+      <!-- ── TAB: Text ── -->
+      <div class="tab-content" data-tab="text">
+      <div id="settings-scroll-text" class="tab-scroll">
+
+        <!-- Typography -->
+        <div class="settings-section">
+          <div class="section-title">טיפוגרפיה / Typography</div>
+          <div class="ctrl-row">
+            <label>פונט / Font</label>
+            <select id="font-family">
+              <option value="Frank Ruhl Libre">Frank Ruhl Libre</option>
+              <option value="Noto Serif Hebrew">Noto Serif Hebrew</option>
+              <option value="Heebo">Heebo</option>
+              <option value="Rubik">Rubik</option>
+              <option value="David Libre">David Libre</option>
+            </select>
+          </div>
+          <div class="ctrl-row">
+            <label>גודל / Size</label>
+            <input type="number" id="font-size-num" value="48" min="12" max="200" class="narrow-num">
+            <input type="range"  id="font-size-slider" min="12" max="200" value="48">
+            <span id="font-size-val">48</span>px
+          </div>
+          <div class="ctrl-row">
+            <label>צבע / Color</label>
+            <input type="color" id="text-color" value="#ffffff">
+          </div>
+          <div class="ctrl-row">
+            <label>עיצוב / Format</label>
+            <div class="btn-group">
+              <button id="settings-bold"      class="fmt-btn" title="Bold"><b>B</b></button>
+              <button id="settings-italic"    class="fmt-btn" title="Italic"><i>I</i></button>
+              <button id="settings-underline" class="fmt-btn" title="Underline"><u>U</u></button>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <label>יישור / Align</label>
+            <div class="btn-group">
+              <button class="align-btn active" data-align="right"  title="Align right">⫠</button>
+              <button class="align-btn"        data-align="center" title="Center">≡</button>
+              <button class="align-btn"        data-align="left"   title="Align left">⫟</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lines -->
+        <div class="settings-section">
+          <div class="section-title">שורות / Lines</div>
+          <div class="ctrl-row">
+            <label>מקס׳ / Max lines</label>
+            <input type="number" id="max-lines" value="3" min="1" max="20" class="narrow-num">
+          </div>
+        </div>
+
+        <!-- Stroke -->
+        <div class="settings-section">
+          <div class="section-title">מתאר / Stroke</div>
+          <div class="ctrl-row">
+            <label>צבע / Color</label>
+            <input type="color" id="stroke-color" value="#000000">
+          </div>
+          <div class="ctrl-row">
+            <label>עובי / Width</label>
+            <input type="range" id="stroke-width" min="0" max="10" step="0.5" value="0">
+            <span id="stroke-width-val">0</span>px
+          </div>
+        </div>
+
+        <!-- Background -->
+        <div class="settings-section">
+          <div class="section-title">רקע / Background</div>
+          <div class="ctrl-row">
+            <label>צבע / Color</label>
+            <input type="color" id="bg-color" value="#000000">
+          </div>
+          <div class="ctrl-row">
+            <label>שקיפות / Opacity</label>
+            <input type="range" id="bg-opacity" min="0" max="100" value="0">
+            <span id="bg-opacity-val">0</span>%
+          </div>
+          <div class="ctrl-row">
+            <label>ריפוד / Padding</label>
+            <input type="range" id="padding" min="0" max="60" value="16">
+            <span id="padding-val">16</span>px
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <div class="section-title">שוליים / Margins</div>
+          <div class="ctrl-row">
+            <label>שוליים אופקיים / H. Margin</label>
+            <input type="range" id="padding-h" min="0" max="400" value="16">
+            <span id="padding-h-val">16</span>px
+          </div>
+        </div>
+
+      </div><!-- /tab-scroll-text -->
+      </div><!-- /tab-content text -->
+
+      <!-- ── TAB: Presets & Export ── -->
+      <div class="tab-content" data-tab="presets">
+      <div class="tab-scroll">
+
+        <div class="settings-section">
+          <div class="section-title">הגדרות קבועות / Presets</div>
+          <div class="ctrl-row">
+            <select id="preset-load">
+              <option value="">טען הגדרה… / Load preset…</option>
+              <option value="__lower_third">Lower Third Hebrew</option>
+              <option value="__full_subtitle">Full Subtitle</option>
+              <option value="__minimal">Minimal Transparent</option>
+            </select>
+            <button id="btn-load-preset" class="action-btn">טען / Load</button>
+          </div>
+          <div class="ctrl-row">
+            <input type="text" id="preset-name" placeholder="שם הגדרה… / Preset name…" class="text-input">
+            <button id="btn-save-preset" class="action-btn">שמור / Save</button>
+          </div>
+        </div>
+
+        <div class="settings-section export-section">
+          <div class="section-title">ייצוא תמלול / Export Session</div>
+          <div class="ctrl-row">
+            <label>שם קובץ / Filename</label>
+            <input type="text" id="export-filename" value="livetext-session" class="text-input">
+          </div>
+          <div class="ctrl-row">
+            <label>פורמט / Format</label>
+            <div class="btn-group">
+              <button class="fmt-select-btn active" data-fmt="txt">TXT</button>
+              <button class="fmt-select-btn"        data-fmt="docx">DOCX</button>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <button id="btn-export" class="action-btn export-btn full-width">ייצא / Export</button>
+          </div>
+          <div id="export-status"></div>
+        </div>
+
+        <div class="settings-section about-section">
+          <div class="section-title">אודות / About</div>
+          <img src="livetext-icon.svg" alt="LiveText" class="about-logo">
+          <div class="about-app">LiveText</div>
+          <div class="about-version" id="about-version">v1.0.0</div>
+          <div class="about-desc">
+            <span class="lang-he">כלי תרגום חי לשידור</span>
+            <span class="lang-en">Live translation overlay for broadcast</span>
+          </div>
+          <div class="about-divider"></div>
+          <div class="about-creator">
+            <span class="about-label">יוצר / Creator</span>
+            <span class="about-name">Emmanuel Ferron</span>
+          </div>
+          <div class="about-creator">
+            <span class="about-label">אתר / Website</span>
+            <a class="about-link" id="about-link" href="#">onque.io</a>
+          </div>
+          <div class="about-divider"></div>
+          <div class="about-actions">
+            <button id="btn-open-help"  class="action-btn">מדריך / User Guide</button>
+            <button id="btn-open-about" class="action-btn">אודות / About</button>
+          </div>
+        </div>
+
+      </div><!-- /tab-scroll -->
+      </div><!-- /tab-content presets -->
+
+      <!-- ── TAB: Markers ── -->
+      <div class="tab-content active" data-tab="markers">
+      <div class="tab-scroll">
+
+        <div class="settings-section">
+          <div class="section-title">סמני קפיצה / Jump Markers</div>
+          <p class="markers-hint">
+            <span class="lang-he">הוסף סמן עם <kbd>Ctrl+M</kbd> או כפתור ⚑. לחץ "קפוץ" למעבר לסמן.</span>
+            <span class="lang-en">Add a marker with <kbd>Ctrl+M</kbd> or the ⚑ button. Click "Jump" to go to it.</span>
+          </p>
+          <div class="ctrl-row">
+            <input type="text" id="marker-label-input" placeholder="Label (optional)" class="text-input">
+            <button id="btn-insert-marker" class="action-btn">⚑ <span class="lang-he">הוסף</span><span class="lang-en">Add</span></button>
+          </div>
+          <div class="ctrl-row">
+            <button id="btn-clear-markers" class="action-btn full-width danger-btn">
+              <span class="lang-he">מחק את כל הסמנים</span><span class="lang-en">Clear all markers</span>
+            </button>
+          </div>
+          <div class="ctrl-row">
+            <button id="btn-go-live" class="action-btn full-width go-live-btn">
+              ● <span class="lang-he">חזור לשידור חי</span><span class="lang-en">Go Live</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <div class="section-title">
+            <span class="lang-he">רשימת סמנים</span><span class="lang-en">Marker List</span>
+            <span id="markers-count"></span>
+          </div>
+          <div id="markers-list">
+            <div class="markers-empty">
+              <span class="lang-he">אין סמנים עדיין</span><span class="lang-en">No markers yet</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /tab-scroll -->
+      </div><!-- /tab-content markers -->
+
+      <!-- ── TAB: Nikud ── -->
+      <div class="tab-content" data-tab="nikud">
+      <div class="tab-scroll">
+
+        <div class="settings-section">
+          <div class="section-title">ניקוד / Nikud</div>
+          <p class="markers-hint">
+            <span class="lang-he">לחץ על סימן ניקוד להוספתו לאחר התו בנבחר. קיצור: Alt+1–9.</span>
+            <span class="lang-en">Click a nikud to insert it after the cursor. Shortcut: Alt+1–9.</span>
+          </p>
+          <div class="nikud-grid">
+            <button class="nikud-btn" data-nikud="&#x05B7;" title="Patah"><span dir="rtl">א&#x05B7;</span><span class="nikud-name">Patah</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B8;" title="Qamats"><span dir="rtl">א&#x05B8;</span><span class="nikud-name">Qamats</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B6;" title="Segol"><span dir="rtl">א&#x05B6;</span><span class="nikud-name">Segol</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B5;" title="Tsere"><span dir="rtl">א&#x05B5;</span><span class="nikud-name">Tsere</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B4;" title="Hiriq"><span dir="rtl">א&#x05B4;</span><span class="nikud-name">Hiriq</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B9;" title="Holam"><span dir="rtl">א&#x05B9;</span><span class="nikud-name">Holam</span></button>
+            <button class="nikud-btn" data-nikud="&#x05BB;" title="Qubuts"><span dir="rtl">א&#x05BB;</span><span class="nikud-name">Qubuts</span></button>
+            <button class="nikud-btn" data-nikud="&#x05BC;" title="Dagesh/Shuruk"><span dir="rtl">א&#x05BC;</span><span class="nikud-name">Dagesh</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B0;" title="Shva"><span dir="rtl">א&#x05B0;</span><span class="nikud-name">Shva</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B2;" title="Hataf Patah"><span dir="rtl">א&#x05B2;</span><span class="nikud-name">H.Patah</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B3;" title="Hataf Qamats"><span dir="rtl">א&#x05B3;</span><span class="nikud-name">H.Qamats</span></button>
+            <button class="nikud-btn" data-nikud="&#x05B1;" title="Hataf Segol"><span dir="rtl">א&#x05B1;</span><span class="nikud-name">H.Segol</span></button>
+          </div>
+        </div>
+
+      </div><!-- /tab-scroll nikud -->
+      </div><!-- /tab-content nikud -->
+
+      <!-- ── TAB: Keys ── -->
+      <div class="tab-content" data-tab="keys">
+      <div class="tab-scroll">
+        <div class="settings-section">
+          <div class="section-title"><span class="lang-he">קיצורי מקשים</span><span class="lang-en">Key Bindings</span></div>
+          <p class="markers-hint">
+            <span class="lang-he">לחץ על שורה כדי לשנות קיצור. Escape לביטול.</span>
+            <span class="lang-en">Click a row to rebind. Press Escape to cancel.</span>
+          </p>
+          <div id="bindings-list"></div>
+          <div class="ctrl-row" style="margin-top:12px">
+            <button id="btn-reset-bindings" class="action-btn full-width danger-btn">
+              <span class="lang-he">אפס הכל</span><span class="lang-en">Reset All</span>
+            </button>
+          </div>
+        </div>
+      </div><!-- /tab-scroll keys -->
+      </div><!-- /tab-content keys -->
+
+      <!-- ── TAB: MIDI ── -->
+      <div class="tab-content" data-tab="midi">
+      <div class="tab-scroll">
+        <div class="settings-section">
+          <div class="section-title"><span class="lang-he">בקרת MIDI</span><span class="lang-en">MIDI Control</span></div>
+          <p class="markers-hint">
+            <span class="lang-he">חבר בקר MIDI ולחץ "למד" כדי למפות פעולה.</span>
+            <span class="lang-en">Connect a MIDI controller and click "Learn" to map an action.</span>
+          </p>
+          <div id="midi-status" class="midi-status"><span class="lang-he">מאתחל…</span><span class="lang-en">Initialising…</span></div>
+          <div id="midi-list"></div>
+          <div class="ctrl-row" style="margin-top:12px">
+            <button id="btn-clear-midi" class="action-btn full-width danger-btn">
+              <span class="lang-he">נקה הכל</span><span class="lang-en">Clear All</span>
+            </button>
+          </div>
+        </div>
+      </div><!-- /tab-scroll midi -->
+      </div><!-- /tab-content midi -->
+
+      <!-- ── TAB: AI captions ── -->
+      <div class="tab-content" data-tab="ai">
+      <div class="tab-scroll">
+        <div class="settings-section">
+          <div class="section-title"><span class="lang-he" dir="rtl">תמלול AI</span><span class="lang-en">AI Captions</span></div>
+          <div class="ctrl-row">
+            <label for="ai-language"><span class="lang-he">שפה</span><span class="lang-en">Language</span></label>
+            <select id="ai-language"></select>
+          </div>
+          <div class="ctrl-row ai-engine-row">
+            <label><span class="lang-he">מנוע</span><span class="lang-en">Engine</span></label>
+            <div class="ai-engines">
+              <div id="ai-offline-radios" class="ai-engines"></div>
+              <label class="ai-radio" id="ai-soniox-radio" hidden>
+                <input type="radio" name="ai-engine" value="soniox" disabled>
+                <span class="ai-radio-body">
+                  <span><span class="lang-he" dir="rtl">מקוון - Soniox (המפתח שלך)</span><span class="lang-en">Online - Soniox (your key)</span></span>
+                  <span class="ai-price"><span class="lang-he" dir="rtl">כ-$0.12 לשעה</span><span class="lang-en">about $0.12 per hour</span></span>
+                </span>
+              </label>
+              <div>
+                <button id="ai-manage" class="action-btn" type="button"><span class="lang-he">ניהול שפות לא מקוונות…</span><span class="lang-en">Manage offline languages…</span></button>
+              </div>
+              <div id="ai-choice-hint" class="ai-choice-hint"></div>
+            </div>
+          </div>
+          <div class="ctrl-row ai-key-row">
+            <label><span class="lang-he">מפתח</span><span class="lang-en">Key</span></label>
+            <div class="ai-key">
+              <div class="ai-key-actions">
+                <button id="ai-key-enter" class="action-btn" type="button"><span class="lang-he">הזן מפתח…</span><span class="lang-en">Enter key…</span></button>
+                <button id="ai-key-remove" class="action-btn" type="button" hidden><span class="lang-he">הסר מפתח</span><span class="lang-en">Remove key</span></button>
+                <a id="ai-key-get" class="ai-link" href="#" data-url="https://console.soniox.com/"><span class="lang-he">קבל מפתח</span><span class="lang-en">Get a key</span></a>
+                <a id="ai-key-pricing" class="ai-link" href="#" data-url="https://soniox.com/pricing"><span class="lang-he">מחירים</span><span class="lang-en">Pricing</span></a>
+              </div>
+              <form id="ai-key-form" class="ai-key-form" hidden autocomplete="off">
+                <input id="ai-key-input" type="password" autocomplete="off" spellcheck="false" aria-label="Soniox key">
+                <button id="ai-key-save" class="action-btn" type="submit"><span class="lang-he">שמור</span><span class="lang-en">Save</span></button>
+                <button id="ai-key-cancel" class="action-btn" type="button"><span class="lang-he">ביטול</span><span class="lang-en">Cancel</span></button>
+              </form>
+              <div id="ai-key-msg" class="ai-key-msg"></div>
+            </div>
+          </div>
+          <div class="ctrl-row">
+            <label><span class="lang-he">כניסה</span><span class="lang-en">Input</span></label>
+            <select id="ai-device"></select>
+          </div>
+          <div class="ctrl-row">
+            <label><span class="lang-he">עוצמה</span><span class="lang-en">Level</span></label>
+            <div id="ai-level" class="ai-level"></div>
+          </div>
+          <div id="ai-prompter-hint" class="ai-prompter-hint" hidden><span class="lang-he" dir="rtl">במצב טלפרומפטר ה-AI מזיז את הטקסט לפי הדיבור ולא כותב כתוביות</span><span class="lang-en">In prompter mode, AI moves the script to follow the speaker. It doesn't write captions.</span></div>
+          <div class="ctrl-row">
+            <button id="ai-start" class="action-btn full-width ai-start-btn">
+              <span class="ai-when-idle"><span class="lang-he" dir="rtl">● הפעל כתוביות AI</span><span class="lang-en">● Start AI captions</span></span>
+              <span class="ai-when-running"><span class="lang-he" dir="rtl">■ עצור כתוביות AI</span><span class="lang-en">■ Stop AI captions</span></span>
+            </button>
+          </div>
+          <div class="ctrl-row">
+            <label><span class="lang-he">מצב</span><span class="lang-en">Status</span></label>
+            <div id="ai-status" class="ai-status"></div>
+          </div>
+        </div>
+        <div class="settings-section">
+          <label class="ai-names-label" for="ai-names" data-names-mode="boost"><span class="lang-he">שמות לתוכנית (שם בכל שורה)</span><span class="lang-en">Names for this show (one per line)</span></label>
+          <label class="ai-names-label" for="ai-names" data-names-mode="replace"><span class="lang-he">תיקונים: שמיעה ← תצוגה</span><span class="lang-en">Corrections: heard → shown</span></label>
+          <textarea id="ai-names" class="ai-names" dir="auto" spellcheck="false" rows="6"></textarea>
+        </div>
+      </div><!-- /tab-scroll ai -->
+      </div><!-- /tab-content ai -->
+
+    </div><!-- /settings-panel -->
+
+  </div><!-- /app -->
+
+<!-- ══════════════════════ SETUP WIZARD ══════════════════════ -->
+<div id="wizard-overlay" style="display:none" class="wizard-root">
+
+  <a href="#" id="wizard-skip">
+    ✕ <span class="lang-he">דלג על הגדרות / Skip setup</span><span class="lang-en">✕ Skip setup</span>
+  </a>
+
+  <div class="wizard-frame">
+
+    <div class="wizard-header">
+      <img src="livetext-icon.svg" alt="LiveText" class="wizard-logo">
+      <div class="wizard-title" id="wizard-title">LiveText</div>
+      <div class="wizard-subtitle" id="wizard-subtitle">
+        <span class="lang-he">מה נעשה היום?</span><span class="lang-en">What are you doing today?</span>
+      </div>
+    </div>
+
+    <div class="wizard-progress" id="wizard-progress"></div>
+
+    <div class="wizard-body" id="wizard-body">
+      <!-- Dynamic content injected per step -->
+    </div>
+
+    <div class="wizard-footer">
+      <button id="wizard-back" class="wizard-btn wizard-btn-ghost" style="visibility:hidden">
+        ← <span class="lang-he">חזור</span><span class="lang-en">Back</span>
+      </button>
+      <div class="wizard-footer-spacer"></div>
+      <button id="wizard-next" class="wizard-btn wizard-btn-primary" disabled>
+        <span class="lang-he">המשך</span><span class="lang-en">Next</span> →
+      </button>
+    </div>
+
+  </div>
+</div>
+
+  <!-- Standalone reposition modal -->
+  <div id="reposition-modal" style="display:none"
+       class="wizard-root" role="dialog" aria-modal="true">
+    <div class="wizard-frame" style="max-width:680px">
+      <div class="wizard-header" style="margin-bottom:12px">
+        <span class="wizard-logo" style="font-size:28px">⊹</span>
+        <h2 class="wizard-title" id="rp-title" style="margin:0 0 0 10px;font-size:1.1rem">
+          <span class="lang-he">מיקום הפלט</span><span class="lang-en">Position Output</span>
+        </h2>
+      </div>
+      <div class="wizard-body" style="min-height:0">
+        <div class="wizard-mapper-wrap">
+          <div id="rp-zoom-bar">
+            <button id="rp-zoom-out" class="rp-zoom-btn" title="Zoom out">−</button>
+            <span id="rp-zoom-label">100%</span>
+            <button id="rp-zoom-in"  class="rp-zoom-btn" title="Zoom in">+</button>
+            <button id="rp-zoom-fit" class="rp-zoom-btn rp-zoom-fit-btn" title="Fit all displays">⊡ <span class="lang-he">הכל</span><span class="lang-en">Fit</span></button>
+          </div>
+          <div id="rp-mapper" class="wizard-mapper-canvas"></div>
+          <div class="wizard-quick-row">
+            <button class="wizard-quick-btn" data-rq="lowerThird"><span class="lang-he">שליש תחתון</span><span class="lang-en">Lower Third</span></button>
+            <button class="wizard-quick-btn" data-rq="topStrip"><span class="lang-he">רצועה עליונה</span><span class="lang-en">Top Strip</span></button>
+            <button class="wizard-quick-btn" data-rq="center"><span class="lang-he">מרכז</span><span class="lang-en">Center</span></button>
+            <button class="wizard-quick-btn" data-rq="fullscreen"><span class="lang-he">מסך מלא</span><span class="lang-en">Fullscreen</span></button>
+          </div>
+          <div class="wizard-pos-grid">
+            <label>X</label><input type="number" class="wiz-pos-input" id="rp-pos-x">
+            <label>Y</label><input type="number" class="wiz-pos-input" id="rp-pos-y">
+            <label>W</label><input type="number" class="wiz-pos-input" id="rp-pos-w">
+            <label>H</label><input type="number" class="wiz-pos-input" id="rp-pos-h">
+          </div>
+        </div>
+      </div>
+      <div class="wizard-footer" style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);display:flex;justify-content:flex-end;gap:10px">
+        <button id="rp-close" class="wizard-next">
+          <span class="lang-he">סגור</span><span class="lang-en">Close</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quit confirmation modal -->
+  <div id="quit-modal" class="quit-modal" style="display:none">
+    <div class="quit-modal-card">
+      <div class="quit-modal-title">
+        <span class="lang-he">לסגור את LiveText?</span>
+        <span class="lang-en">Quit LiveText?</span>
+      </div>
+      <div class="quit-modal-body">
+        <span class="lang-he">האם לשמור את הפרויקט (טקסט, סמנים והגדרות) לפני היציאה?</span>
+        <span class="lang-en">Save the project (text, markers and settings) before quitting?</span>
+      </div>
+      <div id="quit-modal-status" class="quit-modal-status"></div>
+      <div class="quit-modal-actions">
+        <button id="quit-save"    class="action-btn primary-btn">
+          <span class="lang-he">💾 שמור פרויקט ויציאה</span><span class="lang-en">💾 Save Project &amp; Quit</span>
+        </button>
+        <button id="quit-save-word" class="action-btn">
+          <span class="lang-he">📄 ייצא ל-Word ויציאה</span><span class="lang-en">📄 Export Word &amp; Quit</span>
+        </button>
+        <button id="quit-discard" class="action-btn danger-btn">
+          <span class="lang-he">יציאה ללא שמירה</span><span class="lang-en">Discard &amp; Quit</span>
+        </button>
+        <button id="quit-cancel"  class="action-btn">
+          <span class="lang-he">ביטול</span><span class="lang-en">Cancel</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offline languages panel -->
+  <div id="models-modal" class="quit-modal" style="display:none">
+    <div class="quit-modal-card models-card" role="dialog" aria-modal="true" aria-labelledby="models-title">
+      <div class="models-head">
+        <div id="models-title" class="quit-modal-title">
+          <span class="lang-he">שפות לא מקוונות</span>
+          <span class="lang-en">Offline languages</span>
+        </div>
+        <button id="models-close" class="action-btn" type="button" aria-label="×">×</button>
+      </div>
+      <div id="models-notice" class="quit-modal-status error"></div>
+      <div id="models-body" class="models-body"></div>
+    </div>
+  </div>
+
+  <script src="midi-pitch.js"></script>
+  <script src="quit-export.js"></script>
+  <script src="control.js"></script>
+  <script src="ai/config.js"></script>
+  <script src="ai/languages.js"></script>
+  <script src="ai/model-choice.js"></script>
+  <script src="ai/ai-choice.js"></script>
+  <script src="ai/composer.js"></script>
+  <script src="ai/corrections.js"></script>
+  <script src="ai/capture.js"></script>
+  <script src="ai/on-air.js"></script>
+  <script src="ai/ai-capture.js"></script>
+  <script src="ai/ai-controller.js"></script>
+  <script src="ai/ai-panel.js"></script>
+  <script src="ai/model-rows.js"></script>
+  <script src="ai/models-panel.js"></script>
+  <script src="ai/follow-words.js"></script>
+  <script src="ai/follow-align.js"></script>
+  <script src="ai/follow-session.js"></script>
+  <script src="ai/voice-follow.js"></script>
+</body>
+</html>

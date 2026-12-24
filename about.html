@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'">
+  <title>About LiveText</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    span.lang-he { direction: rtl; unicode-bidi: isolate; } /* Hebrew labels read right-to-left; never on body.lang-he (layout stays LTR) */
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start; /* centring clipped the logo when the content is taller than the window */
+      text-align: center;
+      padding: 28px 40px;
+      overflow-y: auto; /* a window shorter than the content scrolls instead of clipping */
+      gap: 0;
+    }
+    body > * { flex-shrink: 0; } /* keep the divider and rows from squeezing when the window is short */
+    .about-badge {
+      width: 72px;
+      height: 72px;
+      display: block;
+      margin-bottom: 14px;
+      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+    }
+    .about-title {
+      font-size: 26px;
+      font-weight: 800;
+      color: #e8eaf0;
+      margin-bottom: 2px;
+    }
+    .about-version {
+      font-size: 12px;
+      color: #5a6070;
+      margin-bottom: 12px;
+      letter-spacing: 0.08em;
+    }
+    .about-tagline {
+      font-size: 14px;
+      color: #9da3b4;
+      margin-bottom: 24px;
+      max-width: 300px;
+      line-height: 1.5;
+    }
+    .about-divider {
+      width: 100%;
+      height: 1px;
+      background: #2c3040;
+      margin: 4px 0 20px;
+    }
+    .about-row {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    .about-row-value .lang-he, .about-row-value .lang-en { display: block; }
+    .about-row-label { color: #5a6070; }
+    .about-row-value { color: #e8eaf0; font-weight: 600; }
+    .about-link {
+      color: #00e5a0;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .about-link:hover { text-decoration: underline; }
+    .about-footer {
+      margin-top: 22px;
+      font-size: 11px;
+      color: #5a6070;
+    }
+  </style>
+</head>
+<body>
+
+  <img src="livetext-icon.svg" alt="LiveText" class="about-badge">
+  <div class="about-title">LiveText</div>
+  <div class="about-version" id="about-version">VERSION</div>
+  <p class="about-tagline">
+    כלי כתוביות ותרגום חי לשידור<br>
+    Live translation overlay tool for broadcast use
+  </p>
+
+  <div class="about-divider"></div>
+
+  <div class="about-row">
+    <span class="about-row-label">יוצר / Creator</span>
+    <span class="about-row-value">Emmanuel Ferron</span>
+  </div>
+  <div class="about-row">
+    <span class="about-row-label">חברה / Company</span>
+    <span class="about-row-value">onque.io</span>
+  </div>
+  <div class="about-row">
+    <span class="about-row-label">אתר / Website</span>
+    <a class="about-link" id="site-link" href="#">onque.io</a>
+  </div>
+  <div class="about-row">
+    <span class="about-row-label">פלטפורמה / Platform</span>
+    <span class="about-row-value">Electron · Node.js</span>
+  </div>
+
+  <div class="about-row">
+    <span class="about-row-label">מודל זיהוי דיבור / Speech model</span>
+    <span class="about-row-value"><span class="lang-he">מודלי הדיבור יורדים בנפרד, כל אחד עם הרישיון שלו (לשונית AI ← ניהול שפות לא מקוונות)</span><span class="lang-en">Speech models are downloaded separately. Each comes with its licence (AI tab → Manage offline languages).</span></span>
+  </div>
+  <div class="about-row">
+    <span class="about-row-label">רכיבים / Components</span>
+    <span class="about-row-value">sherpa-onnx (Apache-2.0), ONNX Runtime (MIT)</span>
+  </div>
+
+  <div class="about-footer">Copyright © 2026 Emmanuel Ferron · onque.io<br>All rights reserved.</div>
+
+  <script src="about.js"></script>
+</body>
+</html>

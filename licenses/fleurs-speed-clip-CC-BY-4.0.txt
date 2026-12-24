@@ -1,0 +1,12 @@
+Speed-check audio clip: ai/assets/speed-check-16k.wav
+Dataset: FLEURS (google/fleurs), English (en_us), test split
+Source: https://huggingface.co/datasets/google/fleurs
+Author: Google
+License: CC-BY-4.0
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The clip joins two FLEURS recordings, in this order, cut to 20.0 s and
+converted to 16-bit PCM mono 16 kHz. It is used by LiveText only to time
+how fast an offline speech model runs on the user's computer.
+
+Recording ids: 12741024238657315067, 9055240296608129734

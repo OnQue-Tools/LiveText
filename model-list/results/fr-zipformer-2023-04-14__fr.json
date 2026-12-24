@@ -1,0 +1,622 @@
+{
+ "model": "fr-zipformer-2023-04-14",
+ "language": "fr",
+ "revision": "3db9565d9633758d6b87b9a7b3dc09ebfb6b2c73",
+ "metric": "WER",
+ "utterances": 60,
+ "score": 12.15,
+ "scoreAll": 14.21,
+ "emptyLines": 0,
+ "wrongScriptLines": 0,
+ "wrongScriptExamples": [],
+ "forcedBreaks": 32,
+ "forcedBreakLoss": 0,
+ "noiseWords": 0,
+ "rtf": 0.061,
+ "rssPeakMB": 338,
+ "threads": 2,
+ "levelling": true,
+ "limit": null,
+ "items": [
+  {
+   "file": "7105431834829365765.wav",
+   "ref": "les voyageurs à destination de pays où les taxes sont élevées peuvent parfois faire des économies considérables en particulier sur des produits comme les boissons alcoolisées ou le tabac",
+   "hyp": "Les voyageurs à destination de pays où les taques sont élevés peuvent parfois faire des économies considérables en particulier sur des produits comme les boissons alcoolisées ou le tavac",
+   "errors": 3,
+   "refLen": 29,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8412394508646602569.wav",
+   "ref": "les voyageurs à destination de pays où les taxes sont élevées peuvent parfois faire des économies considérables en particulier sur des produits comme les boissons alcoolisées ou le tabac",
+   "hyp": "Les voyageurs à destination de pays ou les taxes sont élevés peuvent parfois faire des économies considérables en particulier sur des produits comme les bassons alculisés ou le tabac",
+   "errors": 4,
+   "refLen": 29,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15519386366944716971.wav",
+   "ref": "les voyageurs à destination de pays où les taxes sont élevées peuvent parfois faire des économies considérables en particulier sur des produits comme les boissons alcoolisées ou le tabac",
+   "hyp": "Les voyageurs à destination de pays où les taxes sont élevés peuvent parfois faire des économies considérables en particulier sur des produits comme les boissons alcoolisées ou le tabac",
+   "errors": 1,
+   "refLen": 29,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17999210160761730950.wav",
+   "ref": "le groupe aerosmith a annulé les derniers concerts de sa tournée",
+   "hyp": "Le groupe aerosmith a annulé les derniers concerts de sa tournée",
+   "errors": 0,
+   "refLen": 11,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14682302550249108464.wav",
+   "ref": "le groupe aerosmith a annulé les derniers concerts de sa tournée",
+   "hyp": "Le groupe aerosmith a annulé les derniers concerts de sa tournée",
+   "errors": 0,
+   "refLen": 11,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17467158799788389101.wav",
+   "ref": "il s'agit de l'un des parcs d'attraction les plus connus en afrique du sud et considéré comme le fleuron des parcs nationaux sud-africains sanparks",
+   "hyp": "Il s'agit de l'un des parcs d'attractions les plus connus en afrique du sud et considéré comme le feron des parcs nationaux sud africains samparc",
+   "errors": 3,
+   "refLen": 28,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3661632639400662062.wav",
+   "ref": "il s'agit de l'un des parcs d'attraction les plus connus en afrique du sud et considéré comme le fleuron des parcs nationaux sud-africains sanparks",
+   "hyp": "Il s'agit de l'un des parcs d'attractions les plus connus en afrique du sud est considéré comme le fleuron des parcs nationaux sud africains samparcs",
+   "errors": 3,
+   "refLen": 28,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9118106854415790987.wav",
+   "ref": "il s'agit de l'un des parcs d'attraction les plus connus en afrique du sud et considéré comme le fleuron des parcs nationaux sud-africains sanparks",
+   "hyp": "Il s'agit de l'un des parcs d'attractions les plus connus en afrique du sud et considéré comme le fleuron des parcs nationaux sud africains",
+   "errors": 2,
+   "refLen": 28,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8969527857548188961.wav",
+   "ref": "tout comme la lune exerce une traction sur la terre provoquant des marées la voie lactée exerce une force sur la galaxie du sagittaire",
+   "hyp": "Tout comme la lune exerce une traction sur la terre provoquant des marais la voie lactée exerce une force sur la galaxie du salitaire",
+   "errors": 2,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7989253100718399733.wav",
+   "ref": "la surface de la lune est constituée de pierres et de poussière sa couche extérieure est appelée la croûte",
+   "hyp": "La surface de la lune est constituée de pierre et de poussière s'accouche extérieure est appelée la croûte",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12907873963009218833.wav",
+   "ref": "la surface de la lune est constituée de pierres et de poussière sa couche extérieure est appelée la croûte",
+   "hyp": "La surface de la lune est constituée de pierre et de poussière sa couche extérieure est appelée la croûte",
+   "errors": 1,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7073693305905105658.wav",
+   "ref": "la surface de la lune est constituée de pierres et de poussière sa couche extérieure est appelée la croûte",
+   "hyp": "La surface de la ligne est constituée de pierres de poussière sa couche extérieure est appelée à croûte",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3186650348647403380.wav",
+   "ref": "étant donné que les plumes de dinosaure n'ont pas une tige entièrement développée que l'on appelle rachis mais montrent cependant d'autres caractéristiques propres aux plumes barbes et barbules les chercheurs en ont déduit que le rachis était probablement un développement évolutif ultérieur à ces autres caractéristiques",
+   "hyp": "Étant donné que les plumes de dinosaures n'ont pas une tige entièrement développée que l'on appelle rachi mais montrent cependant d'autres caractéristiques propres aux plumes ba Rbes et barbules les chercheurs en ont déduit que les rachers étaient probablement un développement évolutif ultérieur à ces autres caractéristiques",
+   "errors": 7,
+   "refLen": 49,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4339248674352394665.wav",
+   "ref": "étant donné que les plumes de dinosaure n'ont pas une tige entièrement développée que l'on appelle rachis mais montrent cependant d'autres caractéristiques propres aux plumes barbes et barbules les chercheurs en ont déduit que le rachis était probablement un développement évolutif ultérieur à ces autres caractéristiques",
+   "hyp": "Étant donné que les plumes de dinosaures n'ont pas une tige entièrement développée que l'on appelle rachi mais montre cependant d'autres caractéristiques propres aux plumes barbes et Barbules les chercheurs en ont déduits que le rachis était probablement en développement évolutif ultérieur à ces autres caractéristiques",
+   "errors": 5,
+   "refLen": 49,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "118005971910520590.wav",
+   "ref": "premièrement la plupart des cavaliers portent des bottes d'équitation avec un talon et une semelle lisse et assez étroite",
+   "hyp": "Premièrement la plupart des cavaliers portent des bottes d'équitation avec un talon et une semelle lisse et assez étroite",
+   "errors": 0,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12217957387078475556.wav",
+   "ref": "le travail effectué était principalement théorique mais le programme a été écrit pour simuler les observations faites de la galaxie du sagittaire",
+   "hyp": "Le travail effectué était principalement théorique le programme a été écrit pour simuler les observations faites de la galaxie du sagittaire",
+   "errors": 1,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14854767305593977510.wav",
+   "ref": "le travail effectué était principalement théorique mais le programme a été écrit pour simuler les observations faites de la galaxie du sagittaire",
+   "hyp": "Le travail effectué était principalement théorique mais le programme a été écrit pour simuler les observations faites de la galaxie du sagittaire",
+   "errors": 0,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14361567643536061453.wav",
+   "ref": "le vatican compte environ 800 habitants c'est le plus petit pays indépendant au monde et le moins peuplé",
+   "hyp": "Le vatican compte environ huit cents habitants c'est le plus petit pays indépendant au monde et le moins peuplé",
+   "errors": 2,
+   "refLen": 19,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15942080413960253441.wav",
+   "ref": "tout le monde fait partie de la société et utilise les systèmes de transport quasiment tout le monde se plaint des systèmes de transport",
+   "hyp": "Tout le monde fait partie de la société et utilise des systèmes de transport quasiment tout le monde se plain d'ystème de transport",
+   "errors": 4,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3598665689422649485.wav",
+   "ref": "tout le monde fait partie de la société et utilise les systèmes de transport quasiment tout le monde se plaint des systèmes de transport",
+   "hyp": "Tout le monde fait partie de la société utilise les systèmes de transport quasiment tout le monde super des systèmes de transport",
+   "errors": 3,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9747669897173511466.wav",
+   "ref": "l'usage de l'enregistrement vidéo a mené à de grandes découvertes dans l'interprétation des micro-expressions c'est-à-dire des expressions faciales durant quelques millisecondes",
+   "hyp": "De l'enregistrement vidéo a mené à de grandes et ouvertes dans l'interprétation des micros expressions c'est à dire expression faciale durant quelques millisones",
+   "errors": 9,
+   "refLen": 28,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "171450178198153804.wav",
+   "ref": "l'usage de l'enregistrement vidéo a mené à de grandes découvertes dans l'interprétation des micro-expressions c'est-à-dire des expressions faciales durant quelques millisecondes",
+   "hyp": "L'usage de l'enregistrement vidéo a mené à de grandes découvertes dans l'interprétation des micro expressions c'est à dire des expressions faciales durant quelques millises",
+   "errors": 1,
+   "refLen": 28,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17508721816441963353.wav",
+   "ref": "cela ressemble au ski de randonnée de type alpin ainsi qu'à l'alpinisme sans toutefois incorporer en général ces activités qui se pratiquent sur des terrains accidentés et qui exigent l'utilisation de skis et de bottes beaucoup plus rigides",
+   "hyp": "Cela ressemble au ski de randonnée de type alpin ainsi qu'à l'alpinisme sans toutefois incorporer en général ses activités qui se pratiquent sur des terres accidentés et qui exig Ent l'utilisation de ski et de bates beaucoup plus rigides",
+   "errors": 6,
+   "refLen": 41,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "856406402163437028.wav",
+   "ref": "cela ressemble au ski de randonnée de type alpin ainsi qu'à l'alpinisme sans toutefois incorporer en général ces activités qui se pratiquent sur des terrains accidentés et qui exigent l'utilisation de skis et de bottes beaucoup plus rigides",
+   "hyp": "Cela ressemble au ski de la randonnée de type alpin ainsi qu'à l'alpinisme sans toutefois incorporer en général ses activités qui se pratiquent sur des drames accidentés Qui existent l'utilisation de skis de bottes beaucoup plus rigides",
+   "errors": 6,
+   "refLen": 41,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2470164086297473470.wav",
+   "ref": "usa gymnastics et l'usoc ont le même objectif rendre la gymnastique ainsi que d'autres sports aussi sûrs que possible pour que les athlètes puissent poursuivre leurs rêves dans un environnement sûr positif et responsabilisant",
+   "hyp": "Ues al gymnastique de lussoc ont le même objectif rendre la gymnastique ainsi que d'autres sports aussi sûrs que possible pour que les athlète S puissent poursuivre le rêve dans un environnement sûr positif et responsabilisant",
+   "errors": 9,
+   "refLen": 36,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7555885479938165020.wav",
+   "ref": "le terme « civilisation » est dérivé du mot latin « civilis » qui signifie civil et qui est apparenté aux mots latins « civis » qui signifie citoyen et « civitas » qui veut dire grande ville ou ville-état et qui indique aussi, en quelque sorte, la taille de la société à laquelle il se rapporte",
+   "hyp": "Le terme civilisation est dérivé du mot latin civilis qui signifie civil et qui est apparenté aux mots latins sivis qui Signifie citoyen et civitas qui veut dire grande ville ou ville êta et qui indique aussi en quelque sorte la taille de la société à laquelle il se rapportent",
+   "errors": 3,
+   "refLen": 50,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4679551722475820359.wav",
+   "ref": "le terme « civilisation » est dérivé du mot latin « civilis » qui signifie civil et qui est apparenté aux mots latins « civis » qui signifie citoyen et « civitas » qui veut dire grande ville ou ville-état et qui indique aussi, en quelque sorte, la taille de la société à laquelle il se rapporte",
+   "hyp": "Le terme civilisation est dérivé du mot latin civilis qui signifie civil et qui apparenté au mot latin civice qui signifie citoyen et Civitas qui veut dire grande ville ouville état et qui indique aussi en quelque sorte la taille de la société à laquelle ils se rapportent",
+   "errors": 9,
+   "refLen": 50,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8475041387621209979.wav",
+   "ref": "le terme « civilisation » est dérivé du mot latin « civilis » qui signifie civil et qui est apparenté aux mots latins « civis » qui signifie citoyen et « civitas » qui veut dire grande ville ou ville-état et qui indique aussi, en quelque sorte, la taille de la société à laquelle il se rapporte",
+   "hyp": "Le terme civilisation est dérivé du mot latin civilis qui signifie civil et quitte apparenté au mot latin sivis qui signifi E citoyen et civitas qui veut dire grande ville ou villeta et qui indique aussi en quelque sorte l'attaque de la société à laquelle ils se rapportent",
+   "errors": 14,
+   "refLen": 50,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9182067139125495353.wav",
+   "ref": "les alliages sont essentiellement un mélange de deux métaux ou plus n'oubliez pas que le tableau périodique comporte de nombreux éléments",
+   "hyp": "Les alliages sont essentiellement un mélange de deux métaux au plus n'oubliés pas que le tableau périodique comporte de nombreux éléments",
+   "errors": 2,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17087096902724341712.wav",
+   "ref": "les alliages sont essentiellement un mélange de deux métaux ou plus n'oubliez pas que le tableau périodique comporte de nombreux éléments",
+   "hyp": "Les alliages sont essentiellement un mélange de deux métaux opius n'oubliés pas que le tableau périodique comportent nombreux éléments",
+   "errors": 5,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3683527580499257367.wav",
+   "ref": "initialement l'émission était uniquement diffusée sur le vénérable site de radio internet toginet radio un site consacré à la radio parlée",
+   "hyp": "Initialement l'émission était uniquement diffusée sur le vénérable site radio interne toguinet radio ainsi consacré à la radio parlée",
+   "errors": 5,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17318908648586294767.wav",
+   "ref": "initialement l'émission était uniquement diffusée sur le vénérable site de radio internet toginet radio un site consacré à la radio parlée",
+   "hyp": "Initialement l'émission était uniquement diffusée sur le veneral site de radio internet toguinet radio ainsi consacré à la radio paris",
+   "errors": 5,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9946857661334947968.wav",
+   "ref": "initialement l'émission était uniquement diffusée sur le vénérable site de radio internet toginet radio un site consacré à la radio parlée",
+   "hyp": "Initialement l'émission était uniquement diffusée sur le vénérable site de radio internet toginet radio ainsi consacré à la radio parlée",
+   "errors": 2,
+   "refLen": 22,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5184613783463364583.wav",
+   "ref": "les annonces régulières dans le métro ne sont faites qu'en catalan mais les perturbations imprévues sont annoncées par un système automatisé dans de nombreuses langues dont l'espagnol l'anglais le français l'arabe et le japonais",
+   "hyp": "Les annonces régulières dans le métro ne sont faites qu'en catalan mais les perturbations imprévues sont annoncées par un système automatisé dans de nombreuses langues Dont l'espagnol l'anglais le français l'arabe et le japonais",
+   "errors": 0,
+   "refLen": 38,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15679345674072383870.wav",
+   "ref": "en ce qui concerne les inversions magnétiques plus le nombre de rossby est petit moins l’étoile est active",
+   "hyp": "En ce qui concerne les inversions magnétiques plus d'un qu'une nombre de rosby est petit moins étoilé tactive",
+   "errors": 9,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2582399872168648378.wav",
+   "ref": "en ce qui concerne les inversions magnétiques plus le nombre de rossby est petit moins l’étoile est active",
+   "hyp": "En ce qui concerne les inversions magnétiques plus le nombre de rosby putti moins l'étoile est active",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7250834376430784014.wav",
+   "ref": "pensez à l'itinéraire de ski comme à un itinéraire de randonnée similaire",
+   "hyp": "Ce à l'itinéraire de ski comme une itinéraire de randonnée similaire",
+   "errors": 3,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "594122609229313318.wav",
+   "ref": "pensez à l'itinéraire de ski comme à un itinéraire de randonnée similaire",
+   "hyp": "Penser à l'itinéraire de skikom à un itinéraire de randonnée similaire",
+   "errors": 3,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2757290274126351777.wav",
+   "ref": "avant l'arrivée des troupes haïti n'avait pas rencontré de problèmes liés à la maladie depuis les années 1800",
+   "hyp": "Avant l'arrivée des troupes haïty n'avait pas rencontré de problèmes liés à la maladie depuis les années mille huit cents",
+   "errors": 4,
+   "refLen": 20,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17384584725417924254.wav",
+   "ref": "cuomo 53 ans a commencé son mandat de gouverneur au début de cette année et a signé le mois dernier un projet de loi légalisant le mariage entre personnes du même sexe",
+   "hyp": "Kuomo cinquante trois ans a commencé son mandat gouverneur au début de cette année à signey le mois dernière projet de loi légalisant le mariage entre personnes du même Sexe",
+   "errors": 9,
+   "refLen": 32,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13821129731043667824.wav",
+   "ref": "cuomo 53 ans a commencé son mandat de gouverneur au début de cette année et a signé le mois dernier un projet de loi légalisant le mariage entre personnes du même sexe",
+   "hyp": "Kuomo cinquante trois ans a commencé son mandat de gouverneur au début de cette année et a signé le mois dernier un projet de loi légalisant le mariage entre personnes du même Sexe",
+   "errors": 3,
+   "refLen": 32,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17815512019716102082.wav",
+   "ref": "cuomo 53 ans a commencé son mandat de gouverneur au début de cette année et a signé le mois dernier un projet de loi légalisant le mariage entre personnes du même sexe",
+   "hyp": "Kuomo cinquante trois ans a commencé son mandat de gouverneur au début de cette année à signer le moderner un projet de loi légalisant le mariage entre personnes du même sexe",
+   "errors": 8,
+   "refLen": 32,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5472816019113202964.wav",
+   "ref": "ottawa est la charmante capitale bilingue du canada et dispose d'un grand nombre de galeries d'art et de musées qui mettent en valeur le passé et le présent du canada",
+   "hyp": "Ottawa est la charmante capitale bilingue du canada et dispose d'un grand nombre de galeries d'art et de musée qui mettent en valeur le passé et le présent du canada",
+   "errors": 1,
+   "refLen": 32,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5423487351382449679.wav",
+   "ref": "ottawa est la charmante capitale bilingue du canada et dispose d'un grand nombre de galeries d'art et de musées qui mettent en valeur le passé et le présent du canada",
+   "hyp": "Ottawa est la charbone capitale bilingue du canada et dispose d'un grand nombre de galeries d'art et de musées qui mettent en valeur le passé et le présent du canada",
+   "errors": 1,
+   "refLen": 32,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14133596223444314003.wav",
+   "ref": "l'autorité centrale de l'église était à rome depuis plus de 1000 ans et cette concentration de pouvoir et d'argent a conduit beaucoup de gens à se demander si cette doctrine était respectée",
+   "hyp": "L'autorité centrale de l'église était à rome depuis plus de mille ans et cette concentration de pouvoirs énargent a conduit beaucoup de gens à se demander si ces doctrinsité respectées",
+   "errors": 9,
+   "refLen": 35,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7625516577244837392.wav",
+   "ref": "l'autorité centrale de l'église était à rome depuis plus de 1000 ans et cette concentration de pouvoir et d'argent a conduit beaucoup de gens à se demander si cette doctrine était respectée",
+   "hyp": "L'autorité centrale de l'église était à rome depuis plus de cent plus de milan et cette concentration de pouvoir et d'argent introduit beaucoup de gens à se demander cette doctri Ne était respectée",
+   "errors": 9,
+   "refLen": 35,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9188184299031901646.wav",
+   "ref": "ces événements ont eu lieu dans la période généralement considérée comme le haut moyen âge – période de l'histoire en europe courant du xie au xiiie siècle 1000-1300",
+   "hyp": "Ces événements ont eu lieu dans la période généralement considérée comme le haut moyen âge période de l'histoire en europe courant du onzième au treizième siècle Mille à mille trois cents",
+   "errors": 7,
+   "refLen": 29,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3172268488349984843.wav",
+   "ref": "parmi les autres sujets à l'ordre du jour à bali figurent la sauvegarde des dernières forêts du monde et le partage des technologies pour aider les pays en développement à poursuivre leur croissance de manière moins polluante",
+   "hyp": "Parmi les autres sujets à l'ordre du jour à balfigure la sauvegarde des dernières forêts du monde partager technologies pour aider les pays en développant à poursuivre leur croissance de manière Moins polluante",
+   "errors": 7,
+   "refLen": 38,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14348895125714870649.wav",
+   "ref": "parmi les autres sujets à l'ordre du jour à bali figurent la sauvegarde des dernières forêts du monde et le partage des technologies pour aider les pays en développement à poursuivre leur croissance de manière moins polluante",
+   "hyp": "Parmi les autres sujets à l'ordre du jour à bali figure la sauvegarde des dernières forêts du monde et le partage des technologie S pour aider les pays en développement à poursuivre leur croissance de manière moins polluante",
+   "errors": 3,
+   "refLen": 38,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10166091086920486572.wav",
+   "ref": "le même mois un autre avion de ligne a fait une sortie de piste à mashhad et a heurté un mur tuant ainsi dix-sept personnes",
+   "hyp": "Le même mois un autre avion de ligne a fait une sortie de piste à mashad et heurter mur tuant ainsi dix sept personnes",
+   "errors": 4,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16651556590221169367.wav",
+   "ref": "le même mois un autre avion de ligne a fait une sortie de piste à mashhad et a heurté un mur tuant ainsi dix-sept personnes",
+   "hyp": "Le même mois un autre avion de ligne a fait une sortie de piste à machhad et a heurté un mur tuant ainsi dix sept personnes",
+   "errors": 1,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15551477711118835465.wav",
+   "ref": "de grandes zones plus au nord sont assez peu peuplées et certaines sont presque inhabitées à l'état sauvage",
+   "hyp": "Grandes zones plus au nord sont assez peu peuplées et certaines sont presque inhabitées à l'état sauvage",
+   "errors": 1,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13361643016326652917.wav",
+   "ref": "de grandes zones plus au nord sont assez peu peuplées et certaines sont presque inhabitées à l'état sauvage",
+   "hyp": "Des grandes zones plus au nord sont assez peu peuplées et certaines sont presque inhabitées à l'état sauvage",
+   "errors": 1,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13180411801339872252.wav",
+   "ref": "de grandes zones plus au nord sont assez peu peuplées et certaines sont presque inhabitées à l'état sauvage",
+   "hyp": "De grandes zones plus au nord sont assez peuplées certaines sont presque inhabitables à l'état sauvage",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9505876077131055924.wav",
+   "ref": "pendant cette période de l'histoire européenne l'église catholique qui était devenue riche et puissante a été remise en question",
+   "hyp": "Pendant cette période de l'histoire européenne l'église catholique qui était devenue riche et puissante a été remise en question",
+   "errors": 0,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9164383319826642394.wav",
+   "ref": "pendant cette période de l'histoire européenne l'église catholique qui était devenue riche et puissante a été remise en question",
+   "hyp": "Pendant cette période de l'histoire européenne l'église catholique qui était devenue riche et puissante a été remise en question",
+   "errors": 0,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18362336016314903734.wav",
+   "ref": "pendant cette période de l'histoire européenne l'église catholique qui était devenue riche et puissante a été remise en question",
+   "hyp": "Pendant cette période l'histoire européenne l'église catholique était devenue riche et puissante a été remise en question",
+   "errors": 2,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11743576916303436440.wav",
+   "ref": "tous les noms suivis du mot sie qui signifie vous commencent toujours par une majuscule même au milieu d'une phrase",
+   "hyp": "Tous les noms suivis du mot sikh signifie vous commencent toujours par une majuscule même au milieu d'une phrase",
+   "errors": 2,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2412329915761515247.wav",
+   "ref": "tous les noms suivis du mot sie qui signifie vous commencent toujours par une majuscule même au milieu d'une phrase",
+   "hyp": "Tous les noms suivis du mot zi qui signifient vous commencent toujours par une majuscule même au milieu d'une phrase",
+   "errors": 2,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15438563918461129359.wav",
+   "ref": "le port a été le site d'une impasse navale tristement célèbre en 1889 lorsque sept navires d'allemagne des états-unis et de grande-bretagne ont refusé de quitter le port",
+   "hyp": "Le port a été le site d'une impasse navale tristement célèbre en mille huit cent quatre vingt neuf pour ce que c'est à vire d'allemagne des états unis et de grande bretagne ont refusé de quit Ter le port",
+   "errors": 15,
+   "refLen": 32,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  }
+ ]
+}

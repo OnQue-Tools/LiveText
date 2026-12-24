@@ -1,0 +1,622 @@
+{
+ "model": "nemotron35-560ms-int8",
+ "language": "de",
+ "revision": "ab43d895f5985b1bbab8b6eac8607fcdc05343f3",
+ "metric": "WER",
+ "utterances": 60,
+ "score": 11.62,
+ "scoreAll": 15.14,
+ "emptyLines": 0,
+ "wrongScriptLines": 0,
+ "wrongScriptExamples": [],
+ "forcedBreaks": 0,
+ "forcedBreakLoss": 0,
+ "noiseWords": 0,
+ "rtf": 0.347,
+ "rssPeakMB": 890,
+ "threads": 2,
+ "levelling": true,
+ "limit": null,
+ "items": [
+  {
+   "file": "17113436913741548046.wav",
+   "ref": "löwenrudel agieren ähnlich wie wolfs- oder hunderudel tiere die den löwen aber nicht anderen großkatzen im verhalten überraschend ähneln und ebenso tödlich gegenüber ihrer beute sind",
+   "hyp": "Löwenrudel agieren ähnlich wie Wolfs oder Hunderudel, Tiere, die den Löwen aber nicht anderen Großkatzen im Verhalten überraschend ähnel tödlich gegenüber ihrer Beute sind",
+   "errors": 3,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10555751885736126606.wav",
+   "ref": "löwenrudel agieren ähnlich wie wolfs- oder hunderudel tiere die den löwen aber nicht anderen großkatzen im verhalten überraschend ähneln und ebenso tödlich gegenüber ihrer beute sind",
+   "hyp": "Löwenbudel agieren ähnlich wie Wolfs oder Hunderudel, Tiere, die den Löwen aber nicht anderen Großkatzen im Verhalten überraschend ähneln und ebenso tödlich gegenüber ihrer Päute sind.",
+   "errors": 2,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13734019592211926155.wav",
+   "ref": "löwenrudel agieren ähnlich wie wolfs- oder hunderudel tiere die den löwen aber nicht anderen großkatzen im verhalten überraschend ähneln und ebenso tödlich gegenüber ihrer beute sind",
+   "hyp": "Löwenrudel agieren ähnlich wie Wolfs oder Hunderudel, Tiere, die den Löwen, aber nicht anderen Großkatzen im Verhalten überraschend ähneln und ebenso tödlich gegenüber ihrer Beute sind.",
+   "errors": 0,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4963712857525084701.wav",
+   "ref": "ziegen wurden anscheinend bereits vor ungefähr 10.000 jahren im zāgros-gebirge im iran domestiziert",
+   "hyp": "Ziegen wurden anscheinend bereits vor ungefähr zehntausend Jahren in Sagros Gebirge im Iran domestiziert.",
+   "errors": 4,
+   "refLen": 15,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3653977734852118277.wav",
+   "ref": "ziegen wurden anscheinend bereits vor ungefähr 10.000 jahren im zāgros-gebirge im iran domestiziert",
+   "hyp": "Siegen wurden anscheinend bereits vor ungefähr zehntausend Jahren im Iran domestiziert",
+   "errors": 6,
+   "refLen": 15,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11725654714821576978.wav",
+   "ref": "ziegen wurden anscheinend bereits vor ungefähr 10.000 jahren im zāgros-gebirge im iran domestiziert",
+   "hyp": "anscheinend bereits vor ungefähr zehntausend Jahren Großgebirge im Iran domestiziert",
+   "errors": 7,
+   "refLen": 15,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12482370299689904904.wav",
+   "ref": "leider fällt das studium von verkehrsflüssen schwer da man fahrerverhalten nicht mit hundertprozentiger sicherheit voraussagen kann",
+   "hyp": "Leider fällt der Studium von Verkehrsflüssen schwer, da man Fahrerverhalten nicht mit hundertprozentiger Sicherheit Voraussagen kann",
+   "errors": 1,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2561524221067958936.wav",
+   "ref": "leider fällt das studium von verkehrsflüssen schwer da man fahrerverhalten nicht mit hundertprozentiger sicherheit voraussagen kann",
+   "hyp": "Leider Felder Studium von Verkehrsflüssen schwer, da man Fahrerverhalten nicht mit hundertprozentiger Sicherheit voraussagen kann.",
+   "errors": 2,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14996476656149482093.wav",
+   "ref": "es gibt familienstrände die manchmal überlaufen sind mit einer schönen einkaufspromenade entlang der küste das schwimmen ist hier sicher",
+   "hyp": "Es gibt Familienstände, die manchmal überlaufen sind mit einer schönen Einkaufspromenade entlang der Küste. Das Schwimmen ist hier sicher",
+   "errors": 1,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10347138311808731867.wav",
+   "ref": "es gibt familienstrände die manchmal überlaufen sind mit einer schönen einkaufspromenade entlang der küste das schwimmen ist hier sicher",
+   "hyp": "Es gibt Familienstände, die manchmal überlaufend sind mit einer schönen Einkaufspromenade entlang der Küste Schwimmen ist hier sicher",
+   "errors": 3,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1175248235018156351.wav",
+   "ref": "es gibt familienstrände die manchmal überlaufen sind mit einer schönen einkaufspromenade entlang der küste das schwimmen ist hier sicher",
+   "hyp": "Es gibt Familienstände, die manchmal überlaufen sind mit einer schönen Einkaufspromenade entlang der Küste, das Schwimmen ist hier sicher",
+   "errors": 1,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14772366518870892058.wav",
+   "ref": "während goma einigermaßen sicher ist sollte jeder aufenthalt außerhalb gomas sorgfältig geplant werden um den stand der in der provinz nord-kivu andauernden kämpfe zu erfahren",
+   "hyp": "Während Goma einigermaßen sicher ist, sollte jeder Aufenthalt außerhalb Goma sorgfältig geplant werden, um den Stand, der in der Provinz Nord Kivu andauernden Kämpfe zu erfahren.",
+   "errors": 1,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10504450071805589678.wav",
+   "ref": "während goma einigermaßen sicher ist sollte jeder aufenthalt außerhalb gomas sorgfältig geplant werden um den stand der in der provinz nord-kivu andauernden kämpfe zu erfahren",
+   "hyp": "Ma sind sicher ist, sollte jeder Aufenthalt außer Gomez sorgfältig geplant werden, um den Stand, der in der Provinz Nord Kivu andauernden Kämpfe",
+   "errors": 7,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17340904394278275929.wav",
+   "ref": "zwischen 22:00 und 11:00 uhr mdt wurde von den insassen im hof ein feuer gelegt",
+   "hyp": "Zwischen zwei und zwanzig und elf Uhr wurde von den Imsassen im Hof ein Feuer gelegt.",
+   "errors": 7,
+   "refLen": 17,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3886596361103225573.wav",
+   "ref": "zwischen 22:00 und 11:00 uhr mdt wurde von den insassen im hof ein feuer gelegt",
+   "hyp": "Zwischen zwei und zwanzig und elf Uhr MDT wurde von den Insassen im Hof ein Feuer gelegt.",
+   "errors": 5,
+   "refLen": 17,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3812261423674718843.wav",
+   "ref": "sein ruhm als epizentrum des luxus begann ungefähr um 400 n chr. und dauerte bis ungefähr 1100 n chr. an",
+   "hyp": "Sein Ruhm als Epicentrum des Luxus begann ungefähr um vierhundert nach Christus und dauerte bis ungefähr elfhundert nach Christus an.",
+   "errors": 7,
+   "refLen": 20,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12843660496630565389.wav",
+   "ref": "sein ruhm als epizentrum des luxus begann ungefähr um 400 n chr. und dauerte bis ungefähr 1100 n chr. an",
+   "hyp": "Sein Ruhm als Epicentrum des Luxus begann ungefähr um vierhundert nach Christus und dauerte bis ungefähr elfhundert nach Christus an.",
+   "errors": 7,
+   "refLen": 20,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16004810575340028273.wav",
+   "ref": "frau kirchner kündigte ihre absicht als präsidentin zu kandidieren im argentinischen theater an dort begann sie 2005 auch ihre kampagne für den senat als mitglied der delegation der provinz buenos aires",
+   "hyp": "Frau Kirchner kündigte Ihre Absicht, als Präsidentin zu kandidieren, im argentinischen Theater an. Dort begann sie zwei tausend fünf auch ihre Kampagne für den Senat als Mitglied der Delegation der Provinz Buenos Aires.",
+   "errors": 3,
+   "refLen": 31,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1144628591089987683.wav",
+   "ref": "frau kirchner kündigte ihre absicht als präsidentin zu kandidieren im argentinischen theater an dort begann sie 2005 auch ihre kampagne für den senat als mitglied der delegation der provinz buenos aires",
+   "hyp": "Kirchner kündigte ihre Absicht, als Präsidentin zu kandidieren, im argentinischen Theater an. Dort begann sie zwei tausend fünf auch ihre Kampagne für den Senat als Mitglied der Delegation der Provinz Buenos Aires.",
+   "errors": 4,
+   "refLen": 31,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9450525503727057365.wav",
+   "ref": "da kometen vor langer zeit mit der erde zusammenprallten versprechen sich die wissenschaftler einblicke wie planeten insbesondere die erde entstehen",
+   "hyp": "Da Kometen vor langer Zeit mit der Erde zusammenbrachten, versprechen sich die Wissenschaftler Einblicke, die Planeten, insbesondere die Erde, entstehen.",
+   "errors": 2,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18026168807836015428.wav",
+   "ref": "da kometen vor langer zeit mit der erde zusammenprallten versprechen sich die wissenschaftler einblicke wie planeten insbesondere die erde entstehen",
+   "hyp": "Dokumenten vor langer Zeit mit der Erde zusammenprallten, versprechen sich die Wissenschaftler Einblicke wie Planeten insbesondere die Erde entstehen",
+   "errors": 2,
+   "refLen": 20,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14743079206182242094.wav",
+   "ref": "es gibt keine allgemeingültige definition dafür welche hergestellten gegenstände als antiquitäten gelten manche steuerbehörden definieren über 100 jahre alte waren als antiquitäten",
+   "hyp": "Es gibt keine allgemeingültige Definition dafür, welche hergestellten Gegenstände als Antiquitäten gelten. Manche Steuerbehörden definieren über hundert Jahre alte Waren als Antiquitäten",
+   "errors": 1,
+   "refLen": 22,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13327484359514762408.wav",
+   "ref": "es gibt keine allgemeingültige definition dafür welche hergestellten gegenstände als antiquitäten gelten manche steuerbehörden definieren über 100 jahre alte waren als antiquitäten",
+   "hyp": "Es gibt keine allgemeingütige Definition dafür, welche hergestellten Gegenstände als Antiquitäten gelten. Manche Steuerbehörden definieren über hundert Jahre alte Waren als Antiquitäten",
+   "errors": 2,
+   "refLen": 22,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4912300559226683422.wav",
+   "ref": "nur mutationen in keimbahnzellen können an kinder weitergegeben werden während mutationen anderswo zum zelltod oder zu krebs führen können",
+   "hyp": "Numutationen in Keinbanzellen können an Kinder weitergegeben werden Mutationen anderswo zum Zelltod oder zu Krebs führen können",
+   "errors": 4,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6479202151955421212.wav",
+   "ref": "nur mutationen in keimbahnzellen können an kinder weitergegeben werden während mutationen anderswo zum zelltod oder zu krebs führen können",
+   "hyp": "Nur Mutationen in Keinbahrzellen können an Kinder weitergegeben werden Mutationen anderswo zum Zelltod oder zu Krebs führen können",
+   "errors": 2,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "829120786432280030.wav",
+   "ref": "die zwei verbindungen reagieren miteinander und formen kristalle die laut forschern der hochschule die nierentätigkeit behindern können",
+   "hyp": "Die zwei Verbindungen reagieren miteinander und formen Kristalle, die laut Forschern der Hochschule die Nierentätigkeit behindern können.",
+   "errors": 0,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18208273162967463359.wav",
+   "ref": "die zwei verbindungen reagieren miteinander und formen kristalle die laut forschern der hochschule die nierentätigkeit behindern können",
+   "hyp": "Die zwei Verbindungen reagieren miteinander und formen Kristalle Genieren Tätigkeit behindern können",
+   "errors": 7,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16512809721737584620.wav",
+   "ref": "in einigen gebieten genügt es wasser eine minute lang abzukochen in anderen müssen es mehrere minuten sein",
+   "hyp": "In einigen Gebieten genügtes Wasser eine Minute lang abzukochen. In anderen müssen es mehrere Minuten sein",
+   "errors": 2,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5206839124674557105.wav",
+   "ref": "in einigen gebieten genügt es wasser eine minute lang abzukochen in anderen müssen es mehrere minuten sein",
+   "hyp": "In einigen Gebieten genügt das Wasser eine Minute lang abzukochen, in anderen müssen es mehrere Minuten sein.",
+   "errors": 1,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8570942209470725152.wav",
+   "ref": "in einigen gebieten genügt es wasser eine minute lang abzukochen in anderen müssen es mehrere minuten sein",
+   "hyp": "In einigen Gebieten genügt es Wasser eine Minute lang abzukochen, in anderen müssen es mehrere Minuten sein.",
+   "errors": 0,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3543431813467030777.wav",
+   "ref": "während der 1960er-jahre arbeitete brzezinski als berater für john f. kennedy sowie anschließend für die regierung rund um lyndon b. johnson",
+   "hyp": "Während der eintausendneunhundertsechziger Jahre arbeitete Brchinski als Berater für John F Kennedy sowie anschließend für die Regierung rund um Linden Beach Johnson",
+   "errors": 4,
+   "refLen": 22,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11916043699055235066.wav",
+   "ref": "der bericht steht fast jedem aspekt der gegenwärtigen politik der exekutive im hinblick auf den irak äußerst kritisch gegenüber und drängt auf einen sofortigen richtungswechsel",
+   "hyp": "Der Bericht steht fast jedem Aspekt der gegenwärtigen Politik der Exekutive im Hinblick auf den Irak äußerst kritisch gegenüber und drängt auf einen sofortigen Richtungswechsel.",
+   "errors": 0,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8597498256286704239.wav",
+   "ref": "der bericht steht fast jedem aspekt der gegenwärtigen politik der exekutive im hinblick auf den irak äußerst kritisch gegenüber und drängt auf einen sofortigen richtungswechsel",
+   "hyp": "steht fast jedem Aspekt der gegenwärtigen Politik der Exekutive im Hinblick auf den Irak äußerst kritisch gegenüber und drängt auf einen sofortigen Richtungswechsel.",
+   "errors": 2,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6789004353973995727.wav",
+   "ref": "der bericht steht fast jedem aspekt der gegenwärtigen politik der exekutive im hinblick auf den irak äußerst kritisch gegenüber und drängt auf einen sofortigen richtungswechsel",
+   "hyp": "Der Bericht steht fast jedem Aspekt der gegenwärtigen Politik der Exekutive im Hinblick auf den Irak äußerst kritisch gegenüber und drängt auf einen sofortigen Regierungswechsel.",
+   "errors": 1,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1787482183202287422.wav",
+   "ref": "grönland war spärlich besiedelt in den altnordischen sagen heißt es dass erik der rote wegen mordes aus island verbannt wurde als er weiter nach westen reiste fand er grönland und gab ihm den namen grönland",
+   "hyp": "Grönland war spärlich besiedelt. In den Altmutschen Sagen heißt es, dass Erich der Rote wegen Mordes aus Island verbannt wurde, als er weiter nach Westen reiste, fand er Grönland und gab ihm den Namen Grönland.",
+   "errors": 2,
+   "refLen": 35,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14664874893999279163.wav",
+   "ref": "grönland war spärlich besiedelt in den altnordischen sagen heißt es dass erik der rote wegen mordes aus island verbannt wurde als er weiter nach westen reiste fand er grönland und gab ihm den namen grönland",
+   "hyp": "Grand war spärlich besiedelt in den altnordischen Sagen heißt es, dass Erik der Rote wegen Mordes aus Island verbannt wurde Eher weiter nach Westen reiste, fand er Grönland und gab ihm den Namen Grönland",
+   "errors": 3,
+   "refLen": 35,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11113920537062054485.wav",
+   "ref": "grönland war spärlich besiedelt in den altnordischen sagen heißt es dass erik der rote wegen mordes aus island verbannt wurde als er weiter nach westen reiste fand er grönland und gab ihm den namen grönland",
+   "hyp": "Grönland war spärlich besiedelt. In deinen altnordischen Sagen heißt es, dass Erich der Rote wegen Mordes aus Island verbannt wurde. Als er weiter nach Norden reiste, fand er Grönland und gab ihm den Namen Grönland.",
+   "errors": 3,
+   "refLen": 35,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10243976286554101786.wav",
+   "ref": "ottawa ist kanadas bezaubernde zweisprachige hauptstadt und zeichnet sich durch eine reihe von kunstgalerien und museen aus die kanadas vergangenheit und gegenwart präsentieren",
+   "hyp": "bezaubernde zweisprachige Hauptstadt und zeichnet sich durch eine Reihe von Kunstgalerien und Museen aus, die kann an das Vergangenheit und Gegenwart präsentieren",
+   "errors": 6,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "152471765559000662.wav",
+   "ref": "ottawa ist kanadas bezaubernde zweisprachige hauptstadt und zeichnet sich durch eine reihe von kunstgalerien und museen aus die kanadas vergangenheit und gegenwart präsentieren",
+   "hyp": "Owa ist Kanadas bezauberende zweisprachige Hauptstadt und zeichnet sich durch eine Reihe von Kunstgalerien und Museen aus, die Kanas Vergangenheit und Gegenwart präsentieren",
+   "errors": 3,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18015686419206803238.wav",
+   "ref": "ottawa ist kanadas bezaubernde zweisprachige hauptstadt und zeichnet sich durch eine reihe von kunstgalerien und museen aus die kanadas vergangenheit und gegenwart präsentieren",
+   "hyp": "Other weißt Kanadas bezaubernde zweisprachige Hauptstadt und zeichnet sich durch eine Reihe von Kunstgalerien und Museen aus, die Kanadas Vergangenheit und Gegenwart präsentieren.",
+   "errors": 2,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7449746496897667416.wav",
+   "ref": "im norden ist die region von der sahelzone begrenzt und im süden und westen vom atlantischen ozean",
+   "hyp": "Im Norden ist die Region von der Sahelzone begrenzt, und im Süden und Westen vom Atlantischen Ozean.",
+   "errors": 0,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1230554609171138786.wav",
+   "ref": "im norden ist die region von der sahelzone begrenzt und im süden und westen vom atlantischen ozean",
+   "hyp": "Norden ist die Region von der Sahelzone begrenzt und im Süden und Westen vom Atlantischen Ozean",
+   "errors": 1,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4397057978369044928.wav",
+   "ref": "im norden ist die region von der sahelzone begrenzt und im süden und westen vom atlantischen ozean",
+   "hyp": "Norden ist die Region von der Sahel Zone begrenzt und im Süden und Westen vom Atlantischen Ozean",
+   "errors": 3,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7488275135478003184.wav",
+   "ref": "das cochamó-tal – chiles wichtigstes kletterziel bekannt als der yosemite-nationalpark von südamerika mit einer vielzahl von großen granitwänden und -klippen",
+   "hyp": "Das Cochamotal Chile es wichtigste Kletterziel bekannt als der Josemite National Park von Südamerika mit einer Vielzahl von großen Granitwänden und Klippen.",
+   "errors": 7,
+   "refLen": 21,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16481527399735957402.wav",
+   "ref": "die teilnehmerzahl war so groß dass es nicht allen möglich war zugang zur bestattung auf dem petersplatz zu erhalten",
+   "hyp": "Die Teilnehmerzahl war so groß, dass es nicht allen möglich war, Zugang zu Bestattung auf dem Paarpe das Platz zu erhalten.",
+   "errors": 4,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "322566282770044812.wav",
+   "ref": "die teilnehmerzahl war so groß dass es nicht allen möglich war zugang zur bestattung auf dem petersplatz zu erhalten",
+   "hyp": "Die talme Zahl war so groß, dass es nicht allen möglich war, Zugang zur Bestattung auf dem Petersplatz zu erhalten",
+   "errors": 2,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12096938210340365820.wav",
+   "ref": "die teilnehmerzahl war so groß dass es nicht allen möglich war zugang zur bestattung auf dem petersplatz zu erhalten",
+   "hyp": "Die Teilnehmerzeit war so groß, dass es nicht allen möglich war, Zugang zur Bestattung auf dem Petersplatz zu erhalten.",
+   "errors": 1,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7747890228345208209.wav",
+   "ref": "er fügte hinzu dass sie jedoch nicht dazu aufgefordert werden sollten verpflichtungen einzugehen die über ihren entwicklungsstand ihre verantwortung und ihre fähigkeiten hinausgehen",
+   "hyp": "Er fügte hinzu, dass sie jedoch nicht dazu aufgefordert werden sollten, Verpflichtung einzugehen, die über ihren Entwicklungsstand, ihre Verantwortung und ihre Fähigkeiten hinausgehen",
+   "errors": 1,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11906634980733046933.wav",
+   "ref": "er fügte hinzu dass sie jedoch nicht dazu aufgefordert werden sollten verpflichtungen einzugehen die über ihren entwicklungsstand ihre verantwortung und ihre fähigkeiten hinausgehen",
+   "hyp": "Er fügte hinzu, dass jedoch nicht dazu aufgefordert werden sollten, Verpflichtungen einzugehen, die über ihre Entwicklungstand ihre Verantwortung und ihre Fähigkeiten hinausgehen.",
+   "errors": 3,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15314143573599772462.wav",
+   "ref": "er fügte hinzu dass sie jedoch nicht dazu aufgefordert werden sollten verpflichtungen einzugehen die über ihren entwicklungsstand ihre verantwortung und ihre fähigkeiten hinausgehen",
+   "hyp": "Er fügte hinzu, dass sie jedoch nicht dazu aufgefordert werden sollten einzugehen, die über ihren Entwicklungsstand, ihre Verantwortung Fähigkeiten hinaus gehen",
+   "errors": 5,
+   "refLen": 23,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12215366172446965404.wav",
+   "ref": "die gegenwart eines echten unsichtbaren teams  larson und lafasto 1989 s. 109 ist auch ein einzigartiger bestandteil eines virtuellen teams",
+   "hyp": "eines echten unsichtbaren Teams Lason und Lafasto Seite einhundertneun ist auch ein einzigartiger Bestandteil eines virtuellen Teams",
+   "errors": 6,
+   "refLen": 20,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10989166449458270876.wav",
+   "ref": "die gegenwart eines echten unsichtbaren teams  larson und lafasto 1989 s. 109 ist auch ein einzigartiger bestandteil eines virtuellen teams",
+   "hyp": "eines echten unsichtbaren Teams Larson und Lafasto Seite einhundertneun ist auch ein einzigartiger Bestandteil eines virtuellen Teams",
+   "errors": 5,
+   "refLen": 20,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3071694853075190575.wav",
+   "ref": "die gegenwart eines echten unsichtbaren teams  larson und lafasto 1989 s. 109 ist auch ein einzigartiger bestandteil eines virtuellen teams",
+   "hyp": "eines echten unsichtbaren Teams La Son und La Fasto eintausendneunhundertneun und achtzig Seite ein hundert neun ist auch ein einzigartiger Bestandteil eines virtuellen Teams",
+   "errors": 13,
+   "refLen": 20,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15995646986316362748.wav",
+   "ref": "das gizeh-plateau beziehungsweise die gizeh-nekropole  im ägyptischen tal der toten umfasst mehrere pyramiden von denen die große pyramide die größte ist mehrere kleine gräber mehrere tempel sowie die große sphinx",
+   "hyp": "Das Giseplateau beziehungsweise die Gisenekropole im ägyptischen Teil der Toten umfasst mehrere Pyramiden, von denen die große Pyramide die größte ist. Mehrere kleine Gräber, mehrere Tempels sowie die große Sphinx",
+   "errors": 6,
+   "refLen": 32,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17466232517197398527.wav",
+   "ref": "das gizeh-plateau beziehungsweise die gizeh-nekropole  im ägyptischen tal der toten umfasst mehrere pyramiden von denen die große pyramide die größte ist mehrere kleine gräber mehrere tempel sowie die große sphinx",
+   "hyp": "Das Gießeplateau beziehungsweise die Giesenekropole im ägyptischen Teil der Toten umfasst mehrere Pyramiden, von denen die große Pyramide die größte ist. Mehrere kleine Gräber, mehrere Tempel sowie die große Sphinx",
+   "errors": 5,
+   "refLen": 32,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1808370668876964323.wav",
+   "ref": "das gizeh-plateau beziehungsweise die gizeh-nekropole  im ägyptischen tal der toten umfasst mehrere pyramiden von denen die große pyramide die größte ist mehrere kleine gräber mehrere tempel sowie die große sphinx",
+   "hyp": "Das Giseplateau beziehungsweise die Gise Nekropole im ägyptischen Teil der Toten umfasst mehrere Pyramiden, von denen die große Pyramide die größte ist. Mehrere kleine Gräber, mehrere Tempel sowie die große Sphinx",
+   "errors": 4,
+   "refLen": 32,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1368065425607103631.wav",
+   "ref": "infolgedessen sind zwei fischarten ausgestorben und zwei weitere sind vom aussterben bedroht darunter der gila cypha",
+   "hyp": "Infolgedessen sind zwei Fischarten ausgestorben und zwei weitere sind vom Aussterben bedroht, darunter der Ga",
+   "errors": 2,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9957275888441805405.wav",
+   "ref": "infolgedessen sind zwei fischarten ausgestorben und zwei weitere sind vom aussterben bedroht darunter der gila cypha",
+   "hyp": "Infolgedessen sind zwei Fischarten ausgestorben, und zwei weitere sind vom Aussterben bedroht, darunter der Gela Süfer",
+   "errors": 2,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16017599593113495706.wav",
+   "ref": "infolgedessen sind zwei fischarten ausgestorben und zwei weitere sind vom aussterben bedroht darunter der gila cypha",
+   "hyp": "Im Folgedessen sind zwei Fischarten ausgestorben und zwei weitere sind vom Aussterben bedroht, darunter der Gilerzyper",
+   "errors": 4,
+   "refLen": 16,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2672131145166681460.wav",
+   "ref": "betrachten sie die skiroute wie eine vergleichbare wanderroute",
+   "hyp": "Betrachten Sie die Skierroute wie eine vergleichbare Wanderroute",
+   "errors": 1,
+   "refLen": 8,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  }
+ ]
+}

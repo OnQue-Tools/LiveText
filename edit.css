@@ -1,0 +1,237 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:       #0e1117;
+  --surface:  #1a1d24;
+  --surface2: #22262f;
+  --border:   #2c3040;
+  --accent:   #00e5a0;
+  --text:     #e8eaf0;
+  --text-dim: #9da3b4;
+  --text-muted: #5a6070;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Heebo', sans-serif;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#edit-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.fmt-btn, .dir-btn {
+  background: var(--surface2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 15px;
+  font-family: inherit;
+  min-width: 40px;
+}
+.fmt-btn:hover, .dir-btn:hover { border-color: var(--accent); }
+.fmt-btn.active, .dir-btn.active {
+  background: var(--accent);
+  color: #000;
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+.toolbar-sep {
+  width: 1px;
+  height: 20px;
+  background: var(--border);
+  margin: 0 4px;
+}
+
+.toolbar-spacer { flex: 1; }
+
+.edit-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+.edit-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+.edit-status.dirty .edit-status-dot {
+  background: #ffa502;
+  box-shadow: 0 0 8px #ffa502;
+}
+
+.edit-markers-nav {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  max-width: 40%;
+  overflow: hidden;
+}
+.edit-marker-chip {
+  background: var(--surface2);
+  color: var(--text-dim);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-size: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.edit-marker-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+#edit-editor {
+  width: 100%;
+  height: 100%;
+  padding: 24px 32px;
+  overflow-y: auto;
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 32px;
+  line-height: 1.6;
+  color: var(--text);
+  outline: none;
+  background: var(--bg);
+  direction: rtl;
+  text-align: right;
+}
+
+#edit-editor:empty::before {
+  content: attr(data-placeholder);
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* Neutralise margins / sizes from imported (Word) content. */
+#edit-editor p, #edit-editor div, #edit-editor h1, #edit-editor h2,
+#edit-editor h3, #edit-editor h4, #edit-editor h5, #edit-editor h6 {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+}
+#edit-editor span { font-size: inherit; line-height: inherit; font-family: inherit; }
+#edit-editor mark { font-size: inherit; line-height: inherit; font-family: inherit; }
+
+#edit-editor::-webkit-scrollbar { width: 10px; }
+#edit-editor::-webkit-scrollbar-track { background: var(--surface); }
+#edit-editor::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 5px;
+}
+#edit-editor::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+.livetext-marker {
+  display: inline-block;
+  background: var(--accent);
+  color: #000;
+  font-size: 0.55em;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 3px;
+  margin: 0 3px;
+  vertical-align: middle;
+  user-select: none;
+  cursor: default;
+}
+
+/* ─── Find bar ─────────────────────────────────────── */
+#edit-find-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+  direction: ltr;
+}
+#edit-find-input {
+  flex: 1;
+  min-width: 0;
+  background: #131720;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 7px 10px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+}
+#edit-find-input:focus {
+  border-color: var(--accent);
+}
+#edit-find-count {
+  font-size: 12px;
+  color: var(--text-dim);
+  white-space: nowrap;
+  min-width: 48px;
+  text-align: center;
+}
+#edit-find-prev, #edit-find-next, #edit-find-close {
+  background: var(--surface2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: inherit;
+  flex-shrink: 0;
+}
+#edit-find-prev:hover, #edit-find-next:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+#edit-find-close:hover {
+  border-color: #ff4757;
+  color: #ff4757;
+}
+mark.lt-find-match {
+  background: rgba(255, 220, 0, 0.55);
+  color: inherit;
+  border-radius: 2px;
+  outline: none;
+}
+mark.lt-find-match-active {
+  background: rgba(255, 165, 0, 0.90);
+  color: #000;
+  border-radius: 2px;
+}
+
+.lang-en .lang-he { display: none; }
+.lang-he .lang-en { display: none; }
+
+/* ── Live bar — output scroll position indicator ───── */
+#edit-live-bar {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+  pointer-events: none;
+  z-index: 10;
+}

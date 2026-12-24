@@ -1,0 +1,622 @@
+{
+ "model": "nemotron35-560ms-int8",
+ "language": "vi",
+ "revision": "ab43d895f5985b1bbab8b6eac8607fcdc05343f3",
+ "metric": "WER",
+ "utterances": 60,
+ "score": 11.43,
+ "scoreAll": 15.44,
+ "emptyLines": 0,
+ "wrongScriptLines": 0,
+ "wrongScriptExamples": [],
+ "forcedBreaks": 0,
+ "forcedBreakLoss": 0,
+ "noiseWords": 0,
+ "rtf": 0.334,
+ "rssPeakMB": 1598,
+ "threads": 2,
+ "levelling": true,
+ "limit": null,
+ "items": [
+  {
+   "file": "7702082596424665893.wav",
+   "ref": "mặt khác băng và tuyết là hiện tượng bình thường ở nhiều nước và quanh năm giao thông gần như không bị gián đoạn",
+   "hyp": "Mặt khác, băng và tuyết là hiện tượng bình thường ở nhiều nước, và quanh năm giao thông gần như không bị gián đoạn",
+   "errors": 0,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5471256245985564162.wav",
+   "ref": "mặt khác băng và tuyết là hiện tượng bình thường ở nhiều nước và quanh năm giao thông gần như không bị gián đoạn",
+   "hyp": "Mặt khác, ban già tuyết là hiện tượng bình thường ở nhiều nước, và quanh năm giao thông gần như không bị gián đoạn",
+   "errors": 2,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15589888555401605921.wav",
+   "ref": "mặt khác băng và tuyết là hiện tượng bình thường ở nhiều nước và quanh năm giao thông gần như không bị gián đoạn",
+   "hyp": "Mặt khác băng bà tiếc là hiện tượng bình thường ở nhiều nước, và quanh năm giao thông gần như không bị gián đoạn",
+   "errors": 2,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "910330178977835580.wav",
+   "ref": "đây là cách rất quan trọng để phân biệt giữa động từ và tân ngữ",
+   "hyp": "Đây là cách gắt quan trọng để phân biệt giữa động từ và tăng ngữ",
+   "errors": 2,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9278960538865753016.wav",
+   "ref": "đây là cách rất quan trọng để phân biệt giữa động từ và tân ngữ",
+   "hyp": "Đây là cách rất quan trọng để phân biệt giữa động từ và tân ngữ",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5883406625404702422.wav",
+   "ref": "công viên quốc gia plitvice lakes có khu rừng rậm rạp chủ yếu là cây sồi cây vân sam và cây linh sam và cùng với sự pha trộn thảm thực vật của vùng alps và địa trung hải",
+   "hyp": "Công viên quốc gia Khu ngừng rậm gạp Là cây sòi cây phân sam, cây linh sam và cùng với sự va chộn thẩm thực vật của vùng Và Lễ Trung Hải",
+   "errors": 15,
+   "refLen": 39,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13403078694091345315.wav",
+   "ref": "công viên quốc gia plitvice lakes có khu rừng rậm rạp chủ yếu là cây sồi cây vân sam và cây linh sam và cùng với sự pha trộn thảm thực vật của vùng alps và địa trung hải",
+   "hyp": "Công viên Quốc gia Có khu rừng rậm rạp, chủ yếu là cây sồi, cây vân sam và cây linh sam, và cùng với sự pha trộn thảm thực vật của vùng On và Địa Trung Hải",
+   "errors": 3,
+   "refLen": 39,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4085366065803740569.wav",
+   "ref": "công viên quốc gia plitvice lakes có khu rừng rậm rạp chủ yếu là cây sồi cây vân sam và cây linh sam và cùng với sự pha trộn thảm thực vật của vùng alps và địa trung hải",
+   "hyp": "Công viên quốc gia Pắc có khu rừng rậm rạm, chủ yếu là cây sồi, cây văn sam và cây lên sam, và cùng với sự pha trộn thảm thực vật của B Trung Hải",
+   "errors": 9,
+   "refLen": 39,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16542059101578030386.wav",
+   "ref": "số rossby càng nhỏ ngôi sao càng ít hoạt động liên quan tới nghịch đảo từ trường",
+   "hyp": "Càng nhỏ Đao càng ít hoạt động liên quan tới nghịch đảo từ trường",
+   "errors": 4,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15325351138624919727.wav",
+   "ref": "số rossby càng nhỏ ngôi sao càng ít hoạt động liên quan tới nghịch đảo từ trường",
+   "hyp": "Số bay càng nhỏ, ngôi sao càng ít hoạt động. Liên quan tới nghịch đảo từ trường",
+   "errors": 1,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7178345466715301914.wav",
+   "ref": "số rossby càng nhỏ ngôi sao càng ít hoạt động liên quan tới nghịch đảo từ trường",
+   "hyp": "Càng nhỏ, ngôi sao càng ít hoạt động liên quan tới nghịch đảo từ trường",
+   "errors": 2,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8670646680514533434.wav",
+   "ref": "chuyến đi thực tế là một phần quan trọng trong lớp học giáo viên khá thường xuyên đưa học sinh tới những nơi mà việc đi xe buýt không phải là lựa chọn",
+   "hyp": "Đây là một phần quan trọng trong lớp học, giáo viên khá thường xuyên đi học sinh tới những năm mà việc đi xe buýt không phải là lựa chọn",
+   "errors": 6,
+   "refLen": 33,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2772085450090751108.wav",
+   "ref": "chuyến đi thực tế là một phần quan trọng trong lớp học giáo viên khá thường xuyên đưa học sinh tới những nơi mà việc đi xe buýt không phải là lựa chọn",
+   "hyp": "Chuyến đi thực tế là một phần quan trọng trong lớp học. Giáo viên khá thường xuyên đưa học sinh tới những nơi mà việc đi xe buýt không phải là lựa chọn",
+   "errors": 0,
+   "refLen": 33,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4584717646392412363.wav",
+   "ref": "chuyến đi thực tế là một phần quan trọng trong lớp học giáo viên khá thường xuyên đưa học sinh tới những nơi mà việc đi xe buýt không phải là lựa chọn",
+   "hyp": "Chính đi thực tế là một phần quan trọng trong lớp học Khá thường xuyên đưa học sinh tới những nơi mà Việt đi xe buýt không phải là lựa chọn",
+   "errors": 4,
+   "refLen": 33,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3589581806440994742.wav",
+   "ref": "theo quy tắc này vị trí hữu hiệu nhất dành cho chủ thể chính là giao điểm của các đường phân chia hình ảnh thành ba phần theo chiều dọc và chiều ngang xem ví dụ",
+   "hyp": "Theo quy tắc này, vị trí hữu hiệu nhất dành cho chủ thể chính là giao điểm của các đường phân chia hình ảnh thành ba phòng theo chiều dọc và chiều ngang xem ví dụ.",
+   "errors": 1,
+   "refLen": 36,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3977263042048571115.wav",
+   "ref": "theo quy tắc này vị trí hữu hiệu nhất dành cho chủ thể chính là giao điểm của các đường phân chia hình ảnh thành ba phần theo chiều dọc và chiều ngang xem ví dụ",
+   "hyp": "The Quy đắc này vị trí hữu hiệu nhất dành cho trụ thể chính là dao điểm của các đường phân chia hình ảnh thành ba phần theo chiều dọc và chiều ngang xem ví dụ",
+   "errors": 4,
+   "refLen": 36,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3183020821327116444.wav",
+   "ref": "theo quy tắc này vị trí hữu hiệu nhất dành cho chủ thể chính là giao điểm của các đường phân chia hình ảnh thành ba phần theo chiều dọc và chiều ngang xem ví dụ",
+   "hyp": "Theo quy tắc này, vị trí hữu hiệu nhất dành cho chủ thể chính là dao điểm của các đ Chia hình ảnh thành ba phần theo chiều dọc và chiều ngang xem ví dụ",
+   "errors": 3,
+   "refLen": 36,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5901299090361769409.wav",
+   "ref": "quân đoàn công binh hoa kỳ ước tính 6 inch nước mưa có thể làm vỡ những đoạn đê đã bị hư tổn từ trước",
+   "hyp": "Quân đoàn Công vinh Hoa Kỳ ước tính Sáu In nước mưa Thể làm vỡ những đoạn D đã bị hư tổn từ trước",
+   "errors": 5,
+   "refLen": 25,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3942620605661843188.wav",
+   "ref": "quân đoàn công binh hoa kỳ ước tính 6 inch nước mưa có thể làm vỡ những đoạn đê đã bị hư tổn từ trước",
+   "hyp": "Công binh Hoa Kỳ ước tính sẽ in nước mưa có thể làm vỡ những đoạn đã bị hư tổng từ trước",
+   "errors": 6,
+   "refLen": 25,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1920801599541057645.wav",
+   "ref": "quân đoàn công binh hoa kỳ ước tính 6 inch nước mưa có thể làm vỡ những đoạn đê đã bị hư tổn từ trước",
+   "hyp": "Quân đoàn Công minh Hoa Kỳ ước tính Sáu In nước mưa có thể làm vỡ những đoạn đây đã bị hư tổn từ trước",
+   "errors": 4,
+   "refLen": 25,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "775272055854840118.wav",
+   "ref": "nó liên quan nhưng thường không bao gồm kiểu dạo chơi hay kiểu leo núi sử dụng ván trượt tuyết kiểu alpes kiểu sau được thực hiện ở địa hình dốc và cần ván trượt và giày cứng hơn nhiều",
+   "hyp": "Nó liên quan, nhưng thường không bao gồm kiểu dạo chơi hay kiểu leo núi sử dụng ván trượt tuyết kiểu Holbek Được thực hiện ở địa hình Và cần ván chụp và dày cứng hơn nhiều",
+   "errors": 6,
+   "refLen": 40,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15399944791182200435.wav",
+   "ref": "nếu vượt biển bắc baltic vào mùa đông hãy kiểm tra lại buồng ngủ vì khi tàu phá băng sẽ tạo ra những tiếng ồn kinh khủng mà không phải ai cũng chịu đựng được",
+   "hyp": "Nếu vượt biến bắc Baltic và mùa đông, hãy kiểm tra lại buồn ngủ, vì khi tàu phá băng sẽ tạo ra những tiếng ồn kinh khủng mà không phải ai cũng chịu đựng được.",
+   "errors": 3,
+   "refLen": 35,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9055186564111638333.wav",
+   "ref": "nếu vượt biển bắc baltic vào mùa đông hãy kiểm tra lại buồng ngủ vì khi tàu phá băng sẽ tạo ra những tiếng ồn kinh khủng mà không phải ai cũng chịu đựng được",
+   "hyp": "Nếu vượt biển Bắc Baltic và mùa đông, hãy kiểm tra lại buồn ngủ vì khi tàu phá băng sẽ tạo ra những tiếng ồn kinh khủng mà không phải ai cũng chịu đựng được.",
+   "errors": 2,
+   "refLen": 35,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9526357831126029841.wav",
+   "ref": "nếu vượt biển bắc baltic vào mùa đông hãy kiểm tra lại buồng ngủ vì khi tàu phá băng sẽ tạo ra những tiếng ồn kinh khủng mà không phải ai cũng chịu đựng được",
+   "hyp": "Nếu vượt biển Bắc Baltic vào mùa đông, hãy kiểm tra lại bù ngủ vì khi tàu phá băng sẽ tạo ra những tiếng ồn kinh khủng mà không phải ai cũng chịu đựng được.",
+   "errors": 1,
+   "refLen": 35,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11236451878010754409.wav",
+   "ref": "buổi trình diễn âm thanh và ánh sáng trên kim tự tháp là một trong những điều thú vị nhất đối với trẻ nhỏ trong khu vực",
+   "hyp": "Quốc trình diễn âm thanh và ánh sáng trên Kim Tự Tháp là một trong những điều thú vị nhất đối với chẽ nhỏ trong khu vực",
+   "errors": 2,
+   "refLen": 27,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18395368163934622276.wav",
+   "ref": "buổi trình diễn âm thanh và ánh sáng trên kim tự tháp là một trong những điều thú vị nhất đối với trẻ nhỏ trong khu vực",
+   "hyp": "Buổi trình diễn âm thanh và ánh sáng trên Kim Tử Tháp là một trong những điều thú vị nhất đối với trẻ nhỏ trong khu vực",
+   "errors": 1,
+   "refLen": 27,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6295493789025372394.wav",
+   "ref": "buổi trình diễn âm thanh và ánh sáng trên kim tự tháp là một trong những điều thú vị nhất đối với trẻ nhỏ trong khu vực",
+   "hyp": "Mỗi trình chuyển em thanh và ánh sáng trên Kim Tự Tháp là một trong những điều thú vị nhất đối với trẻ nhỏ trong khu vực",
+   "errors": 3,
+   "refLen": 27,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11230248186415430036.wav",
+   "ref": "mạng internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+   "hyp": "Mạng Internet kết hợp những yếu cố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+   "errors": 1,
+   "refLen": 18,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9577506608353998520.wav",
+   "ref": "mạng internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+   "hyp": "Mạn Internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+   "errors": 1,
+   "refLen": 18,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3131191465686851417.wav",
+   "ref": "mạng internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+   "hyp": "Bản internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+   "errors": 1,
+   "refLen": 18,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6081686765559608813.wav",
+   "ref": "cũng có lợi cho ai đó mua thẻ wild vì nó có thể cho phép bạn tiến vào hoặc các công viên ở nam phi hoặc tất cả các công viên quốc gia ở nam phi",
+   "hyp": "Cũng có lợi cho ai đó, mô thể Will vì nó có thể cho phép bạn tiến vào hoặc các công viên ở Nam Phi hoặc tất trải các công viên quốc gia ở Nam Phi",
+   "errors": 4,
+   "refLen": 36,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17782970601370276014.wav",
+   "ref": "cũng có lợi cho ai đó mua thẻ wild vì nó có thể cho phép bạn tiến vào hoặc các công viên ở nam phi hoặc tất cả các công viên quốc gia ở nam phi",
+   "hyp": "Cũng có lại cho ai đó Mua thẻ Will vì nó có thể cho phép bản tiến vào Các công viên ở Nam Phi hoặc tất cả các công viên quốc gia ở Nam Phi",
+   "errors": 4,
+   "refLen": 36,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11330537985623646875.wav",
+   "ref": "các đề cử khác bao gồm phim đạo diễn quay phim thiết kế trang phục biên tập phim nhạc phim gốc thiết kế sản xuất biên tập âm thanh hòa âm và kịch bản gốc hay nhất",
+   "hyp": "Các đề cử khác bao gồm phim, đạo diễn, vôi phim, thiết kế trang phục, biên tập phim nhạc phim gốc, thiết kế sản xuất, biên tập âm thanh Kịch bản gốc hay nhất",
+   "errors": 4,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12507985491009086913.wav",
+   "ref": "các đề cử khác bao gồm phim đạo diễn quay phim thiết kế trang phục biên tập phim nhạc phim gốc thiết kế sản xuất biên tập âm thanh hòa âm và kịch bản gốc hay nhất",
+   "hyp": "Các đề cử khác bao gồm phim, đạo diễn, quay phim, thiết kế trang phục, biên tập phim, nhạc phim gốc, thiết kế sản xuất. Biên tập âm thanh và âm và kịch bản gốc hai nhất",
+   "errors": 2,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "18402791005770944423.wav",
+   "ref": "các đề cử khác bao gồm phim đạo diễn quay phim thiết kế trang phục biên tập phim nhạc phim gốc thiết kế sản xuất biên tập âm thanh hòa âm và kịch bản gốc hay nhất",
+   "hyp": "Khác bao gồm phim đạo diễn, quay phim thiết kế trang phục, biên tập phim nhạc phim gốc thiết kế sản xuất, biên tập âm thanh âm và kịch bản gốc hay nhất",
+   "errors": 4,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4423131533199988978.wav",
+   "ref": "tương tự nam giới phải mặc quần dài che phủ đầu gối",
+   "hyp": "Tương tự Nam Giới phải mặc quần dài che phủ đầu gối",
+   "errors": 0,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17796111982748285798.wav",
+   "ref": "các đô vật khác cũng thể hiện sự tri ân với luna",
+   "hyp": "Các đô vật khác cũng thể hiện sự chi ăn với luna",
+   "errors": 2,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7927299674295232491.wav",
+   "ref": "các đô vật khác cũng thể hiện sự tri ân với luna",
+   "hyp": "Các nông vật khác cũng thể hiện sự chi ân với luna",
+   "errors": 2,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2304128416406872616.wav",
+   "ref": "mặc dù không ai chắc chắn về tác giả của văn kiện người ta biết rằng vào những ngày đầu văn kiện viết trên tấm da dê lớn dài 29¾ inch và rộng 24½ inch này đã được cuộn lại để bảo quản",
+   "hyp": "Mặc dù không ai chắc chắn về tác giả của Văn Kiện, người ta biết rằng Những ngày đầu, văn kiện viết trên tấm gia dê lớn Hai mươi chín Bốn in và rộng hai mươi bốn một trên hai in này đã được cuộn lại để bảo quản",
+   "errors": 14,
+   "refLen": 45,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16802725889904809484.wav",
+   "ref": "ngôn ngữ chính thức của barcelona là tiếng catalan và tiếng tây ban nha khoảng một nửa dân số thích nói tiếng catalan hơn và đại đa số người dân hiểu thứ tiếng này hầu như ai cũng biết tiếng tây ba nha",
+   "hyp": "Ngôn ngữ chính thức cổ Ba Seluna là tiếng catalan và tiếng Ta ban nha khoảng một nửa dân số tích nối tiếng Catalan hơn Đại đa số người dân hẻo thứ tiếng này hầu như ai cũng biết tiếng Tây Ban Nha",
+   "errors": 9,
+   "refLen": 43,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2195028439166393482.wav",
+   "ref": "ngôn ngữ chính thức của barcelona là tiếng catalan và tiếng tây ban nha khoảng một nửa dân số thích nói tiếng catalan hơn và đại đa số người dân hiểu thứ tiếng này hầu như ai cũng biết tiếng tây ba nha",
+   "hyp": "Ngôn ngữ chính thức của Barcelona là tiếng Ta lan và tiếng Tây Ban Nha khoảng một ngữ dân số thích nói tiếng Catalan hơn và đại đa số người dân hiểu thứ tiếng này. Hầu như ai cũng biết tiếng Tây Ban Nha",
+   "errors": 4,
+   "refLen": 43,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10093159547857080890.wav",
+   "ref": "số người có mặt quá lớn nên việc mọi người tới được nơi tổ chức lễ tang tại quảng trường thánh peter là không thể",
+   "hyp": "Người có mặt quá lớn, nên việc mọi người tới được nơi tổ chức lễ tan tại quảng trường Thánh Peter là không thể",
+   "errors": 2,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11880209235460541672.wav",
+   "ref": "số người có mặt quá lớn nên việc mọi người tới được nơi tổ chức lễ tang tại quảng trường thánh peter là không thể",
+   "hyp": "Số người có mặt quá lớn, nên việc mọi người tới được nơi tổ chức lễ tang tại Quảng Trường Thánh Peter là không thể",
+   "errors": 0,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2546467144566893111.wav",
+   "ref": "nó nổi tiếng là tiêu điểm của sự xa hoa bắt đầu từ khoảng năm 400 tcn và kéo dài đến tận khoảng năm 1100 scn",
+   "hyp": "Nó nổi tiếng là tiêu điểm của sự xa hoa, bắt đầu từ khoảng năm bốn trăm chức công nguyên Và kéo dài đến tận phản năm một nghìn một trăm sau công nguyên",
+   "errors": 13,
+   "refLen": 26,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4228445878620428737.wav",
+   "ref": "nó nổi tiếng là tiêu điểm của sự xa hoa bắt đầu từ khoảng năm 400 tcn và kéo dài đến tận khoảng năm 1100 scn",
+   "hyp": "Nó nổi tiếng là tiêu điểm của sự xa hoa, bắt đầu từ khoảng năm bốn trăm chiếc công nguyên và kéo dài đến tận khoảng năm một nghìn một trăm sau công nguyên.",
+   "errors": 12,
+   "refLen": 26,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17878927980614338359.wav",
+   "ref": "nó nổi tiếng là tiêu điểm của sự xa hoa bắt đầu từ khoảng năm 400 tcn và kéo dài đến tận khoảng năm 1100 scn",
+   "hyp": "Nếu nổi tiếng là tiêu điểm của sự xa hoa bắt đầu từ khoảng năm bốn trăm chiếc Công nguyên và kéo dài đến tận khoảng năm một nghìn một trăm sau nguyên",
+   "errors": 12,
+   "refLen": 26,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8169511515360475095.wav",
+   "ref": "thanh giằng được biết đến khá sớm để giữ các ray tại vị trí tuy nhiên dần dần người ta nhận ra các đường ray này sẽ làm việc hiệu quả hơn nếu có miếng kim loại nhỏ phần đầu",
+   "hyp": "Tân rằng được biến đến khá sớm để giữ các gây tại vị trí tuy nhiên, dành nhận người ta nhận ra các đường gây này sẽ làm việc hệ quá hơn nếu có miếng kim loại nhỏ phần đầu",
+   "errors": 9,
+   "refLen": 40,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2019322030428338581.wav",
+   "ref": "thanh giằng được biết đến khá sớm để giữ các ray tại vị trí tuy nhiên dần dần người ta nhận ra các đường ray này sẽ làm việc hiệu quả hơn nếu có miếng kim loại nhỏ phần đầu",
+   "hyp": "Thanh dằng được biết đến khá sớm để giữ các gay tại vị trí. Tuy nhiên, dần dần người ta nhận ra các đường gây này sẽ làm việc hiệu quả hơn nếu có miếng kim nội nhỏ phần đầu",
+   "errors": 4,
+   "refLen": 40,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15668879375392102063.wav",
+   "ref": "thông báo thông thường trong khu metro chỉ được phát bằng tiếng catalunya tuy nhiên với những sự cố bất ngờ thì thông báo sẽ được thực hiên qua hệ thống tự động bằng nhiều thứ tiếng gồm tiếng tây ban nha tiếng anh tiếng pháp tiếng ả rập và tiếng nhật",
+   "hyp": "Thông báo thông thường, châm khu Me châu chỉ được phát bàn tiếng Tal nhiên với những sự cố bất ngờ thì thông báo xe được thực hiện Qua hệ thống tự động bằng nhiều thứ tiếng gồm tiếng Tây Ban Nha, tiếng Anh, tiếng Pháp, Tiếng Á gặp và tiếng Nhật",
+   "errors": 10,
+   "refLen": 52,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10169179696365895477.wav",
+   "ref": "thông báo thông thường trong khu metro chỉ được phát bằng tiếng catalunya tuy nhiên với những sự cố bất ngờ thì thông báo sẽ được thực hiên qua hệ thống tự động bằng nhiều thứ tiếng gồm tiếng tây ban nha tiếng anh tiếng pháp tiếng ả rập và tiếng nhật",
+   "hyp": "Thông báo thông thường trong khu me trô chỉ được phát bằng tiếng Catalonia tuy nhiên, với những sự cố bất ngờ thì thông báo sẽ được thực hiện qua hệ thống tự động gần nhiều xứ tiến gồm tiếng Tây Ban Nha, tiếng Anh tiếng Pháp Và tính nhập",
+   "errors": 12,
+   "refLen": 52,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5917469205750825511.wav",
+   "ref": "thông báo thông thường trong khu metro chỉ được phát bằng tiếng catalunya tuy nhiên với những sự cố bất ngờ thì thông báo sẽ được thực hiên qua hệ thống tự động bằng nhiều thứ tiếng gồm tiếng tây ban nha tiếng anh tiếng pháp tiếng ả rập và tiếng nhật",
+   "hyp": "Thông báo thông thường trong khu Metro chỉ được phát bằng tiếng Lông ra, tuy nhiên với những sự cố bất ngờ thì thông báo sẽ được thực hiện qua hệ thống tự động bằng nhiều thứ tiến Tiếng Tây Ban Nha, tiếng Anh, tiếng Pháp, tiếng Ả Rập và tiếng Nhật",
+   "errors": 5,
+   "refLen": 52,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14201088583659490941.wav",
+   "ref": "đây là một cơ hội tốt để ngắm nhìn hiện tượng cực quang vì bầu trời sẽ ít nhiều tối hơn trong cả ngày",
+   "hyp": "Đây là một câu hỏi tốt để ngắm nhìn hiện tượng cực quan vì bầu trời sẽ Tối hơn trong cả ngày",
+   "errors": 5,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3871112945104721129.wav",
+   "ref": "đây là một cơ hội tốt để ngắm nhìn hiện tượng cực quang vì bầu trời sẽ ít nhiều tối hơn trong cả ngày",
+   "hyp": "Đây là một cơ hội tốt để ngắm nhìn hiện tượng cực quan vì bầu trời sẽ ít nhiều tối hơn trong cả ngày.",
+   "errors": 1,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12891647545009319241.wav",
+   "ref": "việc quá nhiều người sở hữu xe hơi cũng dẫn đến sự gia tăng số vụ tai nạn giao thông dẫn tới phát minh kỹ thuật mới trong ngành y tế để phục hồi những tổn thương trên thân thể",
+   "hyp": "Việc quá nhiều người sở hữu xe hơi cũng dẫn đến sự gia tăng số bộ tai nạn giao thông dẫn đến phát minh kỹ thuật mới trong ngành y tế để phục hồi những tổn thương trên thân thể",
+   "errors": 2,
+   "refLen": 40,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5662059028080756940.wav",
+   "ref": "việc quá nhiều người sở hữu xe hơi cũng dẫn đến sự gia tăng số vụ tai nạn giao thông dẫn tới phát minh kỹ thuật mới trong ngành y tế để phục hồi những tổn thương trên thân thể",
+   "hyp": "Việc quá nhiều người sở hữu xe hơi cũng dẫn đến sự gia tăng, số vụ cai nạn giao thông Tới phát minh kỹ thuật mới trong ngành y tế Hồi những tổn thương Trên thân thể",
+   "errors": 4,
+   "refLen": 40,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13028628599030108078.wav",
+   "ref": "chúng hầu hết đều là bãi biển cát an toàn cho việc bơi lội và hầu hết có bóng mát từ các cây pohutukawa",
+   "hyp": "Chúng hầu hết đều là bá biển các an toàn cho việc bơi lội và hầu hết có bóng nát từ các cây Bhukawa",
+   "errors": 4,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "15550037634386513707.wav",
+   "ref": "chúng hầu hết đều là bãi biển cát an toàn cho việc bơi lội và hầu hết có bóng mát từ các cây pohutukawa",
+   "hyp": "Chúng hầu hết đều là bãi biển các an toàn cho việc bơi lội và hầu hết có bóng mát từ các cây Bohutuka",
+   "errors": 2,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11979962168673618430.wav",
+   "ref": "chúng hầu hết đều là bãi biển cát an toàn cho việc bơi lội và hầu hết có bóng mát từ các cây pohutukawa",
+   "hyp": "Chúng hầu hết đều là bãi biển các an toàn cho việc bơi lội, và hầu hết có bóng mét từ các cây Bohukawa",
+   "errors": 3,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9019726244039203774.wav",
+   "ref": "xe buýt xuất phát từ trạm xe buýt liên huyện dọc con sông chạy cả ngày dù chủ yếu đặc biệt là các xe đến phía đông và jakar/bumthang sẽ xuất phát từ lúc 06:30 đến 07:30",
+   "hyp": "Sẽ số phát từ chạm xe buýt liên nguyện dọc con sông Ngày dù chủ yếu, đặc biệt là các xe đến phía đông và gia cát bung thang Phép từ lúc sáu giờ ba mươi đến bảy giờ ba mươi",
+   "errors": 20,
+   "refLen": 40,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1173834242528950394.wav",
+   "ref": "xe buýt xuất phát từ trạm xe buýt liên huyện dọc con sông chạy cả ngày dù chủ yếu đặc biệt là các xe đến phía đông và jakar/bumthang sẽ xuất phát từ lúc 06:30 đến 07:30",
+   "hyp": "Chào anh sẽ biết liên huyện dọc con sông chạy cả ngày dù chủ yếu, đặc biệt là các xe đến phía đông và Jaka Sẽ thực phát từ lúc sáu giờ ba mươi đến bảy giờ ba mươi",
+   "errors": 19,
+   "refLen": 40,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  }
+ ]
+}

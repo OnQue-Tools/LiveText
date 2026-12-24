@@ -1,0 +1,622 @@
+{
+ "model": "nemotron35-560ms-int8",
+ "language": "es",
+ "revision": "ab43d895f5985b1bbab8b6eac8607fcdc05343f3",
+ "metric": "WER",
+ "utterances": 60,
+ "score": 4.09,
+ "scoreAll": 6.13,
+ "emptyLines": 0,
+ "wrongScriptLines": 0,
+ "wrongScriptExamples": [],
+ "forcedBreaks": 0,
+ "forcedBreakLoss": 0,
+ "noiseWords": 0,
+ "rtf": 0.338,
+ "rssPeakMB": 1595,
+ "threads": 2,
+ "levelling": true,
+ "limit": null,
+ "items": [
+  {
+   "file": "7285658688146080595.wav",
+   "ref": "esto parece tener sentido ya que en la tierra no se percibe su movimiento ¿cierto?",
+   "hyp": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, ¿cierto?",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3716529552379606516.wav",
+   "ref": "esto parece tener sentido ya que en la tierra no se percibe su movimiento ¿cierto?",
+   "hyp": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, ¿cierto?",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10084850086754329587.wav",
+   "ref": "esto parece tener sentido ya que en la tierra no se percibe su movimiento ¿cierto?",
+   "hyp": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, ¿cierto?",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4963359825952343829.wav",
+   "ref": "construimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa la mayoría de los alimentos que ingerimos son plantas sin ellas los animales no sobrevivirían",
+   "hyp": "Construimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingerimos son plantas. Sin ellas, los animales no sobrevivirían",
+   "errors": 0,
+   "refLen": 29,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "951698268676408262.wav",
+   "ref": "construimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa la mayoría de los alimentos que ingerimos son plantas sin ellas los animales no sobrevivirían",
+   "hyp": "Construimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingerimos son plantas. Sin ellas los animales no sobrevivirían.",
+   "errors": 0,
+   "refLen": 29,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5047945814639237534.wav",
+   "ref": "durante esta fase de la historia de europa la iglesia católica que había acumulado riqueza y poder fue cuestionada",
+   "hyp": "Durante esta fase de la historia de Europa, la Iglesia Católica que había acumulado riqueza y poder fue cuestionada",
+   "errors": 0,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "476260369020497509.wav",
+   "ref": "durante esta fase de la historia de europa la iglesia católica que había acumulado riqueza y poder fue cuestionada",
+   "hyp": "Durante esta fase, la historia de Europa, la Iglesia Católica que había acumulado riqueza y poder fue cuestionada",
+   "errors": 1,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4659369048390038198.wav",
+   "ref": "durante esta fase de la historia de europa la iglesia católica que había acumulado riqueza y poder fue cuestionada",
+   "hyp": "Durante esta fase de la historia de Europa, la Iglesia Católica, que había acumulado riqueza y poder fue cuestionada",
+   "errors": 0,
+   "refLen": 19,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "11137049735103408221.wav",
+   "ref": "las escenas se proyectan en las pirámides y todas ellas son iluminadas",
+   "hyp": "Las escenas se proyectan en las pirámides y todas ellas son iluminadas",
+   "errors": 0,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5539777671848636280.wav",
+   "ref": "las escenas se proyectan en las pirámides y todas ellas son iluminadas",
+   "hyp": "Las escenas se proyectan en las pirámides y todas ellas son iluminadas",
+   "errors": 0,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16226798311994470335.wav",
+   "ref": "las escenas se proyectan en las pirámides y todas ellas son iluminadas",
+   "hyp": "Las escenas se proyectan en las pirámides y todas ellas son iluminadas",
+   "errors": 0,
+   "refLen": 12,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12431219804763611753.wav",
+   "ref": "la segregación y la recombinación barajan la variación entre uno y otro generación tras generación",
+   "hyp": "La segregación y la recomendación barajan la variación entre uno y otro generación tras generación",
+   "errors": 1,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1528362042872231265.wav",
+   "ref": "la segregación y la recombinación barajan la variación entre uno y otro generación tras generación",
+   "hyp": "La segregación y la recombinación barajan la variación entre uno y otro generación tras generación",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6008807196010902161.wav",
+   "ref": "la segregación y la recombinación barajan la variación entre uno y otro generación tras generación",
+   "hyp": "La segregación y la recombinación barajan la variación entre uno y otro generación tras generación",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8992992823346849455.wav",
+   "ref": "en muchas otras ciudades italianas así como en todo el mundo en particular en polonia se llevaron a cabo montajes parecidos que vieron muchísimas personas",
+   "hyp": "En muchas otras ciudades italianas, así como en todo el mundo en particular en Polonia, se llevaron a cabo montajes parecidos que vieron muchísimas personas",
+   "errors": 0,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6158217301207724840.wav",
+   "ref": "en muchas otras ciudades italianas así como en todo el mundo en particular en polonia se llevaron a cabo montajes parecidos que vieron muchísimas personas",
+   "hyp": "En muchas otras ciudades italianas, así como en todo el mundo en particular en Polonia, se llevaron a cabo montajes parecidos que vieron muchísimas personas",
+   "errors": 0,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "12891000630106928825.wav",
+   "ref": "en muchas otras ciudades italianas así como en todo el mundo en particular en polonia se llevaron a cabo montajes parecidos que vieron muchísimas personas",
+   "hyp": "En muchas otras ciudades italianas, así como en todo el mundo, en particular en Polonia, se llevaron a cabo montajes parecidos que vieron muchísimas personas",
+   "errors": 0,
+   "refLen": 25,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5690239332349956695.wav",
+   "ref": "contiene 78 recomendaciones de las cuales la número uno es la adopción de una nueva iniciativa antes del final del año con el propósito de proteger las fronteras de irak de operaciones hostiles y para restaurar los vínculos diplomáticos con sus vecinos",
+   "hyp": "Contiene setenta y ocho recomendaciones de las cuales la número uno es la adopción de una nueva iniciativa antes del final del año con el propósito de proteger las fronteras de Irak de operaciones hostiles y para restaurar los vínculos diplomáticos con sus vecinos",
+   "errors": 3,
+   "refLen": 42,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1139090966481665172.wav",
+   "ref": "contiene 78 recomendaciones de las cuales la número uno es la adopción de una nueva iniciativa antes del final del año con el propósito de proteger las fronteras de irak de operaciones hostiles y para restaurar los vínculos diplomáticos con sus vecinos",
+   "hyp": "Contiene setenta y ocho recomendaciones de las cuales la número uno es la opción de una nueva iniciativa antes del final del año con el propósito de proteger las fronteras de Irak de operaciones hostiles y para restaurar los vínculos diplomáticos con sus vecinos.",
+   "errors": 4,
+   "refLen": 42,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13202283063543505716.wav",
+   "ref": "contiene 78 recomendaciones de las cuales la número uno es la adopción de una nueva iniciativa antes del final del año con el propósito de proteger las fronteras de irak de operaciones hostiles y para restaurar los vínculos diplomáticos con sus vecinos",
+   "hyp": "Contiene setenta y ocho recomendaciones, de las cuales la número uno es la adopción de una nueva iniciativa antes del final del año con el propósito de proteger las fronteras de Irak de operaciones hostiles y para restaurar los vínculos diplomáticos con sus vecinos",
+   "errors": 3,
+   "refLen": 42,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6965860545953972563.wav",
+   "ref": "estas parejas podrían elegir planificar la adopción de un bebé",
+   "hyp": "Estas parejas podrían elegir planificar la adupción de un bebé",
+   "errors": 1,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7946325407015007317.wav",
+   "ref": "estas parejas podrían elegir planificar la adopción de un bebé",
+   "hyp": "podrían elegir planificar la adopción de un bebé",
+   "errors": 2,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "13263628108069204267.wav",
+   "ref": "estas parejas podrían elegir planificar la adopción de un bebé",
+   "hyp": "Estas parejas podrían elegir planificar la adopción de un bebé",
+   "errors": 0,
+   "refLen": 10,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3422631223145518136.wav",
+   "ref": "no ha podido tomarse medicamentos para aliviar el dolor porque está prohibido su uso en los juegos",
+   "hyp": "No ha podido tomarse medicamentos para aliviar el dolor porque está prohibido su uso en los juegos",
+   "errors": 0,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10236991702517253859.wav",
+   "ref": "no ha podido tomarse medicamentos para aliviar el dolor porque está prohibido su uso en los juegos",
+   "hyp": "No ha podido tomarse medicamentos para aliviar el dolor porque está prohibido su uso en los juegos",
+   "errors": 0,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7461214454383855121.wav",
+   "ref": "no ha podido tomarse medicamentos para aliviar el dolor porque está prohibido su uso en los juegos",
+   "hyp": "No ha podido tomarse medicamentos para aliviar el dolor porque está prohibido su uso en los juegos",
+   "errors": 0,
+   "refLen": 17,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14669643489012015479.wav",
+   "ref": "dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado denominado raquis pero sí presenta otros rasgos de las plumas cerdas y bárbulas los investigadores llegaron a la conclusión de que es probable que el raquis sea el resultado de un desarrollo evolutivo posterior de estas otras características",
+   "hyp": "Dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado denominado rakis, pero sí presenta otros rasgos de las plumas como cerdas y bávulas, los investigadores llegaron a la conclusión de que es probable que Rakis sea resultado de un desarrollo evolutivo posterior de estas otras características.",
+   "errors": 6,
+   "refLen": 51,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4958404299087648193.wav",
+   "ref": "dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado denominado raquis pero sí presenta otros rasgos de las plumas cerdas y bárbulas los investigadores llegaron a la conclusión de que es probable que el raquis sea el resultado de un desarrollo evolutivo posterior de estas otras características",
+   "hyp": "Dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado, denominado Rakis pero sí presenta otros rasgos de las plumas, cerdas y bárbulas, los investigadores llegaron a la conclusión de que es probable que el raki sea el resultado de un desarrollo evolutivo posterior de estas otras características.",
+   "errors": 2,
+   "refLen": 51,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17736040977613383649.wav",
+   "ref": "dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado denominado raquis pero sí presenta otros rasgos de las plumas cerdas y bárbulas los investigadores llegaron a la conclusión de que es probable que el raquis sea el resultado de un desarrollo evolutivo posterior de estas otras características",
+   "hyp": "Dado que el plumaje de los dinosaurios no tiene un eje bien desarrollado, denominado Rakis, pero si presenta otros rasgos de las plumas, cerdas y bávulas investigadores llegaron a la conclusión de que es probable que Raki sea resultado de un desarrollo evolutivo posterior de otras características",
+   "errors": 8,
+   "refLen": 51,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16217310890815300034.wav",
+   "ref": "también puede ser conveniente comprar una wild card que permite la entrada a selecciones de parques en sudáfrica o a todos los parques nacionales del país",
+   "hyp": "También puede ser conveniente comprar una wild car que permite la entrada a selecciones de parques en Sudáfrica o a todos los parques nacionales del país",
+   "errors": 1,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10931675615482490825.wav",
+   "ref": "los equipos de rescate antincendios lograron extinguir el fuego a las 11:35 p m",
+   "hyp": "Los equipos de rescate antincendios lograron extinguir el fuego a las once y treinta y cinco PM",
+   "errors": 6,
+   "refLen": 15,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16282454599824569244.wav",
+   "ref": "los equipos de rescate antincendios lograron extinguir el fuego a las 11:35 p m",
+   "hyp": "Los equipos de rescate antincendios lograron extinguir el fuego a las once treinta y cinco pm",
+   "errors": 5,
+   "refLen": 15,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7925448969135716002.wav",
+   "ref": "los equipos de rescate antincendios lograron extinguir el fuego a las 11:35 p m",
+   "hyp": "Los equipos de rescate antincendios lograron extinguir el fuego a las once treinta y cinco pm",
+   "errors": 5,
+   "refLen": 15,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "9586878389582095098.wav",
+   "ref": "si bien los anuncios habituales en el metro solo se exhiben en catalán las interrupciones no planificados se realizan en una gran variedad de idiomas a través de un programa automático en una gran variedad de idiomas entre ello español inglés francés árabe y japonés",
+   "hyp": "Si bien los anuncios habituales en el metro sólo se exhiben en catalán las interrupciones no planificados se realizan en una gran variedad de idiomas a través de un programa automático en una gran variedad de idiomas, entre ello español, inglés, francés, árabe y japonés.",
+   "errors": 1,
+   "refLen": 45,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1934738271656370362.wav",
+   "ref": "desde siempre la función de la marina ha sido garantizar que su país conserve la facultad de trasladar a su población y mercancías a la vez que interfiere con la capacidad del enemigo para hacer lo propio",
+   "hyp": "Desde siempre, la función de la Marina ha sido garantizar que su país conserve la facultad de trasladar a su población y mercancías a la vez que interfiere con la capacidad del enemigo para hacer lo propio.",
+   "errors": 0,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "10354312288366679631.wav",
+   "ref": "desde siempre la función de la marina ha sido garantizar que su país conserve la facultad de trasladar a su población y mercancías a la vez que interfiere con la capacidad del enemigo para hacer lo propio",
+   "hyp": "Desde siempre, la función de la Marina ha sido garantizar que su país conserve la facultad de trasladar a su población y mercancías, a la vez que con la capacidad del enemigo para hacer lo propio",
+   "errors": 1,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "906503251543565707.wav",
+   "ref": "desde siempre la función de la marina ha sido garantizar que su país conserve la facultad de trasladar a su población y mercancías a la vez que interfiere con la capacidad del enemigo para hacer lo propio",
+   "hyp": "Desde siempre, la función de la marina ha sido garantizar que su país conserve la facultad de trasladar a su población y mercancías a la vez que interfiera con la capacidad del enemigo para hacer lo propio",
+   "errors": 1,
+   "refLen": 37,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17636596177265663971.wav",
+   "ref": "al poco tiempo de desatarse las hostilidades los británicos comenzaron un bloqueo naval a alemania",
+   "hyp": "Al poco tiempo de desatarse las hostilidades, los británicos comenzaron un bloqueo naval a Alemania",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16414171760289130340.wav",
+   "ref": "al poco tiempo de desatarse las hostilidades los británicos comenzaron un bloqueo naval a alemania",
+   "hyp": "Al poco tiempo de desatarse las hostilidades, los británicos comenzaron un bloqueo naval a Alemania",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6581855941279867439.wav",
+   "ref": "en definitiva no debería causarnos sorpresa si nuestros propios predecesores resolvían sus «problemas proteicos» del mismo modo que los chimpancés de la sabana en la actualidad",
+   "hyp": "En definitiva, no debería causarnos sorpresa si nuestros propios predecesores resolvían sus problemas proteicos del mismo modo que los chimpancés de la sabana en la actualidad",
+   "errors": 0,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7488282182587039571.wav",
+   "ref": "en definitiva no debería causarnos sorpresa si nuestros propios predecesores resolvían sus «problemas proteicos» del mismo modo que los chimpancés de la sabana en la actualidad",
+   "hyp": "En definitiva, no debería causarnos sorpresa si nuestros propios predecesores resolvían sus problemas proteicos del mismo modo que los chimpancés de la sabana en la actualidad",
+   "errors": 0,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "331253613014384662.wav",
+   "ref": "en definitiva no debería causarnos sorpresa si nuestros propios predecesores resolvían sus «problemas proteicos» del mismo modo que los chimpancés de la sabana en la actualidad",
+   "hyp": "En definitiva, no debería causarnos sorpresa si nuestros propios predecesores resolvían sus problemas proteicos del mismo modo que los chimpancés de la sabana en la actualidad",
+   "errors": 0,
+   "refLen": 26,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14270137861388940483.wav",
+   "ref": "después del accidente trasladaron a gibson a un hospital pero falleció al poco tiempo",
+   "hyp": "Después del accidente trasladaron a Gibson a un hospital pero falleció al poco tiempo",
+   "errors": 0,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "7917257148703104668.wav",
+   "ref": "después del accidente trasladaron a gibson a un hospital pero falleció al poco tiempo",
+   "hyp": "Después del accidente, trasladaron a Gibson a un hospital pero falleció al poco tiempo.",
+   "errors": 0,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6946646945570353038.wav",
+   "ref": "después del accidente trasladaron a gibson a un hospital pero falleció al poco tiempo",
+   "hyp": "Después del accidente trasladaron a Gibson a un hospital, pero falleció al poco tiempo",
+   "errors": 0,
+   "refLen": 14,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "4570903375997816310.wav",
+   "ref": "la bomba atómica opera en base al principio de que se requiere energía para conformar un núcleo con gran cantidad de protones y neutrones",
+   "hyp": "La bomba atómica opera en base al principio de que se requieren energía para conformar un núcleo con gran cantidad de protones y neutrones",
+   "errors": 1,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "2944888522761088622.wav",
+   "ref": "la bomba atómica opera en base al principio de que se requiere energía para conformar un núcleo con gran cantidad de protones y neutrones",
+   "hyp": "La bomba atómica opera en base al principio de que se requiere energía para conformar un núcleo con gran cantidad de protones y neutrones",
+   "errors": 0,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "6187969749969606638.wav",
+   "ref": "la bomba atómica opera en base al principio de que se requiere energía para conformar un núcleo con gran cantidad de protones y neutrones",
+   "hyp": "opera en base al principio de que se requieren energía para conformar un núcleo con gran cantidad de protones y neutrones",
+   "errors": 4,
+   "refLen": 24,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16652523740856193080.wav",
+   "ref": "la cuestión que dio origen al debate fue la controversia en torno al presupuesto destinado al socorro y reconstrucción posteriores al huracán katrina medida que algunos conservadores fiscales etiquetaron en torno de broma como el «acuerdo de nueva orleans de bush»",
+   "hyp": "La cuestión que dio origen al debate fue la controversia en torno al presupuesto destinado al socorro y reconstrucción posteriores al huracán Katrina, medida que algunos conservadores fiscales etiquetaron en torno de broma como el acuerdo de Nueva Orleans de Bush.",
+   "errors": 0,
+   "refLen": 41,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3165183570881615798.wav",
+   "ref": "la cuestión que dio origen al debate fue la controversia en torno al presupuesto destinado al socorro y reconstrucción posteriores al huracán katrina medida que algunos conservadores fiscales etiquetaron en torno de broma como el «acuerdo de nueva orleans de bush»",
+   "hyp": "La cuestión que di origen al debate fue la controversia en torno al presupuesto destinado al socorro y reconstrucción posteriores al huracán Katrina, a medida que algunos conservadores fiscales etiquetaron en torno de broma como el acuerdo de Nueva Orleans de Bosch.",
+   "errors": 3,
+   "refLen": 41,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "1378067436955121301.wav",
+   "ref": "según la página web de noticias de entretenimiento tmz el fotógrafo detuvo el vehículo del lado contrario del bulevar sepulveda e intentó tomar fotografías de la parada policial antes de cruzar la calle y seguir lo que causó que el agente de la patrulla caminera de california que realizaba la detención de vehículos le diera dos veces la orden de volver a cruzar",
+   "hyp": "Según la página web de noticias de entretenimiento TMZ, el fotógrafo detuvo el vehículo del lado del Boulevard Sepulveda e intentó tomar fotografías de la parada policial antes de cruzar la calle y seguir, lo que causó que la gente de la patrulla caminera de California que realizaba la detención de vehículos le diera dos veces la orden de volver a cruzar",
+   "errors": 4,
+   "refLen": 63,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8534628782326212080.wav",
+   "ref": "según la página web de noticias de entretenimiento tmz el fotógrafo detuvo el vehículo del lado contrario del bulevar sepulveda e intentó tomar fotografías de la parada policial antes de cruzar la calle y seguir lo que causó que el agente de la patrulla caminera de california que realizaba la detención de vehículos le diera dos veces la orden de volver a cruzar",
+   "hyp": "Según la página web de noticias de entretenimiento TMZ, el fotógrafo detuvo el vehículo del lado contrario del Boulevard Sepulveda, intentó tomar fotografías de la parada policial antes de cruzar la calle y seguir, lo que causó que el agente de la patrulla caminera de California que realizaba la detención de vehículos le diera dos veces la orden de volver a cruzar",
+   "errors": 2,
+   "refLen": 63,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "16446183822893392228.wav",
+   "ref": "en 1889 el puerto fue el escenario de un nefasto enfrentamiento naval cuando siete barcos alemanes americanos y e ingleses se negaron a salir del puerto",
+   "hyp": "En mil ochocientos ochenta y nueve, el puerto fue el escenario de un nefasto enfrentamiento naval cuando siete barcos alemanes americanos e ingleses se negaron a salir del puerto.",
+   "errors": 6,
+   "refLen": 26,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "5665886738819863936.wav",
+   "ref": "en 1889 el puerto fue el escenario de un nefasto enfrentamiento naval cuando siete barcos alemanes americanos y e ingleses se negaron a salir del puerto",
+   "hyp": "En mil ochocientos ochenta y nueve, el puerto fue el escenario de un nefasto enfrentamiento naval cuando siete bajos alemanes americanos I e ingleses se negaron a salir del puerto",
+   "errors": 7,
+   "refLen": 26,
+   "hasDigit": true,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3403486107983659935.wav",
+   "ref": "en un principio se lo trasladó al hospital james paget de great yarmouth",
+   "hyp": "En un principio se lo trasladó al hospital James Pat de Grey Charmoute",
+   "errors": 3,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8540833323946780189.wav",
+   "ref": "en un principio se lo trasladó al hospital james paget de great yarmouth",
+   "hyp": "En un principio se lo trasladó al hospital Hamis Paguet de Great Yarmout",
+   "errors": 3,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "14705372636713338140.wav",
+   "ref": "en un principio se lo trasladó al hospital james paget de great yarmouth",
+   "hyp": "principio se lo trasladó al hospital James Payet de Great Yarmouth",
+   "errors": 3,
+   "refLen": 13,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "8800278107896366203.wav",
+   "ref": "sin embargo hay muchas características en las aves que todavía las asemejan a los dinosaurios",
+   "hyp": "Sin embargo, hay muchas características en las aves que todavía las asemejan a los dinosaurios",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "17235186473689871579.wav",
+   "ref": "sin embargo hay muchas características en las aves que todavía las asemejan a los dinosaurios",
+   "hyp": "Sin embargo, hay muchas características en las aves que todavía se asemejan a las de los dinosaurios",
+   "errors": 3,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  },
+  {
+   "file": "3098223863013106026.wav",
+   "ref": "sin embargo hay muchas características en las aves que todavía las asemejan a los dinosaurios",
+   "hyp": "Sin embargo, hay muchas características en las aves que todavía las asemejan a los dinosaurios",
+   "errors": 0,
+   "refLen": 15,
+   "hasDigit": false,
+   "empty": false,
+   "wrongScript": false
+  }
+ ]
+}

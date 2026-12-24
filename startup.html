@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; img-src 'self' data:; connect-src 'none'">
+  <title>LiveText</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; overflow: hidden; }
+    body {
+      background: #0e1117;
+      color: #e8eaf0;
+      font-family: 'Heebo', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      user-select: none;
+    }
+    .logo-icon { width: 56px; height: 56px; display: block; margin-bottom: -16px; filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4)); }
+    .logo { font-size: 36px; font-weight: 700; letter-spacing: 0.04em; color: #00e5a0; }
+    .subtitle { font-size: 14px; color: #9da3b4; }
+    .modes { display: flex; gap: 16px; }
+    .mode-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 24px 28px;
+      background: #1a1d24;
+      border: 2px solid #2c3040;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+      width: 160px;
+    }
+    .mode-card:hover { border-color: #00e5a0; background: #22262f; }
+    .mode-icon { font-size: 32px; }
+    .mode-name { font-size: 15px; font-weight: 600; color: #e8eaf0; }
+    .mode-desc { font-size: 11px; color: #9da3b4; text-align: center; line-height: 1.4; }
+    .remember-row {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 12px; color: #9da3b4;
+    }
+    .remember-row input { accent-color: #00e5a0; }
+  </style>
+</head>
+<body>
+  <img src="livetext-icon.svg" alt="LiveText" class="logo-icon">
+  <div class="logo">LiveText</div>
+  <div class="subtitle">Choose your workflow</div>
+  <div class="modes">
+    <div class="mode-card" data-mode="livetext">
+      <span class="mode-icon">✍</span>
+      <span class="mode-name">Live Text</span>
+      <span class="mode-desc">Output follows your typing in real time</span>
+    </div>
+    <div class="mode-card" data-mode="prompter">
+      <span class="mode-icon">📜</span>
+      <span class="mode-name">Teleprompter</span>
+      <span class="mode-desc">Full-screen scrolling text with pitch control</span>
+    </div>
+  </div>
+  <label class="remember-row">
+    <input type="checkbox" id="remember-cb">
+    Don't ask again
+  </label>
+  <script src="startup.js"></script>
+</body>
+</html>
