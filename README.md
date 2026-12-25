@@ -6,9 +6,9 @@ Free forever, no account required. Part of the [OnQue](https://onque.io) free to
 
 ## Download
 
-Current version: **1.1.2**
+Current version: **1.1.4** (Windows), **1.1.2** (macOS)
 
-- **Windows:** [livetext-setup-win-1.1.2.exe](https://github.com/OnQue-Tools/LiveText/releases/download/v1.1.2/livetext-setup-win-1.1.2.exe)
+- **Windows:** [livetext-setup-win-1.1.4.exe](https://github.com/OnQue-Tools/LiveText/releases/download/v1.1.4/livetext-setup-win-1.1.4.exe)
 - **macOS (Apple Silicon):** [livetext-mac-arm64-1.1.2.dmg](https://github.com/OnQue-Tools/LiveText/releases/download/v1.1.2/livetext-mac-arm64-1.1.2.dmg)
 
 All versions are on the [Releases page](https://github.com/OnQue-Tools/LiveText/releases).
