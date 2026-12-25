@@ -2,7 +2,7 @@
 
 Live translation overlay and teleprompter for broadcast use. Built for translators, captioners, and prompter operators.
 
-Free forever, no account required. Part of the [OnQue](https://onque.io) free tools.
+Free and open source, no account required. Part of the [OnQue](https://onque.io) free tools.
 
 ## Download
 
@@ -21,6 +21,7 @@ The macOS build is for Apple Silicon (M1 and later). On first open, allow it und
 - Voice follow, where the teleprompter scrolls with the presenter's voice
 - Hebrew-first with full RTL support and nikud
 - Live overlay or teleprompter, with markers, presets, MIDI control and DOCX export
+- The whole session is saved as you go and exports to Word (Windows, from 1.1.4)
 
 ## Help and contact
 
