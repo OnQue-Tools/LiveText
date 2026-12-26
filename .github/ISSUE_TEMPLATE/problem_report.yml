@@ -1,0 +1,56 @@
+name: Report a problem
+description: Something in LiveText that does not work as it should
+title: 'Problem: '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: 'Thank you for writing.
+
+
+      **GitHub issues are public.** Please don''t post client names, show names, or files and screenshots
+      from a show. If you need to send a file, or you have no GitHub account, write to support@onque.io
+      instead.'
+- type: textarea
+  id: what
+  attributes:
+    label: What happened?
+    description: And what you expected instead.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How to make it happen again
+    description: Step by step, as far as you know. Say if it happens every time or only sometimes.
+  validations:
+    required: false
+- type: input
+  id: version
+  attributes:
+    label: LiveText version
+    description: The number shown in About LiveText.
+    placeholder: 1.1.4
+  validations:
+    required: true
+- type: dropdown
+  id: system
+  attributes:
+    label: System
+    options:
+    - Windows 11
+    - Windows 10
+    - macOS
+    - Linux
+    - Other
+  validations:
+    required: true
+- type: input
+  id: extra
+  attributes:
+    label: What you were using
+    description: 'For example: Live Text or Prompter mode, AI captions (and the language), a MIDI controller,
+      the output screen.'
+  validations:
+    required: false
