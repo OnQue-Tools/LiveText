@@ -36,7 +36,7 @@ Owner checks (fill in as you go; details in "Checks for the owner"):
 | O6 | Real mic or venue feed, 10 minutes | | | |
 | O7 | Linux AppImage, 10 minutes (step 7) | | | |
 | O8 | Landing page card size (step 8) | | | |
-| O9 | Publish the list and licences | | | |
+| O9 | Publish the list and licences | 2026-11-21 | S3 `app.onque.io/downloads/` | DONE: `livetext-models.json` (schema 1, 60 languages, 4 models; `no-cache`) and `livetext-licence-{apache-2.0,cc-by-4.0,openmdw-1.1}.txt` uploaded, CloudFront invalidated; https://onque.io/downloads/livetext-models.json serves `application/json`, byte-identical to `model-list/livetext-models.json`. Found because LiveText on the Mac listed no models (onque.io had served its home page for the missing file) |
 | O10 | Network drop mid-download | | | |
 | O11 | Native-speaker checks | | | |
 | O12 | Voice follow rehearsal with a real presenter | | | |

@@ -157,6 +157,30 @@ function createWindows() {
     }
   });
   outputWin.loadFile('output-overlay.html');
+  keepOutputOnTop();
+}
+
+// macOS: a plain always-on-top window stays behind a Keynote or PowerPoint show, so the output floats at
+// the screen-saver level, above both (measured 2026-11-21: their show windows sit at levels 25 and 0).
+// skipTransformProcessType keeps LiveText a normal app with its Dock icon: without it Electron turns the
+// app into a background (UIElement) app so the window can also cover apps in their own full-screen Space
+// (Chrome full screen, e.g. Google Slides), and the Dock icon and menu bar disappear (owner, 2026-11-21).
+function keepOutputOnTop() {
+  if (!outputWin || outputWin.isDestroyed()) return;
+  if (process.platform === 'darwin') {
+    outputWin.setAlwaysOnTop(true, 'screen-saver');
+    outputWin.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true, skipTransformProcessType: true });
+  } else {
+    outputWin.setAlwaysOnTop(true);
+  }
+}
+
+// macOS uses "simple" fullscreen for the prompter: it fills the display at once, with no new Space
+// and no animation (a transparent window can't use native fullscreen there).
+function setOutputFullScreen(on) {
+  if (!outputWin || outputWin.isDestroyed()) return;
+  if (process.platform === 'darwin') outputWin.setSimpleFullScreen(on);
+  else outputWin.setFullScreen(on);
 }
 
 /* ── Detached edit window ──────────────────────────── */
@@ -327,13 +351,13 @@ ipcMain.handle('switch-output-mode', async (_event, mode, displayId) => {
         const target = displays.find(d => d.id === displayId);
         if (target) outputWin.setBounds(target.bounds);
       }
-      outputWin.setFullScreen(true);
-      outputWin.setAlwaysOnTop(true);
+      setOutputFullScreen(true);
+      keepOutputOnTop();
     }, 150);
   } else {
     // overlay — restore compact window
-    outputWin.setFullScreen(false);
-    outputWin.setAlwaysOnTop(true);
+    setOutputFullScreen(false);
+    keepOutputOnTop();
     outputWin.setBounds(lastOverlayBounds);
     outputWin.webContents.send('set-output-mode', 'overlay');
   }
@@ -540,7 +564,7 @@ app.whenReady().then(() => {
     {
       label: 'LiveText',
       submenu: [
-        { label: 'About LiveText', click: () => openPopup({ id: 'about', file: 'about.html', width: 460, height: 700, title: 'About LiveText' }) },
+        { label: 'About LiveText', click: () => openPopup({ id: 'about', file: 'about.html', width: 460, height: 820, title: 'About LiveText' }) },
         { type: 'separator' },
         {
           label: 'Run Setup Wizard…',
@@ -566,6 +590,7 @@ app.whenReady().then(() => {
           click: () => { if (controlWin && !controlWin.isDestroyed()) controlWin.webContents.send('menu-import-docx'); }
         },
         { type: 'separator' },
+        ...(process.platform === 'darwin' ? [{ role: 'hide' }, { role: 'hideOthers' }, { role: 'unhide' }, { type: 'separator' }] : []),
         { role: 'quit', label: 'Quit' }
       ]
     },
@@ -576,6 +601,7 @@ app.whenReady().then(() => {
         { role: 'cut' }, { role: 'copy' }, { role: 'paste' }, { role: 'selectAll' }
       ]
     },
+    ...(process.platform === 'darwin' ? [{ role: 'windowMenu' }] : []),
     {
       label: 'Help',
       submenu: [
@@ -596,8 +622,9 @@ app.whenReady().then(() => {
   });
 });
 
+// Closing the control window asks "Quit?" first, so it quits on every system, macOS included.
 app.on('window-all-closed', () => {
-  if (process.platform !== 'darwin') app.quit();
+  app.quit();
 });
 
 // Open URLs safely in the default browser
@@ -610,4 +637,4 @@ ipcMain.handle('app-version', () => app.getVersion());
 
 // Open help / about popup windows from renderer
 ipcMain.on('open-help',  () => openPopup({ id: 'help',  file: 'help.html',  width: 700, height: 560, title: 'LiveText — User Guide' }));
-ipcMain.on('open-about', () => openPopup({ id: 'about', file: 'about.html', width: 460, height: 700, title: 'About LiveText' }));
+ipcMain.on('open-about', () => openPopup({ id: 'about', file: 'about.html', width: 460, height: 820, title: 'About LiveText' }));

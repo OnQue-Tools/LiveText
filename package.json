@@ -1,6 +1,6 @@
 {
   "name": "livetext",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "license": "MIT",
   "description": "Live translation overlay tool for broadcast use",
   "homepage": "https://onque.io",
@@ -13,6 +13,7 @@
     "start": "electron .",
     "pack": "npm test && npm run eval && electron-builder --win --dir --publish never",
     "dist:win": "npm test && npm run eval && electron-builder --win --publish never",
+    "dist:mac": "npm test && npm run eval && electron-builder --mac --publish never",
     "dist:linux": "npm test && npm run eval && electron-builder --linux --publish never",
     "test": "node --test \"test/**/*.test.js\"",
     "fetch-model": "node scripts/fetch-model.js",
@@ -36,6 +37,7 @@
       "buildResources": "build",
       "output": "release"
     },
+    "afterPack": "scripts/mac-sign.js",
     "files": [
       "*.html",
       "*.js",
@@ -50,6 +52,23 @@
     },
     "nsis": {
       "oneClick": false
+    },
+    "mac": {
+      "identity": null,
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "icon": "build/icon.icns",
+      "category": "public.app-category.productivity",
+      "artifactName": "livetext-mac-${arch}.${ext}",
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "LiveText listens to the microphone for AI captions and voice follow. Without it those two do not work; the rest of LiveText does."
+      }
     },
     "linux": {
       "target": "AppImage",

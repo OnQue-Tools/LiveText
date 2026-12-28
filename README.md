@@ -6,14 +6,15 @@ Free and open source, no account required. Part of the [OnQue](https://onque.io)
 
 ## Download
 
-Current version: **1.1.4** (Windows), **1.1.2** (macOS)
+Current version: **1.1.5** (Windows and macOS)
 
-- **Windows:** [livetext-setup-win-1.1.4.exe](https://github.com/OnQue-Tools/LiveText/releases/download/v1.1.4/livetext-setup-win-1.1.4.exe)
-- **macOS (Apple Silicon):** [livetext-mac-arm64-1.1.2.dmg](https://github.com/OnQue-Tools/LiveText/releases/download/v1.1.2/livetext-mac-arm64-1.1.2.dmg)
+- **Windows:** [livetext-setup-win-1.1.5.exe](https://github.com/OnQue-Tools/LiveText/releases/download/v1.1.5/livetext-setup-win-1.1.5.exe)
+- **macOS (Apple Silicon):** [livetext-mac-arm64-1.1.5.dmg](https://github.com/OnQue-Tools/LiveText/releases/download/v1.1.5/livetext-mac-arm64-1.1.5.dmg)
 
 All versions are on the [Releases page](https://github.com/OnQue-Tools/LiveText/releases).
 
 The macOS build is for Apple Silicon (M1 and later). On first open, allow it under **System Settings → Privacy & Security**.
+macOS also asks once for the microphone: AI captions and voice follow need it, the rest of LiveText works without it.
 
 ## What it does
 
@@ -21,7 +22,7 @@ The macOS build is for Apple Silicon (M1 and later). On first open, allow it und
 - Voice follow, where the teleprompter scrolls with the presenter's voice
 - Hebrew-first with full RTL support and nikud
 - Live overlay or teleprompter, with markers, presets, MIDI control and DOCX export
-- The whole session is saved as you go and exports to Word (Windows, from 1.1.4)
+- The whole session is saved as you go and exports to Word
 
 ## Help and contact
 

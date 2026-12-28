@@ -1125,10 +1125,10 @@ editor.addEventListener('keydown', (e) => {
     return;
   }
   // Ctrl+B/I/U formatting — always handled here (not rebindable)
-  if (e.ctrlKey && e.key === 'b') { e.preventDefault(); toggleFormat('bold');      return; }
-  if (e.ctrlKey && e.key === 'i') { e.preventDefault(); toggleFormat('italic');    return; }
-  if (e.ctrlKey && e.key === 'u') { e.preventDefault(); toggleFormat('underline'); return; }
-  if (e.ctrlKey && e.key === 'f') { e.preventDefault(); openFind();               return; }
+  if (LtMacKeys.modKey(e) && e.key === 'b') { e.preventDefault(); toggleFormat('bold');      return; }
+  if (LtMacKeys.modKey(e) && e.key === 'i') { e.preventDefault(); toggleFormat('italic');    return; }
+  if (LtMacKeys.modKey(e) && e.key === 'u') { e.preventDefault(); toggleFormat('underline'); return; }
+  if (LtMacKeys.modKey(e) && e.key === 'f') { e.preventDefault(); openFind();               return; }
 });
 
 // Sync format state when selection changes (e.g. user selects bold text)
@@ -2325,8 +2325,8 @@ document.addEventListener('mousedown', (e) => {
 // Keyboard shortcuts
 editor.addEventListener('keydown', (e) => {
   if (['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End','PageUp','PageDown'].includes(e.key)) return;
-  if (e.ctrlKey && e.shiftKey && e.key === 'C') { e.preventDefault(); saveSel(); document.getElementById('palette-fg').classList.toggle('open'); }
-  if (e.ctrlKey && e.shiftKey && e.key === 'H') { e.preventDefault(); saveSel(); document.getElementById('palette-hl').classList.toggle('open'); }
+  if (LtMacKeys.modKey(e) && e.shiftKey && (e.key === 'C' || e.key === 'c')) { e.preventDefault(); saveSel(); document.getElementById('palette-fg').classList.toggle('open'); }
+  if (LtMacKeys.modKey(e) && e.shiftKey && (e.key === 'H' || e.key === 'h')) { e.preventDefault(); saveSel(); document.getElementById('palette-hl').classList.toggle('open'); }
 }, true);
 
 /* ═══════════════════════════════════════════════════════
@@ -3233,10 +3233,10 @@ function saveBindings() {
 
 function normaliseKey(e) {
   const parts = [];
-  if (e.ctrlKey)  parts.push('Ctrl');
+  if (LtMacKeys.modKey(e)) parts.push('Ctrl');
   if (e.altKey)   parts.push('Alt');
   if (e.shiftKey) parts.push('Shift');
-  let key = e.key;
+  let key = LtMacKeys.shortcutKey(e);
   if (key === ' ')      key = 'Space';
   if (key.length === 1) key = key.toUpperCase();
   if (!['Control', 'Alt', 'Shift', 'Meta'].includes(key)) parts.push(key);
@@ -3258,7 +3258,7 @@ function renderBindingsList() {
 
     const keyEl = document.createElement('kbd');
     keyEl.className = 'binding-key';
-    keyEl.textContent = keyBindings[action] || '—';
+    keyEl.textContent = LtMacKeys.label(keyBindings[action] || '—');
 
     const resetBtn = document.createElement('button');
     resetBtn.className = 'action-btn binding-reset';
@@ -3938,7 +3938,7 @@ function init() {
       // Ctrl+ArrowUp/Down and PageUp/PageDown can be bound to page navigation
       const isPageNavCandidate =
         (e.key === 'PageUp' || e.key === 'PageDown') ||
-        ((e.key === 'ArrowUp' || e.key === 'ArrowDown') && e.ctrlKey);
+        ((e.key === 'ArrowUp' || e.key === 'ArrowDown') && LtMacKeys.modKey(e));
       if (isPageNavCandidate && settings.outputMode === 'livetext') {
         const combo = normaliseKey(e);
         const match = Object.entries(keyBindings).find(([a, k]) => k === combo && (a === 'livePagePrev' || a === 'livePageNext'));
@@ -3975,19 +3975,19 @@ function init() {
     }
 
     // Ctrl+Shift+E = open detached edit window (hardcoded)
-    if (e.ctrlKey && e.shiftKey && (e.key === 'E' || e.key === 'e')) {
+    if (LtMacKeys.modKey(e) && e.shiftKey && (e.key === 'E' || e.key === 'e')) {
       e.preventDefault();
       window.electronAPI.openEditWindow();
       return;
     }
 
     // Alt+1‥9 = insert nikud (hardcoded)
-    if (e.altKey && !e.ctrlKey && !e.shiftKey) {
+    if (e.altKey && !LtMacKeys.modKey(e) && !e.shiftKey) {
       const nikudMap = [
         '\u05B7', '\u05B8', '\u05B6', '\u05B5', '\u05B4',
         '\u05B9', '\u05BB', '\u05BC', '\u05B0'
       ];
-      const idx = parseInt(e.key, 10) - 1;
+      const idx = parseInt(LtMacKeys.shortcutKey(e), 10) - 1;
       if (idx >= 0 && idx < nikudMap.length) {
         e.preventDefault();
         insertNikud(nikudMap[idx]);
@@ -4785,7 +4785,7 @@ if (btnFind) btnFind.addEventListener('click', openFind);
 
 // Document-level Ctrl+F so the shortcut works regardless of which element has focus
 document.addEventListener('keydown', (e) => {
-  if (e.ctrlKey && e.key === 'f') {
+  if (LtMacKeys.modKey(e) && e.key === 'f') {
     // Don't intercept if focus is inside the find input itself
     if (document.activeElement === findInputEl) return;
     e.preventDefault();

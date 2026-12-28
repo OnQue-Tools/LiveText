@@ -1,1 +1,3 @@
 model-list/licences/*.txt -text
+# shell scripts run in Git Bash and on the Mac: always LF
+*.sh text eol=lf

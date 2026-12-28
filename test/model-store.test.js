@@ -32,6 +32,8 @@ test('models root per platform', () => {
   assert.strictEqual(modelsRoot({ platform: 'win32', env: {}, homedir: 'C:\\U' }), 'C:\\U\\AppData\\Local\\LiveText\\models');
   assert.strictEqual(modelsRoot({ platform: 'linux', env: {}, homedir: '/home/u' }), '/home/u/.local/share/LiveText/models');
   assert.strictEqual(modelsRoot({ platform: 'linux', env: { XDG_DATA_HOME: '/x' }, homedir: '/home/u' }), '/x/LiveText/models');
+  assert.strictEqual(modelsRoot({ platform: 'darwin', env: {}, homedir: '/Users/u' }), '/Users/u/Library/Application Support/LiveText/models');
+  assert.strictEqual(modelsRoot({ platform: 'darwin', env: { XDG_DATA_HOME: '/x' }, homedir: '/Users/u' }), '/Users/u/Library/Application Support/LiveText/models');
 });
 
 test('finalize installs and replaces the old version', () => withStore((store, root) => {
@@ -164,6 +166,19 @@ test('finalize with an invalid manifest throws and keeps the old version', () =>
   assert.throws(() => store.finalize('m', '2', bad));
   assert.strictEqual(store.get('m').version, '1');
   assert.ok(fs.existsSync(path.join(root, 'm', '1', 'a.bin')));
+}));
+
+// Two complete versions stamped in the same millisecond (a fast Mac installs both in one): the higher
+// version wins, whatever order the file system lists the folders in.
+test('versions installed in the same millisecond: the higher version wins', () => withStore((store, root) => {
+  for (const v of ['1', '2', '10']) {                 // listed "1", "10", "2" (Windows) or any order (macOS)
+    const dir = path.join(root, 'm', v);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'a.bin'), 'abc');
+    fs.writeFileSync(path.join(dir, 'tokens.txt'), 'xy');
+    fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify(manifest('m', v, { installedAt: 1000 })));
+  }
+  assert.strictEqual(store.get('m').version, '10');
 }));
 
 test('finalize succeeds even when deleting the old version fails', () => {

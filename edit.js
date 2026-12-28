@@ -196,10 +196,10 @@ btnLtr.addEventListener('click', () => {
 });
 
 editor.addEventListener('keydown', (e) => {
-  if (e.ctrlKey && e.key === 'b') { e.preventDefault(); toggleFormat('bold');      }
-  if (e.ctrlKey && e.key === 'i') { e.preventDefault(); toggleFormat('italic');    }
-  if (e.ctrlKey && e.key === 'u') { e.preventDefault(); toggleFormat('underline'); }
-  if (e.ctrlKey && e.key === 'f') { e.preventDefault(); editOpenFind();           }
+  if (LtMacKeys.modKey(e) && e.key === 'b') { e.preventDefault(); toggleFormat('bold');      }
+  if (LtMacKeys.modKey(e) && e.key === 'i') { e.preventDefault(); toggleFormat('italic');    }
+  if (LtMacKeys.modKey(e) && e.key === 'u') { e.preventDefault(); toggleFormat('underline'); }
+  if (LtMacKeys.modKey(e) && e.key === 'f') { e.preventDefault(); editOpenFind();           }
 });
 
 editor.addEventListener('mouseup', syncFormatState);
@@ -376,7 +376,7 @@ if (editBtnFind) editBtnFind.addEventListener('click', editOpenFind);
 
 // Document-level Ctrl+F so the shortcut works regardless of focus
 document.addEventListener('keydown', (e) => {
-  if (e.ctrlKey && e.key === 'f') {
+  if (LtMacKeys.modKey(e) && e.key === 'f') {
     if (document.activeElement === editFindInputEl) return;
     e.preventDefault();
     editOpenFind();

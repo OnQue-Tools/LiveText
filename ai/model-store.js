@@ -15,6 +15,7 @@ function modelsRoot({ platform, env = {}, homedir }) {
     return p.join(env.LOCALAPPDATA || p.join(homedir, 'AppData', 'Local'), 'LiveText', 'models');
   }
   const p = path.posix;
+  if (platform === 'darwin') return p.join(homedir, 'Library', 'Application Support', 'LiveText', 'models');
   return p.join(env.XDG_DATA_HOME || p.join(homedir, '.local', 'share'), 'LiveText', 'models');
 }
 
@@ -85,7 +86,10 @@ function createModelStore({ root, fs = nodeFs }) {
       if (manifest) complete.push({ version: e.name, manifest });
       else rubbish.push(e.name);
     }
-    complete.sort((a, b) => b.manifest.installedAt - a.manifest.installedAt);
+    // Newest first; versions stamped in the same millisecond (a fast Mac) go by version, highest first,
+    // not by the order the file system happens to list the folders.
+    complete.sort((a, b) => (b.manifest.installedAt - a.manifest.installedAt)
+      || b.version.localeCompare(a.version, 'en', { numeric: true }));
     return { complete, rubbish };
   }
 

@@ -246,6 +246,7 @@
   }
 
   function captureError(err) {
+    if (LtMicAccess.refusedByMac(err, navigator.platform)) return LtMicAccess.refusalMessage();
     if (err && err.name === 'TimeoutError') return errorMessage('כניסת השמע לא הגיבה', 'Audio input did not respond');
     const why = err && err.name ? ` (${err.name})` : '';
     return errorMessage('לא ניתן לפתוח את כניסת השמע' + why, 'Could not open the audio input' + why);
